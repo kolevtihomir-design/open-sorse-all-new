@@ -4,44 +4,45 @@
 
 ---
 
-## Днес (2026-11-27)
+## Днес (2026-11-28)
 
-Тази седмица превладват Windows утилити за системна оптимизация и персонализация, заедно с експериментални слоеве за съвместимост на Xbox игри. Наблюдава се растеж на AI съпътници и агенти за код, както и инструменти за поверителност и обратен инженеринг. Освен това се появяват образователни симулации и уеб проследяващи платформи.
+Тази седмица преобладават open-source утилити за Windows — персонализация на интерфейс, управление на хардуер, клипборд, PDF и медия. Също се виждат няколко AI проекта за обработка на изображения и видео, както и инструменти за игровен порт и лаунчъри.
 
 | # | Проект | Тема | Какво е | Език | Звезди |
 |---|---|---|---|---|---|
-| 1 | [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) | AI | 3D/2D десктоп котка за писане и AI съпътник за кодиране. | TypeScript | ⭐ 1720 |
-| 2 | [Pixel679-cmyk/windows-titlebar-blur-customizer](https://github.com/Pixel679-cmyk/windows-titlebar-blur-customizer) | Инструменти | Персонализира ефекти на заглавие на прозорец в Windows 10/11. | C++ | ⭐ 1122 |
-| 3 | [zortos293/XSEmu](https://github.com/zortos293/XSEmu) | Игри | Експериментален емулатор за Xbox Series X/S игри на Windows. | Rust | ⭐ 832 |
-| 4 | [0x1A6C1A9Y/focus-clock](https://github.com/0x1A6C1A9Y/focus-clock) | Инструменти | Минимален уеб таймер за фокус, почивки и последователни задачи. | HTML | ⭐ 557 |
-| 5 | [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | Игри | Съвместимостен слой за Xbox игри, оптимизиран за NVIDIA RTX с DLSS. | Rust | ⭐ 546 |
-| 6 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | Сигурност | Python скрипт за автоматични заявки за изтриване на лични данни у брокери. | Python | ⭐ 512 |
-| 7 | [linjiejim/ohmwork](https://github.com/linjiejim/ohmwork) | Образование | Интерактивна платформа за учене на електронни вериги чрез симулация. | TypeScript | ⭐ 493 |
-| 8 | [sunbird-tools/sunbird](https://github.com/sunbird-tools/sunbird) | Инструменти | Разключва Phoenix на Android/iOS/Windows Discord с плъгини. | Rust | ⭐ 483 |
-| 9 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | Агенти | AI умение, превръщащо подкани в формално верифициран, готов за производство код. | JavaScript | ⭐ 468 |
-| 10 | [stellarr-studio/kelvaroq](https://github.com/stellarr-studio/kelvaroq) | Игри | Експериментален runtime за съвместимост с Xbox Series на Windows x64. | Python | ⭐ 460 |
-| 11 | [HSgod/ps5-fpsunlocker-gta6](https://github.com/HSgod/ps5-fpsunlocker-gta6) | Игри | Отключва FPS лимит в GTA VI за джейлбрейкнат PS5. | C | ⭐ 396 |
-| 12 | [ChatAndBuild/conjectures](https://github.com/ChatAndBuild/conjectures) | Образование | Проследява формални доказателства за RH/GRH конектури в Lean. | TeX | ⭐ 387 |
-| 13 | [EL4CTEO/shrink-anything](https://github.com/EL4CTEO/shrink-anything) | Инструменти | Инструмент за премахване на мъртъв код, запазващ тестовете работещи. | Rust | ⭐ 376 |
-| 14 | [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games) | Игри | Обратен инженеринг на игри и техно преизграждане в различни движки. | JavaScript | ⭐ 373 |
-| 15 | [vuyp/gta6-pc-race](https://github.com/vuyp/gta6-pc-race) | Уеб | Автоматизиран сайт за проследяване на PC портове на GTA VI Xbox билд. | HTML | ⭐ 369 |
-| 16 | [bit-loop86/treesize-free](https://github.com/bit-loop86/treesize-free) | Инструменти | Скенер на дисково пространство за Windows, показващ най-големи файлове и папки. | — | ⭐ 358 |
-| 17 | [Msen4/easeus-partition-master](https://github.com/Msen4/easeus-partition-master) | Инструменти | Мениджър на дискови партиции за Windows: преоразмеряване, сливане, клониране. | — | ⭐ 356 |
-| 18 | [crafpa/driver-reviver](https://github.com/crafpa/driver-reviver) | Инструменти | Скенер и актуализатор на драйвери за Windows, поправящ аудио, графика и мрежа. | — | ⭐ 356 |
-| 19 | [jshukla93/xsplit-broadcaster](https://github.com/jshukla93/xsplit-broadcaster) | Инструменти | Софтуер за стрийминг: миксва геймплей, уебкамери и медия за Twitch/YouTube. | — | ⭐ 355 |
-| 20 | [commitproxydata/peazip](https://github.com/commitproxydata/peazip) | Инструменти | Архиватор за Windows, поддържащ 7z, ZIP, RAR, TAR и криптиране. | — | ⭐ 355 |
-| 21 | [huang3761/bruno-api](https://github.com/huang3761/bruno-api) | Инструменти | API клиент за HTTP, GraphQL и REST с колекции и споделяне. | — | ⭐ 354 |
-| 22 | [FireLab2002/photoscape-x](https://github.com/FireLab2002/photoscape-x) | Инструменти | Редактор на снимки с филтри, колажи, батч преименуване и GIF анимации. | — | ⭐ 354 |
-| 23 | [bird-script-light/jetbrains-webstorm](https://github.com/bird-script-light/jetbrains-webstorm) | Инструменти | IDE за JavaScript/TypeScript/HTML с умно завършване, проверки и дебъгване. | — | ⭐ 354 |
-| 24 | [jawozniak/f-secure-total](https://github.com/jawozniak/f-secure-total) | Сигурност | Сигурностен пакет: антивирус, банкова защита, пароли и браузърна сигурност. | — | ⭐ 354 |
-| 25 | [avciomer1155/izotope-tonal-balance-control](https://github.com/avciomer1155/izotope-tonal-balance-control) | Инструменти | Аудио инструмент за тонален баланс според жанрови целеви криви. | — | ⭐ 353 |
+| 1 | [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) | Игри | Инструмент за пренасочване на GTA VI от Xbox към PC | Python | ⭐ 3130 |
+| 2 | [flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows) | Инструменти | Графичен Git клиент за Windows с визуална история | C# | ⭐ 1313 |
+| 3 | [riveran0226/windows-explorer-blur-mica](https://github.com/riveran0226/windows-explorer-blur-mica) | Инструменти | Персонализация на Windows Explorer с ефекти за размыване | C++ | ⭐ 1310 |
+| 4 | [mist-8659/windows-mouse-keyboard-sharing-kvm](https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm) | Инструменти | Софтуер за споделяне на клавиатура и мишка между компютри | C++ | ⭐ 1308 |
+| 5 | [nocta1554/windows-video-downloader-gui](https://github.com/nocta1554/windows-video-downloader-gui) | Инструменти | Графичен изтегляч на видео за YouTube и други сайтове | C++ | ⭐ 1303 |
+| 6 | [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | Инструменти | Премапване на клавиатура с персонализирани раскладки и слоеве | Haskell | ⭐ 1298 |
+| 7 | [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) | Инструменти | Редактор на PDF за сливане, разделяне и организация | Python | ⭐ 1291 |
+| 8 | [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) | Инструменти | Бърз преглед на изображения с редактиране и папки | C++ | ⭐ 1291 |
+| 9 | [Loris-593/notebook-fan-control-windows](https://github.com/Loris-593/notebook-fan-control-windows) | Инструменти | Контрол на вентилатора на лаптоп с профили за охлаждане | C# | ⭐ 1284 |
+| 10 | [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | Инструменти | Настройка на Mica и Acrylic ефекти за Win32 приложения | C# | ⭐ 1283 |
+| 11 | [Codelab781/windows-clipboard-sync-manager](https://github.com/Codelab781/windows-clipboard-sync-manager) | Инструменти | Мениджър на клипборд с синхронизация между устройства | C# | ⭐ 1281 |
+| 12 | [Riven-639/windows-dwm-blur-glass-customizer](https://github.com/Riven-639/windows-dwm-blur-glass-customizer) | Инструменти | Настройка на DWM ефекти за прозрачни ленти | C++ | ⭐ 1241 |
+| 13 | [Ash793318/windows-hardware-monitor](https://github.com/Ash793318/windows-hardware-monitor) | Инструменти | Мониторинг на CPU, GPU, RAM, SSD температури | C# | ⭐ 1151 |
+| 14 | [leaf7684/windows-modern-media-player](https://github.com/leaf7684/windows-modern-media-player) | Инструменти | Модерен медия плейър с VLC поддръжка и субтитри | C# | ⭐ 1138 |
+| 15 | [Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) | AI | AI увеличаване и шумоподавяне на изображения чрез GPU | C++ | ⭐ 1117 |
+| 16 | [ZiZc3/VI-Patch](https://github.com/ZiZc3/VI-Patch) | Игри | Пъчета за PS5 за VI проект | C | ⭐ 552 |
+| 17 | [dazacode/vilauncher](https://github.com/dazacode/vilauncher) | Игри | Ланчър за инсталиране и актуализиране на общностни игри | Rust | ⭐ 547 |
+| 18 | [eelbaz/Recursive-Self-Improving-Loopers](https://github.com/eelbaz/Recursive-Self-Improving-Loopers) | AI | Автономен рекурсивен самообучен модел за трансформери | Python | ⭐ 498 |
+| 19 | [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | Агенти | AI екранен записващ инструмент за споделяне с агенти | Rust | ⭐ 432 |
+| 20 | [TaynanGT/Vice-Tay](https://github.com/TaynanGT/Vice-Tay) | Игри | Оптимизиран порт на Xbox игра за RTX 4090 | Rust | ⭐ 401 |
+| 21 | [sergeijang/windows-11-activator](https://github.com/sergeijang/windows-11-activator) | Друго | Активатор за Windows 11 (неофициален) | Go | ⭐ 377 |
+| 22 | [ferloom/Wireless-Device-Battery-Monitor](https://github.com/ferloom/Wireless-Device-Battery-Monitor) | Инструменти | Монитор на батерията на безжични устройства (Rust) | Rust | ⭐ 371 |
+| 23 | [Dgkncn/g1-acq-plus](https://github.com/Dgkncn/g1-acq-plus) | Инструменти | Модул за скрити безплатни опити на Google One | Python | ⭐ 369 |
+| 24 | [R44VC0RP/dashsplat](https://github.com/R44VC0RP/dashsplat) | AI | Превръща dashcam запис в 3D свят с Gaussian splats | Python | ⭐ 369 |
+| 25 | [lindawu10389/stable-cascade-stage-a-pro-patcher-installer](https://github.com/lindawu10389/stable-cascade-stage-a-pro-patcher-installer) | AI | Инсталатор за Stable Cascade модел (stage a.safetensors) | Go | ⭐ 359 |
 
-_Нови публични проекти, създадени след 2026-11-20, подредени по звезди; всеки проект влиза само веднъж._
+_Нови публични проекти, създадени след 2026-11-21, подредени по звезди; всеки проект влиза само веднъж._
 
 ---
 
 ## Архив
 
+- [2026-11-28](digest/2026/11-28.md)
 - [2026-11-27](digest/2026/11-27.md)
 - [2026-11-26](digest/2026/11-26.md)
 - [2026-11-25](digest/2026/11-25.md)
