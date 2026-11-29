@@ -4,44 +4,45 @@
 
 ---
 
-## Днес (2026-11-28)
+## Днес (2026-11-29)
 
-Тази седмица преобладават open-source утилити за Windows — персонализация на интерфейс, управление на хардуер, клипборд, PDF и медия. Също се виждат няколко AI проекта за обработка на изображения и видео, както и инструменти за игровен порт и лаунчъри.
+Тази седмица най-бързо набират звезди проекти на Rust за локални медия изтеглячи, Telegram клиенти и микро-VM, както и AI инструменти за премахване на водни знаци и сигурност на модели. Вижда се нарастване на десктоп питомци и съвместимостни слоеве за Xbox игри на Windows. Също така се появяват образователни колекции от шейдъри и формални доказателства, и нови браузър разширения за блокиране на реклами.
 
 | # | Проект | Тема | Какво е | Език | Звезди |
 |---|---|---|---|---|---|
-| 1 | [ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy) | Игри | Инструмент за пренасочване на GTA VI от Xbox към PC | Python | ⭐ 3130 |
-| 2 | [flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows) | Инструменти | Графичен Git клиент за Windows с визуална история | C# | ⭐ 1313 |
-| 3 | [riveran0226/windows-explorer-blur-mica](https://github.com/riveran0226/windows-explorer-blur-mica) | Инструменти | Персонализация на Windows Explorer с ефекти за размыване | C++ | ⭐ 1310 |
-| 4 | [mist-8659/windows-mouse-keyboard-sharing-kvm](https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm) | Инструменти | Софтуер за споделяне на клавиатура и мишка между компютри | C++ | ⭐ 1308 |
-| 5 | [nocta1554/windows-video-downloader-gui](https://github.com/nocta1554/windows-video-downloader-gui) | Инструменти | Графичен изтегляч на видео за YouTube и други сайтове | C++ | ⭐ 1303 |
-| 6 | [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | Инструменти | Премапване на клавиатура с персонализирани раскладки и слоеве | Haskell | ⭐ 1298 |
-| 7 | [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) | Инструменти | Редактор на PDF за сливане, разделяне и организация | Python | ⭐ 1291 |
-| 8 | [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) | Инструменти | Бърз преглед на изображения с редактиране и папки | C++ | ⭐ 1291 |
-| 9 | [Loris-593/notebook-fan-control-windows](https://github.com/Loris-593/notebook-fan-control-windows) | Инструменти | Контрол на вентилатора на лаптоп с профили за охлаждане | C# | ⭐ 1284 |
-| 10 | [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | Инструменти | Настройка на Mica и Acrylic ефекти за Win32 приложения | C# | ⭐ 1283 |
-| 11 | [Codelab781/windows-clipboard-sync-manager](https://github.com/Codelab781/windows-clipboard-sync-manager) | Инструменти | Мениджър на клипборд с синхронизация между устройства | C# | ⭐ 1281 |
-| 12 | [Riven-639/windows-dwm-blur-glass-customizer](https://github.com/Riven-639/windows-dwm-blur-glass-customizer) | Инструменти | Настройка на DWM ефекти за прозрачни ленти | C++ | ⭐ 1241 |
-| 13 | [Ash793318/windows-hardware-monitor](https://github.com/Ash793318/windows-hardware-monitor) | Инструменти | Мониторинг на CPU, GPU, RAM, SSD температури | C# | ⭐ 1151 |
-| 14 | [leaf7684/windows-modern-media-player](https://github.com/leaf7684/windows-modern-media-player) | Инструменти | Модерен медия плейър с VLC поддръжка и субтитри | C# | ⭐ 1138 |
-| 15 | [Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) | AI | AI увеличаване и шумоподавяне на изображения чрез GPU | C++ | ⭐ 1117 |
-| 16 | [ZiZc3/VI-Patch](https://github.com/ZiZc3/VI-Patch) | Игри | Пъчета за PS5 за VI проект | C | ⭐ 552 |
-| 17 | [dazacode/vilauncher](https://github.com/dazacode/vilauncher) | Игри | Ланчър за инсталиране и актуализиране на общностни игри | Rust | ⭐ 547 |
-| 18 | [eelbaz/Recursive-Self-Improving-Loopers](https://github.com/eelbaz/Recursive-Self-Improving-Loopers) | AI | Автономен рекурсивен самообучен модел за трансформери | Python | ⭐ 498 |
-| 19 | [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | Агенти | AI екранен записващ инструмент за споделяне с агенти | Rust | ⭐ 432 |
-| 20 | [TaynanGT/Vice-Tay](https://github.com/TaynanGT/Vice-Tay) | Игри | Оптимизиран порт на Xbox игра за RTX 4090 | Rust | ⭐ 401 |
-| 21 | [sergeijang/windows-11-activator](https://github.com/sergeijang/windows-11-activator) | Друго | Активатор за Windows 11 (неофициален) | Go | ⭐ 377 |
-| 22 | [ferloom/Wireless-Device-Battery-Monitor](https://github.com/ferloom/Wireless-Device-Battery-Monitor) | Инструменти | Монитор на батерията на безжични устройства (Rust) | Rust | ⭐ 371 |
-| 23 | [Dgkncn/g1-acq-plus](https://github.com/Dgkncn/g1-acq-plus) | Инструменти | Модул за скрити безплатни опити на Google One | Python | ⭐ 369 |
-| 24 | [R44VC0RP/dashsplat](https://github.com/R44VC0RP/dashsplat) | AI | Превръща dashcam запис в 3D свят с Gaussian splats | Python | ⭐ 369 |
-| 25 | [lindawu10389/stable-cascade-stage-a-pro-patcher-installer](https://github.com/lindawu10389/stable-cascade-stage-a-pro-patcher-installer) | AI | Инсталатор за Stable Cascade модел (stage a.safetensors) | Go | ⭐ 359 |
+| 1 | [sol1560/Captae](https://github.com/sol1560/Captae) | Инструменти | Локален изтегляч на медия с браузър разширение и MCP сървър за AI асистенти. | Rust | ⭐ 1027 |
+| 2 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | Инструменти | Бърз CLI и TUI инструмент за изтегляне, качване и експорт на Telegram файлове. | Rust | ⭐ 861 |
+| 3 | [Keel62155/VIctoryUnified](https://github.com/Keel62155/VIctoryUnified) | Игри | Подобрен форк на VIctory с оптимизации, NVIDIA съвместимост и шейдър превод. | Rust | ⭐ 448 |
+| 4 | [Chingyim/Clack-Clack](https://github.com/Chingyim/Clack-Clack) | Друго | Десктоп питомци-котки, синхронизирани с клавиатурата и мишката. | Standard ML | ⭐ 433 |
+| 5 | [agentnativeinc/v2](https://github.com/agentnativeinc/v2) | Агенти | Система за контрол на версии за видеопроекти, създадени с кодови агенти. | Go | ⭐ 429 |
+| 6 | [Fanch-hui/agy-lab](https://github.com/Fanch-hui/agy-lab) | AI | Локална изолирана среда за експерименти с Antigravity и OpenAI-совместими модели. | JavaScript | ⭐ 426 |
+| 7 | [PastiiJay/klbf-lab](https://github.com/PastiiJay/klbf-lab) | Игри | Съвместимостен слой за Xbox Series X/S игри на Windows с апскейлинг и frame generation. | Rust | ⭐ 389 |
+| 8 | [kido-sh/kido](https://github.com/kido-sh/kido) | Инструменти | Леки микро-виртуални машини за macOS на Apple Silicon и ARM64 Linux. | Rust | ⭐ 387 |
+| 9 | [liu-qingyuan/together-cinema](https://github.com/liu-qingyuan/together-cinema) | Уеб | Самохостнат синхронизиран кинозал с обща библиотека, данмаку и гласов чат. | Python | ⭐ 386 |
+| 10 | [Robbyant/lingbot-map-v2](https://github.com/Robbyant/lingbot-map-v2) | AI | Геометричен стрийминг базов модел за AI приложения. | Python | ⭐ 383 |
+| 11 | [xuliang2024/video-watermark-remover](https://github.com/xuliang2024/video-watermark-remover) | AI | AI инструмент за премахване на водни знаци и твърди субтитри от видео с батч обработка. | TypeScript | ⭐ 381 |
+| 12 | [pragyaangaur/VIctory-macOS](https://github.com/pragyaangaur/VIctory-macOS) | Игри | Опит за стартиране на GTA VI на macOS чрез Wine и Metal. | Rust | ⭐ 374 |
+| 13 | [mattpocock/cookout](https://github.com/mattpocock/cookout) | Друго | Без описание — неясно за какво е. | TypeScript | ⭐ 370 |
+| 14 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar) | Сигурност | Скенер за GGUF модели, откриващ злонамерен код и отравени чат шаблони. | Python | ⭐ 351 |
+| 15 | [nullmoth/daisy](https://github.com/nullmoth/daisy) | Инструменти | Преписва Windows, 32-битови Mac и VST приставки в 64-битови Mac приложения. | C | ⭐ 336 |
+| 16 | [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies) | Образование | Колекция от 307 процедурни GLSL шейдър студии за WebGL2 с превю. | GLSL | ⭐ 332 |
+| 17 | [kevintngo/cinderwatch](https://github.com/kevintngo/cinderwatch) | Друго | Без описание — неясно за какво е. | HTML | ⭐ 332 |
+| 18 | [open-goat/pequalnp-proofs](https://github.com/open-goat/pequalnp-proofs) | Образование | Lean 4 доказателства от AI опит за P vs NP с отворени празнини за PR. | Lean | ⭐ 328 |
+| 19 | [antonpictures/youtube-punisher](https://github.com/antonpictures/youtube-punisher) | Инструменти | Chrome разширение за блокиране на YouTube реклами (Manifest V3). | JavaScript | ⭐ 325 |
+| 20 | [open-embodied/deephand](https://github.com/open-embodied/deephand) | Друго | Отворен хардуерен и софтуерен платформ за тактилна декстриозна ръка (MIDAS Hand). | Python | ⭐ 323 |
+| 21 | [51bodila/Gemini-TradingAgents](https://github.com/51bodila/Gemini-TradingAgents) | Агенти | Без описание — неясно за какво е. | Python | ⭐ 321 |
+| 22 | [BlendEgretJudge/PClabs](https://github.com/BlendEgretJudge/PClabs) | Игри | Без описание — неясно за какво е. | C# | ⭐ 319 |
+| 23 | [ElloboDK/KeyCat](https://github.com/ElloboDK/KeyCat) | Друго | Меню-бар десктоп питомец-котка, следяща клавиатурата и мишката на macOS. | — | ⭐ 319 |
+| 24 | [isaac-btw/AmericasLauncher](https://github.com/isaac-btw/AmericasLauncher) | Игри | Windows лаунчер за автоматично настройване и стартиране на Xbox GDK съвместимост. | C# | ⭐ 318 |
+| 25 | [forguse/ref-to-pptx-skill](https://github.com/forguse/ref-to-pptx-skill) | Инструменти | Инструмент за превръщане на визуални референции в редактируеми PowerPoint слайдове. | Python | ⭐ 314 |
 
-_Нови публични проекти, създадени след 2026-11-21, подредени по звезди; всеки проект влиза само веднъж._
+_Нови публични проекти, създадени след 2026-11-22, подредени по звезди; всеки проект влиза само веднъж._
 
 ---
 
 ## Архив
 
+- [2026-11-29](digest/2026/11-29.md)
 - [2026-11-28](digest/2026/11-28.md)
 - [2026-11-27](digest/2026/11-27.md)
 - [2026-11-26](digest/2026/11-26.md)
