@@ -4,44 +4,45 @@
 
 ---
 
-## Днес (2026-11-30)
+## Днес (2026-12-01)
 
-През последната седмица се наблюдава налягане върху портативни Windows пакети за игри, локални AI модели и крипто ботове. Много проекти предлагат готови работни среди с CUDA ускорение за инференс (Gemma, Oobabooga, LivePortrait, TRELLIS). Популярни са и чиитове/трейнъри за Roblox, Minecraft, Elite Dangerous и други игри. Появяват се и инструменти за уеб дизайн на AI агенти и системни утилити като macOS VM стартър.
+Тази седмица превладват проекти за AI агенти, игри и емулатори, както и разработвачески инструменти за блокчейн и контейнери. Много нови хранилища предлагат специализирани CLI и Web компоненти за автоматизация и визуализация. Наблюдава се нарастване на open-source решения за нискониво оптимизация и сигурност.
 
 | # | Проект | Тема | Какво е | Език | Звезди |
 |---|---|---|---|---|---|
-| 1 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | Инструменти | Портативен стартър за macOS VM с GPU ускорение под Windows. | Go | ⭐ 959 |
-| 2 | [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound) | Игри | Форк на Victory с DLSS и Frame Generation за NVIDIA RTX. | Rust | ⭐ 931 |
-| 3 | [oatraven/pro-tools-audio-x64](https://github.com/oatraven/pro-tools-audio-x64) | Инструменти | Портативна работна среда за Pro Tools под Windows 10/11. | Python | ⭐ 786 |
-| 4 | [AttilaHuff/roblox-executor-x64](https://github.com/AttilaHuff/roblox-executor-x64) | Игри | Исполнител за Roblox скриптове с авто-фарм, ESP и телепорт. | Lua | ⭐ 769 |
-| 5 | [syscall879/nsp-box-emulator-x64](https://github.com/syscall879/nsp-box-emulator-x64) | Игри | Портативен емулатор NSP Box за Windows 10/11. | Python | ⭐ 759 |
-| 6 | [chunkbuffer/gemma-3-local-ai-win64](https://github.com/chunkbuffer/gemma-3-local-ai-win64) | AI | Локален инференс и WebUI за Gemma 3 с CUDA/FP8/GGUF. | Python | ⭐ 740 |
-| 7 | [egretprairie62787/solana-bot-cli](https://github.com/egretprairie62787/solana-bot-cli) | Инструменти | CLI/GUI бот за Solana с ниска латентност и MEV. | TypeScript | ⭐ 704 |
-| 8 | [douglas3554/uniswap-v4-mev-bot](https://github.com/douglas3554/uniswap-v4-mev-bot) | Инструменти | MEV бот за Uniswap V4 с Jito поддръжка. | TypeScript | ⭐ 695 |
-| 9 | [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) | Друго | Без описание — неясно за какво е. | Rust | ⭐ 695 |
-| 10 | [sparktart87/localsend-pro](https://github.com/sparktart87/localsend-pro) | Инструменти | Портативен пакет за LocalSend — споделяне на файлове локално. | Python | ⭐ 676 |
-| 11 | [tantivyassembly/american-truck-simulator-companion-x64](https://github.com/tantivyassembly/american-truck-simulator-companion-x64) | Игри | Портативна работна среда за American Truck Simulator с чиитове. | Python | ⭐ 673 |
-| 12 | [statorwander4815/reaper-daw](https://github.com/statorwander4815/reaper-daw) | Инструменти | Портативна студия Reaper DAW с VST3 поддръжка. | Python | ⭐ 663 |
-| 13 | [gatehouse10/elite-dangerous-overlay-x64](https://github.com/gatehouse10/elite-dangerous-overlay-x64) | Игри | Трейнър и мениджър на памет за Elite Dangerous. | C++ | ⭐ 633 |
-| 14 | [mays69426/oobabooga-webui](https://github.com/mays69426/oobabooga-webui) | AI | Локален инференс и WebUI за Oobabooga с CUDA/FP8/GGUF. | Python | ⭐ 616 |
-| 15 | [Graysons504/liveportrait-webui](https://github.com/Graysons504/liveportrait-webui) | AI | Локален инференс и WebUI за LivePortrait с CUDA/FP8/GGUF. | Python | ⭐ 611 |
-| 16 | [rickhayashi296/codex-executor-luau](https://github.com/rickhayashi296/codex-executor-luau) | Игри | Исполнител Codex за Roblox Luau скриптове с ESP. | Lua | ⭐ 611 |
-| 17 | [Mata60/jupiter-trading-bot](https://github.com/Mata60/jupiter-trading-bot) | Инструменти | Търговски бот за Jupiter на Solana с MEV. | TypeScript | ⭐ 559 |
-| 18 | [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) | Друго | Без описание — неясно за какво е. | C | ⭐ 551 |
-| 19 | [owl663/minecraft-overlay-x64](https://github.com/owl663/minecraft-overlay-x64) | Игри | Трейнър и редактор на запаметени игри за Minecraft. | C++ | ⭐ 545 |
-| 20 | [BjornLester82/code-blocks-session-manager-x64](https://github.com/BjornLester82/code-blocks-session-manager-x64) | Инструменти | Портативна работна среда за Code::Blocks IDE под Windows. | Python | ⭐ 523 |
-| 21 | [catherinehosseini/trellis-3d-cuda](https://github.com/catherinehosseini/trellis-3d-cuda) | AI | Локален инференс и WebUI за TRELLIS 3D с CUDA. | Python | ⭐ 506 |
-| 22 | [kendrick4327/do-not-stop-script-x64](https://github.com/kendrick4327/do-not-stop-script-x64) | Игри | Скрипт за Roblox с авто-фарм функционалност. | Python | ⭐ 475 |
-| 23 | [semaphorenamespace/gnu-image-manipulation-program-portable-x64](https://github.com/semaphorenamespace/gnu-image-manipulation-program-portable-x64) | Инструменти | Портативен пакет за GIMP под Windows 10/11. | Python | ⭐ 468 |
-| 24 | [fuseairflow57/codex-executor](https://github.com/fuseairflow57/codex-executor) | Игри | Исполнител Codex за Roblox с авто-фарм и ESP. | Lua | ⭐ 465 |
-| 25 | [mocasus/unprompted](https://github.com/mocasus/unprompted) | Агенти | Универсална умения за AI агенти: анти-слъп дизайн и линтер. | JavaScript | ⭐ 463 |
+| 1 | [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | AI | Генерира SVG векторна графика от визуални данни. | Python | ⭐ 1239 |
+| 2 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | Данни | Обединява пазарни събития от Solana и Robinhood в един запис. | TypeScript | ⭐ 1160 |
+| 3 | [eikkapine/jaxe](https://github.com/eikkapine/jaxe) | Игри | Съвместимостен слой за Xbox Series с стабилна рамкова синхронизация. | Rust | ⭐ 896 |
+| 4 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) | Друго | Без описание — неясно за какво е. | Rust | ⭐ 883 |
+| 5 | [stonemillkeystone33/nsp-box-emulator-x64](https://github.com/stonemillkeystone33/nsp-box-emulator-x64) | Игри | Емулатор за NSP Box на Windows x64. | Python | ⭐ 677 |
+| 6 | [wespreadjam/openaeo](https://github.com/wespreadjam/openaeo) | Друго | Без описание — неясно за какво е. | Python | ⭐ 628 |
+| 7 | [antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax) | Уеб | WebComponent за паралакс ефекти върху изображения. | TypeScript | ⭐ 564 |
+| 8 | [sherwinvishesh/clara](https://github.com/sherwinvishesh/clara) | Агенти | Управление на проекти за екипи с кодови агенти чрез Markdown. | TypeScript | ⭐ 552 |
+| 9 | [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp) | Инструменти | Ултрабърз декомпилатор за x86-64 архитектура. | Rust | ⭐ 525 |
+| 10 | [uplandmiller/claude-code-cli-studio-x64](https://github.com/uplandmiller/claude-code-cli-studio-x64) | Инструменти | CLI студио за Claude Code на Windows x64. | Python | ⭐ 507 |
+| 11 | [finiteloop/truss](https://github.com/finiteloop/truss) | Агенти | Език за програмиране, проектиран за софтуер, написан от агенти. | Rust | ⭐ 431 |
+| 12 | [firecrawl/yoji](https://github.com/firecrawl/yoji) | Агенти | Минималистично агентно работно пространство за фокус. | TypeScript | ⭐ 427 |
+| 13 | [brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) | AI | Обучение на LLM агенти с биосензорни данни в игра. | Python | ⭐ 417 |
+| 14 | [plug650/geoserver-pro-x64](https://github.com/plug650/geoserver-pro-x64) | Инструменти | GeoServer дистрибуция за Windows x64. | Python | ⭐ 415 |
+| 15 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) | Инструменти | Отдалечен достъп до Muse устройства с контрол на права. | Rust | ⭐ 412 |
+| 16 | [quiccheese/code-blocks-session-manager](https://github.com/quiccheese/code-blocks-session-manager) | Инструменти | Мениджър на сесии за Code::Blocks на Windows. | Python | ⭐ 409 |
+| 17 | [vix0e0e/VIctory-LITE](https://github.com/vix0e0e/VIctory-LITE) | Игри | Лек форк на VIctory за GPU с 4GB VRAM. | Rust | ⭐ 407 |
+| 18 | [ReTerryDavis/ReVIctory](https://github.com/ReTerryDavis/ReVIctory) | Друго | Без описание — неясно за какво е. | Rust | ⭐ 404 |
+| 19 | [phillip3275/parallels-desktop-setup](https://github.com/phillip3275/parallels-desktop-setup) | Инструменти | Инсталатор за Parallels Desktop на Windows. | Python | ⭐ 391 |
+| 20 | [Lilpez/LPZ-Framegen](https://github.com/Lilpez/LPZ-Framegen) | Игри | Генерация на кадри за GTA VI на PS5. | C | ⭐ 388 |
+| 21 | [viante-ai/face-recognition](https://github.com/viante-ai/face-recognition) | AI | SDK за разпознаване на лица. | Python | ⭐ 380 |
+| 22 | [sienna247/binance-trading-bot-sniper](https://github.com/sienna247/binance-trading-bot-sniper) | Инструменти | Снайпър бот за търговия на Binance. | TypeScript | ⭐ 379 |
+| 23 | [marblekilnwork/metamask-sniper-bot](https://github.com/marblekilnwork/metamask-sniper-bot) | Инструменти | Снайпър бот за MetaMask с MEV и copy trading. | TypeScript | ⭐ 378 |
+| 24 | [fzakaria/tabc](https://github.com/fzakaria/tabc) | Инструменти | OCI runtime, стартиращ контейнери в браузърни табове. | Go | ⭐ 376 |
+| 25 | [guanmo-ai/ui-moments](https://github.com/guanmo-ai/ui-moments) | Уеб | Галерия за интерактивен UI и анимации. | JavaScript | ⭐ 375 |
 
-_Нови публични проекти, създадени след 2026-11-23, подредени по звезди; всеки проект влиза само веднъж._
+_Нови публични проекти, създадени след 2026-11-24, подредени по звезди; всеки проект влиза само веднъж._
 
 ---
 
 ## Архив
 
+- [2026-12-01](digest/2026/12-01.md)
 - [2026-11-30](digest/2026/11-30.md)
 - [2026-11-29](digest/2026/11-29.md)
 - [2026-11-28](digest/2026/11-28.md)
