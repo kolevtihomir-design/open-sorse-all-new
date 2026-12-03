@@ -4,44 +4,45 @@
 
 ---
 
-## Днес (2026-12-01)
+## Днес (2026-12-03)
 
-Тази седмица превладват проекти за AI агенти, игри и емулатори, както и разработвачески инструменти за блокчейн и контейнери. Много нови хранилища предлагат специализирани CLI и Web компоненти за автоматизация и визуализация. Наблюдава се нарастване на open-source решения за нискониво оптимизация и сигурност.
+Тази седмица преобладават проекти за AI агенти (forma, lumreels, ratchet, make-the-film), игри и модове (GTA 6 ланчер, PS5 frame gen, Portal 2 код), както и множество Rust-базирани десктоп инструменти за системно администриране, аудио, CAD и сигурност (ханипотове). Тенденцията е към леки, бързи утилити и агентно-ориентирани рамки.
 
 | # | Проект | Тема | Какво е | Език | Звезди |
 |---|---|---|---|---|---|
-| 1 | [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | AI | Генерира SVG векторна графика от визуални данни. | Python | ⭐ 1239 |
-| 2 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | Данни | Обединява пазарни събития от Solana и Robinhood в един запис. | TypeScript | ⭐ 1160 |
-| 3 | [eikkapine/jaxe](https://github.com/eikkapine/jaxe) | Игри | Съвместимостен слой за Xbox Series с стабилна рамкова синхронизация. | Rust | ⭐ 896 |
-| 4 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) | Друго | Без описание — неясно за какво е. | Rust | ⭐ 883 |
-| 5 | [stonemillkeystone33/nsp-box-emulator-x64](https://github.com/stonemillkeystone33/nsp-box-emulator-x64) | Игри | Емулатор за NSP Box на Windows x64. | Python | ⭐ 677 |
-| 6 | [wespreadjam/openaeo](https://github.com/wespreadjam/openaeo) | Друго | Без описание — неясно за какво е. | Python | ⭐ 628 |
-| 7 | [antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax) | Уеб | WebComponent за паралакс ефекти върху изображения. | TypeScript | ⭐ 564 |
-| 8 | [sherwinvishesh/clara](https://github.com/sherwinvishesh/clara) | Агенти | Управление на проекти за екипи с кодови агенти чрез Markdown. | TypeScript | ⭐ 552 |
-| 9 | [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp) | Инструменти | Ултрабърз декомпилатор за x86-64 архитектура. | Rust | ⭐ 525 |
-| 10 | [uplandmiller/claude-code-cli-studio-x64](https://github.com/uplandmiller/claude-code-cli-studio-x64) | Инструменти | CLI студио за Claude Code на Windows x64. | Python | ⭐ 507 |
-| 11 | [finiteloop/truss](https://github.com/finiteloop/truss) | Агенти | Език за програмиране, проектиран за софтуер, написан от агенти. | Rust | ⭐ 431 |
-| 12 | [firecrawl/yoji](https://github.com/firecrawl/yoji) | Агенти | Минималистично агентно работно пространство за фокус. | TypeScript | ⭐ 427 |
-| 13 | [brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) | AI | Обучение на LLM агенти с биосензорни данни в игра. | Python | ⭐ 417 |
-| 14 | [plug650/geoserver-pro-x64](https://github.com/plug650/geoserver-pro-x64) | Инструменти | GeoServer дистрибуция за Windows x64. | Python | ⭐ 415 |
-| 15 | [Aenvo/MuseLink](https://github.com/Aenvo/MuseLink) | Инструменти | Отдалечен достъп до Muse устройства с контрол на права. | Rust | ⭐ 412 |
-| 16 | [quiccheese/code-blocks-session-manager](https://github.com/quiccheese/code-blocks-session-manager) | Инструменти | Мениджър на сесии за Code::Blocks на Windows. | Python | ⭐ 409 |
-| 17 | [vix0e0e/VIctory-LITE](https://github.com/vix0e0e/VIctory-LITE) | Игри | Лек форк на VIctory за GPU с 4GB VRAM. | Rust | ⭐ 407 |
-| 18 | [ReTerryDavis/ReVIctory](https://github.com/ReTerryDavis/ReVIctory) | Друго | Без описание — неясно за какво е. | Rust | ⭐ 404 |
-| 19 | [phillip3275/parallels-desktop-setup](https://github.com/phillip3275/parallels-desktop-setup) | Инструменти | Инсталатор за Parallels Desktop на Windows. | Python | ⭐ 391 |
-| 20 | [Lilpez/LPZ-Framegen](https://github.com/Lilpez/LPZ-Framegen) | Игри | Генерация на кадри за GTA VI на PS5. | C | ⭐ 388 |
-| 21 | [viante-ai/face-recognition](https://github.com/viante-ai/face-recognition) | AI | SDK за разпознаване на лица. | Python | ⭐ 380 |
-| 22 | [sienna247/binance-trading-bot-sniper](https://github.com/sienna247/binance-trading-bot-sniper) | Инструменти | Снайпър бот за търговия на Binance. | TypeScript | ⭐ 379 |
-| 23 | [marblekilnwork/metamask-sniper-bot](https://github.com/marblekilnwork/metamask-sniper-bot) | Инструменти | Снайпър бот за MetaMask с MEV и copy trading. | TypeScript | ⭐ 378 |
-| 24 | [fzakaria/tabc](https://github.com/fzakaria/tabc) | Инструменти | OCI runtime, стартиращ контейнери в браузърни табове. | Go | ⭐ 376 |
-| 25 | [guanmo-ai/ui-moments](https://github.com/guanmo-ai/ui-moments) | Уеб | Галерия за интерактивен UI и анимации. | JavaScript | ⭐ 375 |
+| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | Агенти | Rust движък за 3D моделиране, създаден за AI агенти. | Rust | ⭐ 1435 |
+| 2 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | Инструменти | Стартиране на macOS приложения на Windows работен плот. | C++ | ⭐ 962 |
+| 3 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | AI | Навигация за NSFW AI инструменти за изображения и видео. | HTML | ⭐ 917 |
+| 4 | [Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk) | Инструменти | Неограничен по скорост изтегляне от Baidu Netdisk. | Go | ⭐ 520 |
+| 5 | [Danil0v3s/ui-catalogue](https://github.com/Danil0v3s/ui-catalogue) | Друго | Без описание — неясно за какво е. | HTML | ⭐ 516 |
+| 6 | [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui) | Инструменти | Нативни десктоп приложения на Rust, рендерирани на CPU. | Rust | ⭐ 499 |
+| 7 | [tshadofr/Leila](https://github.com/tshadofr/Leila) | Игри | Ланчер за GTA 6 на PC с един клик. | TypeScript | ⭐ 483 |
+| 8 | [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot) | Сигурност | Ханипотове, които противовъздействат на атакуващите агенти. | Python | ⭐ 445 |
+| 9 | [Swordpdf/ps5-mvfg](https://github.com/Swordpdf/ps5-mvfg) | Игри | Генерация на кадри за PS5 игри на jailbroken PS5 Pro. | C | ⭐ 445 |
+| 10 | [RParagon/Launcher-do-rafa](https://github.com/RParagon/Launcher-do-rafa) | Игри | Open-source ланчер за актуализиране на Victory NVIDIA. | Rust | ⭐ 416 |
+| 11 | [3kh0/portal-2](https://github.com/3kh0/portal-2) | Игри | Пълен изходен код на Portal 2 и остатъци от Half-Life 2. | C++ | ⭐ 406 |
+| 12 | [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels) | Агенти | Текст към вертикално видео с AI сцени, за AI агенти. | JavaScript | ⭐ 387 |
+| 13 | [LumineResearch/Lumine2](https://github.com/LumineResearch/Lumine2) | Друго | Без описание — неясно за какво е. | Python | ⭐ 386 |
+| 14 | [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) | Агенти | Превръща guardrails в детерминистични правила за coding агенти. | Rust | ⭐ 373 |
+| 15 | [Arekejoker/sprite-turntable](https://github.com/Arekejoker/sprite-turntable) | Инструменти | Създаване на 360° ротационен преглед на персонаж от една снимка. | Python | ⭐ 357 |
+| 16 | [fzakaria/tabernetes](https://github.com/fzakaria/tabernetes) | Инструменти | Kubernetes кластър, чиито нодове са браузър табове. | Go | ⭐ 347 |
+| 17 | [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film) | Агенти | Agent skill за създаване на кратки филми с AI агенти. | — | ⭐ 341 |
+| 18 | [starx237/readable-ai-writing](https://github.com/starx237/readable-ai-writing) | AI | Prompt за решаване на проблема с нечовешката реч на GPT. | — | ⭐ 339 |
+| 19 | [syncproxybyte/crystaldiskinfo-pro](https://github.com/syncproxybyte/crystaldiskinfo-pro) | Инструменти | Чете S.M.A.R.T. данни от дискове за здраве и температура. | Rust | ⭐ 337 |
+| 20 | [RizkiM4rtins66/mcdsp-fb-6500-v7](https://github.com/RizkiM4rtins66/mcdsp-fb-6500-v7) | Инструменти | Аудио плъгин за микширане и мастеринг с филтър банка. | Rust | ⭐ 336 |
+| 21 | [superultrainc/pods](https://github.com/superultrainc/pods) | Друго | Без описание — неясно за какво е. | Rust | ⭐ 335 |
+| 22 | [sandersxiang/vectorworks-landmark-2026](https://github.com/sandersxiang/vectorworks-landmark-2026) | Инструменти | CAD софтуер за ландшафтен дизайн и BIM моделиране. | Rust | ⭐ 334 |
+| 23 | [hubscripttrue7044/newfangled-equivocate](https://github.com/hubscripttrue7044/newfangled-equivocate) | Инструменти | Генератор на евфемизми и подбути отговори за неудобни разговори. | Rust | ⭐ 334 |
+| 24 | [ZainabBozkurt/autocad-lt-2026](https://github.com/ZainabBozkurt/autocad-lt-2026) | Инструменти | AutoCAD LT 2026 за 2D чертеж и анотация на планове. | Rust | ⭐ 334 |
+| 25 | [nileshgroup1991/izotope-nectar-4](https://github.com/nileshgroup1991/izotope-nectar-4) | Инструменти | Вокален продуктов плъгин с AI помощ за корекция и хармонии. | Rust | ⭐ 334 |
 
-_Нови публични проекти, създадени след 2026-11-24, подредени по звезди; всеки проект влиза само веднъж._
+_Нови публични проекти, създадени след 2026-11-26, подредени по звезди; всеки проект влиза само веднъж._
 
 ---
 
 ## Архив
 
+- [2026-12-03](digest/2026/12-03.md)
 - [2026-12-01](digest/2026/12-01.md)
 - [2026-11-30](digest/2026/11-30.md)
 - [2026-11-29](digest/2026/11-29.md)
