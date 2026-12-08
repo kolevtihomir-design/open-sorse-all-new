@@ -4,44 +4,45 @@
 
 ---
 
-## Днес (2026-12-07)
+## Днес (2026-12-08)
 
-Тази седмица доминират AI агенти и инструменти за тях — от 3D моделиране и Blender MCP сървъри до почистване на артефакти от код-агенти. Rust набира тегло в системно програмиране с отворен NVIDIA драйвер и препис на Blender. Излизат и образователни ресурси за AI на китайски и японски, плюс пост-квантова криптография за Bitcoin.
+Тази седмица доминират AI инструменти за 3D моделиране в Blender, агенти за обратно инженерство и кодова миграция, както и проекти на WebAssembly за стартиране на мобилни ОС в браузър. Ръст набира популярност като език за системни утилити и аудио движки. Вижда се натиск към локално изпълнение на AI модели и само-хостване.
 
 | # | Проект | Тема | Какво е | Език | Звезди |
 |---|---|---|---|---|---|
-| 1 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Агенти | Rust 3D моделоване за AI агенти, безглав Blender препис | Rust | ⭐ 12400 |
-| 2 | [larpcity/larp](https://github.com/larpcity/larp) | Игри | Xbox Series към Windows D3D12 съвместимостен слой за игри | HLSL | ⭐ 8383 |
-| 3 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | Образование | Учене чрез игри с AI агенти за браузър | JavaScript | ⭐ 1987 |
-| 4 | [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | Друго | Без описание — неясно за какво е. | C++ | ⭐ 1088 |
-| 5 | [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) | Инструменти | iOS емулатор на Windows чрез QEMU и Vulkan | PowerShell | ⭐ 832 |
-| 6 | [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) | Образование | Китайска книга за проектиране на интелигентни агенти | Python | ⭐ 762 |
-| 7 | [nvdriver/nvdriver-windows](https://github.com/nvdriver/nvdriver-windows) | Инструменти | Отворен NVIDIA драйвер за Windows, написан на Rust | Rust | ⭐ 628 |
-| 8 | [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | Агенти | Blender MCP сървър на Rust за AI агенти | Rust | ⭐ 569 |
-| 9 | [sidharthrajaram/walle](https://github.com/sidharthrajaram/walle) | Инструменти | Почиства след кодиране агенти като Claude Code | Swift | ⭐ 494 |
-| 10 | [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue) | Образование | AI учебник за китайски гимназии на Typst | Typst | ⭐ 346 |
-| 11 | [igorsyrbu/openboard](https://github.com/igorsyrbu/openboard) | Инструменти | Роден macOS инструмент за управление на проекти | Swift | ⭐ 343 |
-| 12 | [suyash-singh101/fast-dpdfnet](https://github.com/suyash-singh101/fast-dpdfnet) | AI | Оптимизация за реално-времевно подсилване на реч | Python | ⭐ 336 |
-| 13 | [sui1559/Copycopy](https://github.com/sui1559/Copycopy) | Инструменти | Android четец за манга и леки романи | Kotlin | ⭐ 314 |
-| 14 | [murasamelabo/how-ad-works](https://github.com/murasamelabo/how-ad-works) | Образование | Японска документация за Active Directory 2025 | JavaScript | ⭐ 288 |
-| 15 | [xintu1314/screenbench](https://github.com/xintu1314/screenbench) | Инструменти | UI дизайн системи и MCP работна плоска | HTML | ⭐ 280 |
-| 16 | [sakuraoxo-clio/weiyu-vibevideo-skills](https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills) | Агенти | AI монтаж умения за Claude Code и Codex | TypeScript | ⭐ 275 |
-| 17 | [huami1314/WCLab](https://github.com/huami1314/WCLab) | Инструменти | WeChat експерименти на iPhone без джейлбрейк | Swift | ⭐ 267 |
-| 18 | [Amanshakya-code/BitsLogicReelAutomation](https://github.com/Amanshakya-code/BitsLogicReelAutomation) | Друго | Без описание — неясно за какво е. | JavaScript | ⭐ 263 |
-| 19 | [d3xvn/pawn](https://github.com/d3xvn/pawn) | AI | Шахматен трансформер играе без търсене | Python | ⭐ 260 |
-| 20 | [lucasapolinarioo/instafast-plus](https://github.com/lucasapolinarioo/instafast-plus) | Друго | Без описание — неясно за какво е. | Rust | ⭐ 254 |
-| 21 | [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) | AI | AI работно пространство с Word, Excel, PDF редакция | TypeScript | ⭐ 252 |
-| 22 | [calfus-hackathon-ep26-h2/127.0.0.1](https://github.com/calfus-hackathon-ep26-h2/127.0.0.1) | Друго | Без описание — неясно за какво е. | — | ⭐ 250 |
-| 23 | [zhiran233/bitcoin-quantum-resilience](https://github.com/zhiran233/bitcoin-quantum-resilience) | Сигурност | Пост-квантови BTC транзакции с P2MR и ML-DSA | Python | ⭐ 249 |
-| 24 | [awesomeguy2323/keep-warm](https://github.com/awesomeguy2323/keep-warm) | AI | Анимирано видео генерирано изцяло от код | Python | ⭐ 243 |
-| 25 | [hku-mars/DALIO](https://github.com/hku-mars/DALIO) | AI | LiDAR-инерциална одометрия с адаптивно картографиране | — | ⭐ 242 |
+| 1 | [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron) | Друго | Без описание — неясно за какво е. | Python | ⭐ 1200 |
+| 2 | [sai2fast/zword](https://github.com/sai2fast/zword) | Агенти | Движък за обратно инженерство, създаден за AI агенти, декомпилира бинарни файлове за секунди. | Rust | ⭐ 1007 |
+| 3 | [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) | Игри | Отворен код за Vidu S3: реално-времева интеракция, редактиране и кодово древен гейминг. | Python | ⭐ 750 |
+| 4 | [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) | AI | AI асистент и MCP мост за Blender: чат с модел, който създава обекти, материали и светлини. | — | ⭐ 745 |
+| 5 | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | Инструменти | Бърз нативен Windows команден стартър, умен уеб дистилер и MCP сървър в един Rust exe. | Rust | ⭐ 678 |
+| 6 | [peroroti1973/biomewright](https://github.com/peroroti1973/biomewright) | Игри | Blender инструмент за игри, детайли липсват. | — | ⭐ 609 |
+| 7 | [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender) | AI | Безплатен AI за Blender, редактира само избраното: ретекстуриране, рестайлинг, скулптиране или размяна. | — | ⭐ 609 |
+| 8 | [righrasliastif1987/quadsmith](https://github.com/righrasliastif1987/quadsmith) | Игри | Blender инструмент за игри, детайли липсват. | — | ⭐ 607 |
+| 9 | [bigedpauprof1983/commonvault](https://github.com/bigedpauprof1983/commonvault) | Игри | Blender инструмент за игри, детайли липсват. | — | ⭐ 595 |
+| 10 | [bruceblay/materia-ui](https://github.com/bruceblay/materia-ui) | Друго | Без описание — неясно за какво е. | TypeScript | ⭐ 504 |
+| 11 | [Aditya1404Sal/wasmdroid](https://github.com/Aditya1404Sal/wasmdroid) | Уеб | Android 17 (LineageOS 24) работи изцяло в браузър чрез WebAssembly, без инсталация. | JavaScript | ⭐ 442 |
+| 12 | [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) | Инструменти | Нативен remote desktop хост за macOS и Windows през Tailscale, LAN или WireGuard, 0.5 MB. | C++ | ⭐ 403 |
+| 13 | [VoiceStudio-Labs/VoiceStudio](https://github.com/VoiceStudio-Labs/VoiceStudio) | AI | AI гласов студио на устройството: клониране, дизайн, дублиране, диктовка, транскрипция на 646 езика. | Python | ⭐ 401 |
+| 14 | [LoreanXavier/WinCompositorGuard](https://github.com/LoreanXavier/WinCompositorGuard) | Инструменти | Windows DWM и входна стабилност демон: поправя закъснения при тежко натоварване чрез изолация и GPU приоритет. | C++ | ⭐ 388 |
+| 15 | [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | Агенти | Нанолизиране на хранилища: половин код, запазване на избраните поведения за AI агенти. | Python | ⭐ 367 |
+| 16 | [limin112/paperX](https://github.com/limin112/paperX) | Друго | Без описание — неясно за какво е. | JavaScript | ⭐ 358 |
+| 17 | [endpoint527/cs2-external-cheat](https://github.com/endpoint527/cs2-external-cheat) | Игри | CS2 външен чийт с ESP, радар и оверлей за Windows 10/11 x64. | C++ | ⭐ 347 |
+| 18 | [facebookresearch/loopmap](https://github.com/facebookresearch/loopmap) | AI | LoopMap: Structure-from-Motion чрез циклиране на feedforward трансформер. | Python | ⭐ 336 |
+| 19 | [roboterax/Fast-RUA](https://github.com/roboterax/Fast-RUA) | Агенти | Fast-RUA: пост-обучение на реално-времев агент за роботска употреба. | Python | ⭐ 328 |
+| 20 | [mocasus/relay-hub](https://github.com/mocasus/relay-hub) | Инструменти | Само-хостван multi-platform авто-пост хаб: рутира X и RSS към WhatsApp, Telegram, Discord. | TypeScript | ⭐ 320 |
+| 21 | [traumzip/Ounce2NX](https://github.com/traumzip/Ounce2NX) | Игри | Стартирайте Switch 2 игри на Switch 1 чрез десктоп приложение, което изгражда всичко. | C | ⭐ 304 |
+| 22 | [myominnoo/pelican-down](https://github.com/myominnoo/pelican-down) | Инструменти | Паралелен мениджър за изтегляния: бърз, с възобновяване, опашки, браузър разширение и видео запазване. | Rust | ⭐ 302 |
+| 23 | [DominikScholz/walzer](https://github.com/DominikScholz/walzer) | Инструменти | Three.js за аудио: пишете песни на JavaScript в live editor, пускайте с Rust/WASM движок. | TypeScript | ⭐ 301 |
+| 24 | [boracomet/go-anything](https://github.com/boracomet/go-anything) | Инструменти | Преписване на приложение на Go стъпка по стъпка, проверка срещу оригинала на всеки етап. | Go | ⭐ 290 |
+| 25 | [agnogad/ohmyrust](https://github.com/agnogad/ohmyrust) | Агенти | AI coding agent умение и zero-dep CLI за Rust: кеширане, бърза итерация, строг Clippy, GPU GUI. | Rust | ⭐ 287 |
 
-_Нови публични проекти, създадени след 2026-11-30, подредени по звезди; всеки проект влиза само веднъж._
+_Нови публични проекти, създадени след 2026-12-01, подредени по звезди; всеки проект влиза само веднъж._
 
 ---
 
 ## Архив
 
+- [2026-12-08](digest/2026/12-08.md)
 - [2026-12-07](digest/2026/12-07.md)
 - [2026-12-06](digest/2026/12-06.md)
 - [2026-12-05](digest/2026/12-05.md)
