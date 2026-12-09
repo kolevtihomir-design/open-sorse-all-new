@@ -4,44 +4,45 @@
 
 ---
 
-## Днес (2026-12-08)
+## Днес (2026-12-09)
 
-Тази седмица доминират AI инструменти за 3D моделиране в Blender, агенти за обратно инженерство и кодова миграция, както и проекти на WebAssembly за стартиране на мобилни ОС в браузър. Ръст набира популярност като език за системни утилити и аудио движки. Вижда се натиск към локално изпълнение на AI модели и само-хостване.
+Това седмицата е доминирана от проекти за оптимизация на LLM инференция на ограничен хардуер, AI агенти за автоматизация и специализирани разработчески инструменти. Вижда се силен интерес към локално изпълнение на големи модели, формална верификация и нискониво графични/физични движки.
 
 | # | Проект | Тема | Какво е | Език | Звезди |
 |---|---|---|---|---|---|
-| 1 | [Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron) | Друго | Без описание — неясно за какво е. | Python | ⭐ 1200 |
-| 2 | [sai2fast/zword](https://github.com/sai2fast/zword) | Агенти | Движък за обратно инженерство, създаден за AI агенти, декомпилира бинарни файлове за секунди. | Rust | ⭐ 1007 |
-| 3 | [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) | Игри | Отворен код за Vidu S3: реално-времева интеракция, редактиране и кодово древен гейминг. | Python | ⭐ 750 |
-| 4 | [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) | AI | AI асистент и MCP мост за Blender: чат с модел, който създава обекти, материали и светлини. | — | ⭐ 745 |
-| 5 | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | Инструменти | Бърз нативен Windows команден стартър, умен уеб дистилер и MCP сървър в един Rust exe. | Rust | ⭐ 678 |
-| 6 | [peroroti1973/biomewright](https://github.com/peroroti1973/biomewright) | Игри | Blender инструмент за игри, детайли липсват. | — | ⭐ 609 |
-| 7 | [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender) | AI | Безплатен AI за Blender, редактира само избраното: ретекстуриране, рестайлинг, скулптиране или размяна. | — | ⭐ 609 |
-| 8 | [righrasliastif1987/quadsmith](https://github.com/righrasliastif1987/quadsmith) | Игри | Blender инструмент за игри, детайли липсват. | — | ⭐ 607 |
-| 9 | [bigedpauprof1983/commonvault](https://github.com/bigedpauprof1983/commonvault) | Игри | Blender инструмент за игри, детайли липсват. | — | ⭐ 595 |
-| 10 | [bruceblay/materia-ui](https://github.com/bruceblay/materia-ui) | Друго | Без описание — неясно за какво е. | TypeScript | ⭐ 504 |
-| 11 | [Aditya1404Sal/wasmdroid](https://github.com/Aditya1404Sal/wasmdroid) | Уеб | Android 17 (LineageOS 24) работи изцяло в браузър чрез WebAssembly, без инсталация. | JavaScript | ⭐ 442 |
-| 12 | [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) | Инструменти | Нативен remote desktop хост за macOS и Windows през Tailscale, LAN или WireGuard, 0.5 MB. | C++ | ⭐ 403 |
-| 13 | [VoiceStudio-Labs/VoiceStudio](https://github.com/VoiceStudio-Labs/VoiceStudio) | AI | AI гласов студио на устройството: клониране, дизайн, дублиране, диктовка, транскрипция на 646 езика. | Python | ⭐ 401 |
-| 14 | [LoreanXavier/WinCompositorGuard](https://github.com/LoreanXavier/WinCompositorGuard) | Инструменти | Windows DWM и входна стабилност демон: поправя закъснения при тежко натоварване чрез изолация и GPU приоритет. | C++ | ⭐ 388 |
-| 15 | [NVlabs/nanolize](https://github.com/NVlabs/nanolize) | Агенти | Нанолизиране на хранилища: половин код, запазване на избраните поведения за AI агенти. | Python | ⭐ 367 |
-| 16 | [limin112/paperX](https://github.com/limin112/paperX) | Друго | Без описание — неясно за какво е. | JavaScript | ⭐ 358 |
-| 17 | [endpoint527/cs2-external-cheat](https://github.com/endpoint527/cs2-external-cheat) | Игри | CS2 външен чийт с ESP, радар и оверлей за Windows 10/11 x64. | C++ | ⭐ 347 |
-| 18 | [facebookresearch/loopmap](https://github.com/facebookresearch/loopmap) | AI | LoopMap: Structure-from-Motion чрез циклиране на feedforward трансформер. | Python | ⭐ 336 |
-| 19 | [roboterax/Fast-RUA](https://github.com/roboterax/Fast-RUA) | Агенти | Fast-RUA: пост-обучение на реално-времев агент за роботска употреба. | Python | ⭐ 328 |
-| 20 | [mocasus/relay-hub](https://github.com/mocasus/relay-hub) | Инструменти | Само-хостван multi-platform авто-пост хаб: рутира X и RSS към WhatsApp, Telegram, Discord. | TypeScript | ⭐ 320 |
-| 21 | [traumzip/Ounce2NX](https://github.com/traumzip/Ounce2NX) | Игри | Стартирайте Switch 2 игри на Switch 1 чрез десктоп приложение, което изгражда всичко. | C | ⭐ 304 |
-| 22 | [myominnoo/pelican-down](https://github.com/myominnoo/pelican-down) | Инструменти | Паралелен мениджър за изтегляния: бърз, с възобновяване, опашки, браузър разширение и видео запазване. | Rust | ⭐ 302 |
-| 23 | [DominikScholz/walzer](https://github.com/DominikScholz/walzer) | Инструменти | Three.js за аудио: пишете песни на JavaScript в live editor, пускайте с Rust/WASM движок. | TypeScript | ⭐ 301 |
-| 24 | [boracomet/go-anything](https://github.com/boracomet/go-anything) | Инструменти | Преписване на приложение на Go стъпка по стъпка, проверка срещу оригинала на всеки етап. | Go | ⭐ 290 |
-| 25 | [agnogad/ohmyrust](https://github.com/agnogad/ohmyrust) | Агенти | AI coding agent умение и zero-dep CLI за Rust: кеширане, бърза итерация, строг Clippy, GPU GUI. | Rust | ⭐ 287 |
+| 1 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | AI | Куриран списък с ресурси за алгоритмична търговия с помощта на Claude. | Python | ⭐ 3180 |
+| 2 | [tiann/iDroid](https://github.com/tiann/iDroid) | Друго | Без описание — неясно за какво е. | C++ | ⭐ 914 |
+| 3 | [bunnymarcus/nano-banana-3-api](https://github.com/bunnymarcus/nano-banana-3-api) | Инструменти | Python, Node.js и cURL клиент за Gemini Nano Banana модели с поддръжка на прозрачен PNG, слоеве, SVG и 8K. | Python | ⭐ 800 |
+| 4 | [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) | Агенти | Използва оставащи AI токени през нощта, за да превърне бележки в проекти чрез автоматизирани агенти. | Rust | ⭐ 469 |
+| 5 | [weightspacelabs/theta](https://github.com/weightspacelabs/theta) | AI | Фундаментален модел за невронни мрежи в латентното пространство на теглата. | Python | ⭐ 389 |
+| 6 | [10291124jcjc-dotcom/guiji-wedding-mv](https://github.com/10291124jcjc-dotcom/guiji-wedding-mv) | AI | Генерира свадебни MV от снимки и истории с ImageGen и MAGI-2, с примерен 30-секунен клип. | — | ⭐ 357 |
+| 7 | [stubbi/qed](https://github.com/stubbi/qed) | Сигурност | Регистър за доказателства с поддръжка за формална верификация и Lean 4. | Rust | ⭐ 351 |
+| 8 | [DelusionalWizard/Delusion](https://github.com/DelusionalWizard/Delusion) | Игри | LARP билд и лаунчер, оптимизиран за GPU с 8 GB памет. | HLSL | ⭐ 330 |
+| 9 | [sfumato-ai/seppia](https://github.com/sfumato-ai/seppia) | AI | Bare-metal C++20/CUDA инференция за Qwen4-35B-A3B и Inkling-2-Mini на един 24 GB GPU без Python. | C++ | ⭐ 324 |
+| 10 | [DrCintas/quantum-safe](https://github.com/DrCintas/quantum-safe) | Сигурност | Агентска умение за миграция на код към пост-квантова криптография (ML-KEM, ML-DSA, SLH-DSA) с тестове и TLS проверки. | Python | ⭐ 308 |
+| 11 | [wiseaser/qwen4-35b-on-8gb-vram-80toks](https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks) | AI | Бенчмарк на Qwen4-35B-A3B (UD-IQ4_XS) на RTX 3060 8GB с Strata движък: 87 tok/s декодиране. | — | ⭐ 304 |
+| 12 | [ethanplusai/designtaste](https://github.com/ethanplusai/designtaste) | Агенти | Агент за дизайн, галерия за вдъхновение, zero-auth MCP сървър и споделяеми moodboard листи. | JavaScript | ⭐ 298 |
+| 13 | [zahT3/china](https://github.com/zahT3/china) | AI | Пълен отворен код и работен процес за създаване на виралния филм "China" с Claude Code. | Python | ⭐ 293 |
+| 14 | [renzyxreal/WacOS](https://github.com/renzyxreal/WacOS) | Друго | Без описание — неясно за какво е. | Rust | ⭐ 291 |
+| 15 | [jizizr/uulan](https://github.com/jizizr/uulan) | Инструменти | Low-latency LAN remote desktop за Windows и macOS, написан на Rust. | Rust | ⭐ 287 |
+| 16 | [wrong-nebula/tinyNeDO](https://github.com/wrong-nebula/tinyNeDO) | Игри | WebGPU невролен физичен оптимизатор 60 FPS (22.5 KB FP16 SRAM) за тъкани и нео-хукеанови тетраедри. | C++ | ⭐ 280 |
+| 17 | [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) | Образование | Федерално и щатско право на САЩ в сила, формализирано в Lean 4 като част от глобален правен корпус. | Lean | ⭐ 277 |
+| 18 | [kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver](https://github.com/kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver) | Инструменти | Независна реконструкция на PHOTON и .photon инструменти на C++. | C++ | ⭐ 276 |
+| 19 | [shuo4476-ship-it/muse-active-learning](https://github.com/shuo4476-ship-it/muse-active-learning) | Агенти | Muse активно учене skill: самодивно учи от GitHub при незнание, потвърждава с потребителя и запазва като памет/умения. | — | ⭐ 273 |
+| 20 | [chengqing198-lang/paper-ai-detector](https://github.com/chengqing198-lang/paper-ai-detector) | AI | Офлайн CPU детектор за AI-генерация в научни статии (EN/ZH/билингвален) с адаптивен локализатор и 15-часов IG. | Python | ⭐ 273 |
+| 21 | [matheusmongarde/pulse](https://github.com/matheusmongarde/pulse) | Уеб | Безплатен open-source систем за клиники: график с Pix сигнал, 3D прием, WhatsApp с AI, CRM, финансови и уебсайт. | TypeScript | ⭐ 265 |
+| 22 | [pihedy/laravel-cobol](https://github.com/pihedy/laravel-cobol) | Инструменти | COBOL фреймуърк за мейнфрейм приложения, AI-first, съвместим с 1959 стандарти. | COBOL | ⭐ 265 |
+| 23 | [motease/tibridge-ce](https://github.com/motease/tibridge-ce) | Данни | Интеграция на данни в бизнеса и въвеждане на интелигентност в приложения (на китайски). | Go | ⭐ 261 |
+| 24 | [ericflo/webgpu-virtual-mesh](https://github.com/ericflo/webgpu-virtual-mesh) | Уеб | Zero-server виртуализиран micro-LOD геометричен движък за WebGPU — 100M+ триъгълници през статични HTTP/2 Range заявки. | TypeScript | ⭐ 259 |
+| 25 | [ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene) | Игри | GTA VI Mod Menu / Trainer за VIctory, foxhound & darner (RAGE engine). | C++ | ⭐ 259 |
 
-_Нови публични проекти, създадени след 2026-12-01, подредени по звезди; всеки проект влиза само веднъж._
+_Нови публични проекти, създадени след 2026-12-02, подредени по звезди; всеки проект влиза само веднъж._
 
 ---
 
 ## Архив
 
+- [2026-12-09](digest/2026/12-09.md)
 - [2026-12-08](digest/2026/12-08.md)
 - [2026-12-07](digest/2026/12-07.md)
 - [2026-12-06](digest/2026/12-06.md)
