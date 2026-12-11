@@ -4,44 +4,45 @@
 
 ---
 
-## Днес (2026-12-10)
+## Днес (2026-12-11)
 
-През последната седмица се наблюдава силно нарастване на AI-агентски инструменти и специализирани добавки за Blender, заедно с множество игрови оверлеи и утилити за квантова финансова математика. Темите включват генеративни 3D/2.5D ефекти, детерминистично тестване, геокодиране и съвместимост на игри. Общо взето трендът е към автоматизация, визуализация и нискониво инструментарство за разработчици и играчи.
+Тази седмица преобладават проекти за локални AI модели и безцензурирани генератори, както и множество неофициални „enhanced“ форкове на популярни Windows утилити. Вижда се нарастване на браузърни AI демонстрации и инструменти за разработчици, включвайки спецификации за софтуерни фабрики и плъгини за Claude Code. Освен това се появяват нови решения за аудио обработка, икон дизайн и анонимност в мрежата.
 
 | # | Проект | Тема | Какво е | Език | Звезди |
 |---|---|---|---|---|---|
-| 1 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | Инструменти | Колекция от 50 формули и 148 Python функции за квантово търговия и интервюта. | Python | ⭐ 2935 |
-| 2 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | Агенти | Live2D студио за AI агенти с лицево проследяване и многоезичен интерфейс. | TypeScript | ⭐ 1528 |
-| 3 | [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) | Друго | Без описание — неясно за какво е. | — | ⭐ 1194 |
-| 4 | [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain) | AI | Единствен фундаментален модел за EEG, MEG, iEEG, fMRI и fNIRS данни. | Jupyter Notebook | ⭐ 1063 |
-| 5 | [skuza-oss/vodka](https://github.com/skuza-oss/vodka) | Инструменти | Високопроизводителен слой за съвместимост на Windows D3D12 с Xbox Series. | HLSL | ⭐ 1007 |
-| 6 | [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) | Агенти | Превръща едно изображение в 2.5D паралакс реел с AI декомпозиция. | Python | ⭐ 483 |
-| 7 | [anomalyco/tear](https://github.com/anomalyco/tear) | Инструменти | Детерминистична симулация и моделно-базирано тестване за верификация на код. | TypeScript | ⭐ 465 |
-| 8 | [larpcity/larpcity-neo](https://github.com/larpcity/larpcity-neo) | Игри | Експериментална C++ версия на LarpCity за ролеви игри. | C++ | ⭐ 351 |
-| 9 | [mingzi206-gh/GemBridge](https://github.com/mingzi206-gh/GemBridge) | Агенти | Свързва облачни AI клиенти с локални репозитории през HTTPS и MCP. | Python | ⭐ 333 |
-| 10 | [marselnenaj/tachyon](https://github.com/marselnenaj/tachyon) | Данни | Бърз геокодер на целия свят в един Rust бинарен файл. | Rust | ⭐ 326 |
-| 11 | [haskaomni/koma-rig](https://github.com/haskaomni/koma-rig) | Друго | Без описание — неясно за какво е. | TypeScript | ⭐ 326 |
-| 12 | [xikhar/playbanana3](https://github.com/xikhar/playbanana3) | Инструменти | Превръща снимка и Nano Banana 3 карти в орбитабелна 3D сцена. | JavaScript | ⭐ 308 |
-| 13 | [free-hwid-spoofer-2026/hwid-spoofer-cs2-dota2-rust-valorant-apexlegends-robrun-fortnite-warzone-callofduty-pubg](https://github.com/free-hwid-spoofer-2026/hwid-spoofer-cs2-dota2-rust-valorant-apexlegends-robrun-fortnite-warzone-callofduty-pubg) | Сигурност | Спъфър за HWID в игри като CS2, Dota2, Valorant и др. | — | ⭐ 293 |
-| 14 | [eltirera1986/tumblewick-sim](https://github.com/eltirera1986/tumblewick-sim) | Инструменти | Blender добавка за симулация на кожа и твърди тела с опаковка. | — | ⭐ 293 |
-| 15 | [reutalmodil1979/clayvane-sculpt](https://github.com/reutalmodil1979/clayvane-sculpt) | Инструменти | Blender инструмент за дигитално лепене с 36 пресета и слоеве. | — | ⭐ 290 |
-| 16 | [glycanprenac1987/dota-2-lanecall-overlay](https://github.com/glycanprenac1987/dota-2-lanecall-overlay) | Игри | Dota 2 оверлей с таймери за руни, стакове, Roshan и гласови повиквания. | — | ⭐ 288 |
-| 17 | [preswithddragom1987/league-of-legends-queuehawk-tracker](https://github.com/preswithddragom1987/league-of-legends-queuehawk-tracker) | Игри | LoL лоби тракер с автоприем, авто избор/бан и статистики на играчи. | — | ⭐ 288 |
-| 18 | [quirucanne1971/dota-2-hourwarden-timer](https://github.com/quirucanne1971/dota-2-hourwarden-timer) | Игри | Dota 2 таймери за обекти с гласови сигнали и винаги-видим оверлей. | — | ⭐ 287 |
-| 19 | [taiparcufel1972/dota-2-wardcall-overlay](https://github.com/taiparcufel1972/dota-2-wardcall-overlay) | Игри | Dota 2 реално-времеви оверлей с таймери, гласови повиквания и помощ за драфт. | — | ⭐ 287 |
-| 20 | [italreustan1980/escape-from-tarkov-quietfuse-tracker](https://github.com/italreustan1980/escape-from-tarkov-quietfuse-tracker) | Игри | Escape from Tarkov рейд тракер с таймери, задачи и картови позиции. | — | ⭐ 285 |
-| 21 | [lipszuperna1977/quadloom-retopo](https://github.com/lipszuperna1977/quadloom-retopo) | Инструменти | Blender добавка за ретопология: квад ремешинг, полосови полигони и LOD. | — | ⭐ 285 |
-| 22 | [orkeveli1976/thicketry-scatter](https://github.com/orkeveli1976/thicketry-scatter) | Инструменти | Blender разпръскател за трева, цветя и дървета с Geometry Nodes. | — | ⭐ 285 |
-| 23 | [gnomisunpu1979/dollyard-camera](https://github.com/gnomisunpu1979/dollyard-camera) | Инструменти | Blender камера инструмент за доли, кранове, трептене и фокус. | — | ⭐ 284 |
-| 24 | [rehihyne1982/cowlick-hair](https://github.com/rehihyne1982/cowlick-hair) | Инструменти | Blender добавка за коса и мех с 48 пресета и шейдъри. | — | ⭐ 284 |
-| 25 | [rodelsverse1973/path-of-exile-2-shardlens-overlay](https://github.com/rodelsverse1973/path-of-exile-2-shardlens-overlay) | Игри | Path of Exile 2 оверлей за цени на предмети и валутен обмен. | — | ⭐ 282 |
+| 1 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | AI | Локален AI без цензура, инсталира се с една команда в Ollama. | Python | ⭐ 4776 |
+| 2 | [anshpay/simbox](https://github.com/anshpay/simbox) | Инструменти | Стартира iOS/macOS симулатори на Linux с почти нативна скорост. | Python | ⭐ 1870 |
+| 3 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | AI | Куриран списък от 89 безплатни AI API доставчици и 458 модела. | Python | ⭐ 1848 |
+| 4 | [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) | Инструменти | Декларативна спецификация за изграждане на софтуерни фабрики като код. | — | ⭐ 621 |
+| 5 | [papapitufo/atlas](https://github.com/papapitufo/atlas) | Инструменти | Плъгин за Claude Code, визуализиращ кодова база като вложени кутии. | JavaScript | ⭐ 550 |
+| 6 | [ampdonortrolley/antimicrox-Enhanced](https://github.com/ampdonortrolley/antimicrox-Enhanced) | Инструменти | Разширен форк на AntiMicroX с профили за игри и гироскопично насочване. | — | ⭐ 477 |
+| 7 | [Archmorattle/ExplorerPatcher-Enhanced](https://github.com/Archmorattle/ExplorerPatcher-Enhanced) | Инструменти | Удобен GUI за настройки на ExplorerPatcher с пресети и възможност за откат. | — | ⭐ 476 |
+| 8 | [ActivistHide/BorderlessGaming-Enhanced](https://github.com/ActivistHide/BorderlessGaming-Enhanced) | Игри | Пълноекранен прозорец без рамки за игри с HDR и DPI мащабиране. | — | ⭐ 475 |
+| 9 | [AmberVendorRuminate/btcrecover-Enhanced](https://github.com/AmberVendorRuminate/btcrecover-Enhanced) | Инструменти | Улеснен интерфейс за възстановяване на Bitcoin портфейли с GPU ускорение. | — | ⭐ 474 |
+| 10 | [Archivelyafill/ludusavi-Enhanced](https://github.com/Archivelyafill/ludusavi-Enhanced) | Инструменти | Автоматични криптирани бекъпи на игрови записи с синхронизация WebDAV/S3/SFTP. | — | ⭐ 472 |
+| 11 | [AdmiralForum50/QuickLook-Enhanced](https://github.com/AdmiralForum50/QuickLook-Enhanced) | Инструменти | Бърз преглед на 180+ формата с ниско RAM и GPU видео. | — | ⭐ 471 |
+| 12 | [agentassistantrouter/r2modman-Enhanced](https://github.com/agentassistantrouter/r2modman-Enhanced) | Инструменти | Мод мениджър със снимки, граф на зависимости и офлайн кеш. | — | ⭐ 470 |
+| 13 | [AreaScreenSteal/Optimizer-Enhanced](https://github.com/AreaScreenSteal/Optimizer-Enhanced) | Инструменти | Оптимизатор на Windows с профили, undo точки и карта на телеметрия. | — | ⭐ 468 |
+| 14 | [AlchemistModify/Sparrow-Wallet-Enhanced](https://github.com/AlchemistModify/Sparrow-Wallet-Enhanced) | Сигурност | Портативен Bitcoin портфейл с батч PSBT изплащания и хардуерна сигурност. | — | ⭐ 466 |
+| 15 | [AssassinMedicStage/vanitygen-plusplus-Enhanced](https://github.com/AssassinMedicStage/vanitygen-plusplus-Enhanced) | Инструменти | GUI генератор на vanity адреси за 100+ вериги с GPU/CPU планировчик. | — | ⭐ 465 |
+| 16 | [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) | Инструменти | Dynamic Island и стъклен док за Windows 11, написан на Rust. | Rust | ⭐ 432 |
+| 17 | [vovanphuc/HarmoChrono](https://github.com/vovanphuc/HarmoChrono) | AI | Реално-времевен аудио изолатор на глас с <9 ms латентност на CPU. | Python | ⭐ 416 |
+| 18 | [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design) | Инструменти | Умение за Claude Code/Codex/Cursor за създаване на SVG икони. | Python | ⭐ 416 |
+| 19 | [Jaciezyt/bot-avatar](https://github.com/Jaciezyt/bot-avatar) | Уеб | 2.5D WebGL аватар, следящ курсора с глава и очи. | JavaScript | ⭐ 412 |
+| 20 | [sarwarner/dark-social-attribution](https://github.com/sarwarner/dark-social-attribution) | Данни | Claude Code умение за атрибуция на тъмен социален трафик от времеви редове. | Python | ⭐ 353 |
+| 21 | [borealisalastor-byte/ai-vision-lab](https://github.com/borealisalastor-byte/ai-vision-lab) | AI | Браузърно откриване на 191 обекта с YOLO-World и ONNX Runtime Web. | Python | ⭐ 326 |
+| 22 | [antfu/sketch-svg-match](https://github.com/antfu/sketch-svg-match) | Инструменти | Движък за свободно чертане и визуално съвпадение на SVG икони. | TypeScript | ⭐ 321 |
+| 23 | [TaobaoTmall-AlgorithmProducts/wearact](https://github.com/TaobaoTmall-AlgorithmProducts/wearact) | Друго | Без описание — неясно за какво е. | Python | ⭐ 317 |
+| 24 | [byJoey/cfnew-node](https://github.com/byJoey/cfnew-node) | Инструменти | VLESS възел на Node.js за безплатен PaaS deployment с CFnew оптимизация. | JavaScript | ⭐ 300 |
+| 25 | [vipeak/vipeak-ai-intro](https://github.com/vipeak/vipeak-ai-intro) | AI | NSFW AI видео API с множество модели и кредитно фактуриране. | — | ⭐ 296 |
 
-_Нови публични проекти, създадени след 2026-12-03, подредени по звезди; всеки проект влиза само веднъж._
+_Нови публични проекти, създадени след 2026-12-04, подредени по звезди; всеки проект влиза само веднъж._
 
 ---
 
 ## Архив
 
+- [2026-12-11](digest/2026/12-11.md)
 - [2026-12-10](digest/2026/12-10.md)
 - [2026-12-09](digest/2026/12-09.md)
 - [2026-12-08](digest/2026/12-08.md)
