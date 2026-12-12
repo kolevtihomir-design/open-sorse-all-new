@@ -4,44 +4,45 @@
 
 ---
 
-## Днес (2026-12-11)
+## Днес (2026-12-12)
 
-Тази седмица преобладават проекти за локални AI модели и безцензурирани генератори, както и множество неофициални „enhanced“ форкове на популярни Windows утилити. Вижда се нарастване на браузърни AI демонстрации и инструменти за разработчици, включвайки спецификации за софтуерни фабрики и плъгини за Claude Code. Освен това се появяват нови решения за аудио обработка, икон дизайн и анонимност в мрежата.
+Тази седмица най-бързо набират звезди проекти за локално стартиране на големи езикови модели, генерация на музика и видео, както и инструменти за автоматизация и сигурност. Забелязва се нарастване на AI-агенти за търговия, моддинг на игри и хардуер, и нови езици за системно програмиране. Общ тренд е преместването на изчисленията на крайните устройства и отварянето на специализирани данни.
 
 | # | Проект | Тема | Какво е | Език | Звезди |
 |---|---|---|---|---|---|
-| 1 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | AI | Локален AI без цензура, инсталира се с една команда в Ollama. | Python | ⭐ 4776 |
-| 2 | [anshpay/simbox](https://github.com/anshpay/simbox) | Инструменти | Стартира iOS/macOS симулатори на Linux с почти нативна скорост. | Python | ⭐ 1870 |
-| 3 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | AI | Куриран списък от 89 безплатни AI API доставчици и 458 модела. | Python | ⭐ 1848 |
-| 4 | [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) | Инструменти | Декларативна спецификация за изграждане на софтуерни фабрики като код. | — | ⭐ 621 |
-| 5 | [papapitufo/atlas](https://github.com/papapitufo/atlas) | Инструменти | Плъгин за Claude Code, визуализиращ кодова база като вложени кутии. | JavaScript | ⭐ 550 |
-| 6 | [ampdonortrolley/antimicrox-Enhanced](https://github.com/ampdonortrolley/antimicrox-Enhanced) | Инструменти | Разширен форк на AntiMicroX с профили за игри и гироскопично насочване. | — | ⭐ 477 |
-| 7 | [Archmorattle/ExplorerPatcher-Enhanced](https://github.com/Archmorattle/ExplorerPatcher-Enhanced) | Инструменти | Удобен GUI за настройки на ExplorerPatcher с пресети и възможност за откат. | — | ⭐ 476 |
-| 8 | [ActivistHide/BorderlessGaming-Enhanced](https://github.com/ActivistHide/BorderlessGaming-Enhanced) | Игри | Пълноекранен прозорец без рамки за игри с HDR и DPI мащабиране. | — | ⭐ 475 |
-| 9 | [AmberVendorRuminate/btcrecover-Enhanced](https://github.com/AmberVendorRuminate/btcrecover-Enhanced) | Инструменти | Улеснен интерфейс за възстановяване на Bitcoin портфейли с GPU ускорение. | — | ⭐ 474 |
-| 10 | [Archivelyafill/ludusavi-Enhanced](https://github.com/Archivelyafill/ludusavi-Enhanced) | Инструменти | Автоматични криптирани бекъпи на игрови записи с синхронизация WebDAV/S3/SFTP. | — | ⭐ 472 |
-| 11 | [AdmiralForum50/QuickLook-Enhanced](https://github.com/AdmiralForum50/QuickLook-Enhanced) | Инструменти | Бърз преглед на 180+ формата с ниско RAM и GPU видео. | — | ⭐ 471 |
-| 12 | [agentassistantrouter/r2modman-Enhanced](https://github.com/agentassistantrouter/r2modman-Enhanced) | Инструменти | Мод мениджър със снимки, граф на зависимости и офлайн кеш. | — | ⭐ 470 |
-| 13 | [AreaScreenSteal/Optimizer-Enhanced](https://github.com/AreaScreenSteal/Optimizer-Enhanced) | Инструменти | Оптимизатор на Windows с профили, undo точки и карта на телеметрия. | — | ⭐ 468 |
-| 14 | [AlchemistModify/Sparrow-Wallet-Enhanced](https://github.com/AlchemistModify/Sparrow-Wallet-Enhanced) | Сигурност | Портативен Bitcoin портфейл с батч PSBT изплащания и хардуерна сигурност. | — | ⭐ 466 |
-| 15 | [AssassinMedicStage/vanitygen-plusplus-Enhanced](https://github.com/AssassinMedicStage/vanitygen-plusplus-Enhanced) | Инструменти | GUI генератор на vanity адреси за 100+ вериги с GPU/CPU планировчик. | — | ⭐ 465 |
-| 16 | [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) | Инструменти | Dynamic Island и стъклен док за Windows 11, написан на Rust. | Rust | ⭐ 432 |
-| 17 | [vovanphuc/HarmoChrono](https://github.com/vovanphuc/HarmoChrono) | AI | Реално-времевен аудио изолатор на глас с <9 ms латентност на CPU. | Python | ⭐ 416 |
-| 18 | [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design) | Инструменти | Умение за Claude Code/Codex/Cursor за създаване на SVG икони. | Python | ⭐ 416 |
-| 19 | [Jaciezyt/bot-avatar](https://github.com/Jaciezyt/bot-avatar) | Уеб | 2.5D WebGL аватар, следящ курсора с глава и очи. | JavaScript | ⭐ 412 |
-| 20 | [sarwarner/dark-social-attribution](https://github.com/sarwarner/dark-social-attribution) | Данни | Claude Code умение за атрибуция на тъмен социален трафик от времеви редове. | Python | ⭐ 353 |
-| 21 | [borealisalastor-byte/ai-vision-lab](https://github.com/borealisalastor-byte/ai-vision-lab) | AI | Браузърно откриване на 191 обекта с YOLO-World и ONNX Runtime Web. | Python | ⭐ 326 |
-| 22 | [antfu/sketch-svg-match](https://github.com/antfu/sketch-svg-match) | Инструменти | Движък за свободно чертане и визуално съвпадение на SVG икони. | TypeScript | ⭐ 321 |
-| 23 | [TaobaoTmall-AlgorithmProducts/wearact](https://github.com/TaobaoTmall-AlgorithmProducts/wearact) | Друго | Без описание — неясно за какво е. | Python | ⭐ 317 |
-| 24 | [byJoey/cfnew-node](https://github.com/byJoey/cfnew-node) | Инструменти | VLESS възел на Node.js за безплатен PaaS deployment с CFnew оптимизация. | JavaScript | ⭐ 300 |
-| 25 | [vipeak/vipeak-ai-intro](https://github.com/vipeak/vipeak-ai-intro) | AI | NSFW AI видео API с множество модели и кредитно фактуриране. | — | ⭐ 296 |
+| 1 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | AI | Генерира цели песни от текст локално, по-бързо от реално време. | Python | ⭐ 1171 |
+| 2 | [MeshInfiltratorGuide/Lossless-Scaling-2026](https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026) | Инструменти | Мащабира изображения и видео без загуба на качество на множество платформи. | HTML | ⭐ 1024 |
+| 3 | [anomalyco/blood](https://github.com/anomalyco/blood) | Инструменти | Нов системен език с нула unsafe, типизирани ефекти и самокомпилатор. | — | ⭐ 947 |
+| 4 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) | Агенти | Обучава квантова търговия и стартира AI агенти за реално трейдинг. | Python | ⭐ 797 |
+| 5 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | Инструменти | Колекция от 630 анимационни стилове на C++ за бърза адаптация. | C++ | ⭐ 531 |
+| 6 | [HamRadioDude/NanoVNA-DipStick](https://github.com/HamRadioDude/NanoVNA-DipStick) | Инструменти | Фърмуер за NanoVNA-H4: бърз анализ на антени с калибрация. | C | ⭐ 447 |
+| 7 | [seek0999v2/Polaris](https://github.com/seek0999v2/Polaris) | Игри | Безплатен Fortnite спътник: магазин, карта, шансове и патчове офлайн. | JavaScript | ⭐ 407 |
+| 8 | [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) | Инструменти | Превръща macOS Gemini.app в фонов CLI/MCP под агент за код. | Python | ⭐ 384 |
+| 9 | [erick-hj010/vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub) | Инструменти | Автоматизира VPN Gate нодове в стабилен Mihomo абонамент с ротация. | Python | ⭐ 358 |
+| 10 | [matedor159/almacen-mvp](https://github.com/matedor159/almacen-mvp) | Инструменти | Локален складов мениджър за Windows: инвентар, движения, ваучери и Excel. | C# | ⭐ 344 |
+| 11 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) | Друго | Без описание — неясно за какво е. | Objective-C | ⭐ 335 |
+| 12 | [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything) | Данни | Превръща всякакви данни в верифицирана онтология с проследяване на източника. | Rust | ⭐ 334 |
+| 13 | [openface-ai/openface](https://github.com/openface-ai/openface) | Друго | Без описание — неясно за какво е. | Go | ⭐ 328 |
+| 14 | [ThinkOffApp/tensorfold-iphone](https://github.com/ThinkOffApp/tensorfold-iphone) | AI | Офлайн чат с Qwen4-35B-A3B на 8 GB iPhone чрез Metal. | Swift | ⭐ 326 |
+| 15 | [Jonnyhlkw/muse-xkit](https://github.com/Jonnyhlkw/muse-xkit) | Агенти | Безплатен X инструментариум за AI агенти: четене, търсене, трендове. | Python | ⭐ 321 |
+| 16 | [AdityaKodez/winkfold](https://github.com/AdityaKodez/winkfold) | Уеб | Аватар студио и SVG библиотека за уеб приложения. | TypeScript | ⭐ 312 |
+| 17 | [kaomei/explainer-video](https://github.com/kaomei/explainer-video) | Инструменти | Генерира 1080p 3D видео и YouTube обяснения от един промпт без API такси. | HTML | ⭐ 301 |
+| 18 | [LAP87/OpenDJI](https://github.com/LAP87/OpenDJI) | Инструменти | Отворени изследвания и моддинг фреймворк за DJI Goggles N3/3. | C | ⭐ 299 |
+| 19 | [HRuiCcc/RuiC-MusicDock](https://github.com/HRuiCcc/RuiC-MusicDock) | Инструменти | Локално първо мултиизточник музикален работен плот с беззагубни изтегляния. | Python | ⭐ 297 |
+| 20 | [AabyssZG/NemesIIS-CVE-2026-142748](https://github.com/AabyssZG/NemesIIS-CVE-2026-142748) | Сигурност | Експлоит за CVE-2026-142748 в IIS уязвимост. | Python | ⭐ 293 |
+| 21 | [lmdk321321/AI-API-Gateway-Rankings](https://github.com/lmdk321321/AI-API-Gateway-Rankings) | Данни | Сравнява AI API шлюзове по цени и обща стойност. | HTML | ⭐ 284 |
+| 22 | [ka1qux/clancy-larp](https://github.com/ka1qux/clancy-larp) | Игри | Съвместимостен слой за стартиране на Xbox Series игри на Windows (D3D12). | HLSL | ⭐ 280 |
+| 23 | [richardsondx/lean-canadian-law](https://github.com/richardsondx/lean-canadian-law) | Образование | Канадско федерално право в Lean 4: структурирани данни с проверени референции. | Lean | ⭐ 277 |
+| 24 | [iw4p/ketab-ocr](https://github.com/iw4p/ketab-ocr) | Данни | Бърз и точен OCR запечатани персийски текстове чрез ONNX. | Python | ⭐ 271 |
+| 25 | [lxe/inference-optimization](https://github.com/lxe/inference-optimization) | AI | Библиотека за оптимизация на инференс с ранкинг и read-only API. | JavaScript | ⭐ 270 |
 
-_Нови публични проекти, създадени след 2026-12-04, подредени по звезди; всеки проект влиза само веднъж._
+_Нови публични проекти, създадени след 2026-12-05, подредени по звезди; всеки проект влиза само веднъж._
 
 ---
 
 ## Архив
 
+- [2026-12-12](digest/2026/12-12.md)
 - [2026-12-11](digest/2026/12-11.md)
 - [2026-12-10](digest/2026/12-10.md)
 - [2026-12-09](digest/2026/12-09.md)
