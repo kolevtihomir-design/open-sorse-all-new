@@ -4,44 +4,45 @@
 
 ---
 
-## Днес (2026-12-12)
+## Днес (2026-12-13)
 
-Тази седмица най-бързо набират звезди проекти за локално стартиране на големи езикови модели, генерация на музика и видео, както и инструменти за автоматизация и сигурност. Забелязва се нарастване на AI-агенти за търговия, моддинг на игри и хардуер, и нови езици за системно програмиране. Общ тренд е преместването на изчисленията на крайните устройства и отварянето на специализирани данни.
+През последната седмица се наблюдава силно нарастване на проекти за AI агенти, промпт инженеринг и автоматизиран сигурностен анализ. Повечето нови репозитарии предлагат локални работни среди, CLI инструменти и SDK-та за биометрия и генеративно видео. Тенденцията е към open-source решения за приватност, игри на мобилни платформи и рекурсивно самообучение на модели.
 
 | # | Проект | Тема | Какво е | Език | Звезди |
 |---|---|---|---|---|---|
-| 1 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | AI | Генерира цели песни от текст локално, по-бързо от реално време. | Python | ⭐ 1171 |
-| 2 | [MeshInfiltratorGuide/Lossless-Scaling-2026](https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026) | Инструменти | Мащабира изображения и видео без загуба на качество на множество платформи. | HTML | ⭐ 1024 |
-| 3 | [anomalyco/blood](https://github.com/anomalyco/blood) | Инструменти | Нов системен език с нула unsafe, типизирани ефекти и самокомпилатор. | — | ⭐ 947 |
-| 4 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) | Агенти | Обучава квантова търговия и стартира AI агенти за реално трейдинг. | Python | ⭐ 797 |
-| 5 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | Инструменти | Колекция от 630 анимационни стилове на C++ за бърза адаптация. | C++ | ⭐ 531 |
-| 6 | [HamRadioDude/NanoVNA-DipStick](https://github.com/HamRadioDude/NanoVNA-DipStick) | Инструменти | Фърмуер за NanoVNA-H4: бърз анализ на антени с калибрация. | C | ⭐ 447 |
-| 7 | [seek0999v2/Polaris](https://github.com/seek0999v2/Polaris) | Игри | Безплатен Fortnite спътник: магазин, карта, шансове и патчове офлайн. | JavaScript | ⭐ 407 |
-| 8 | [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) | Инструменти | Превръща macOS Gemini.app в фонов CLI/MCP под агент за код. | Python | ⭐ 384 |
-| 9 | [erick-hj010/vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub) | Инструменти | Автоматизира VPN Gate нодове в стабилен Mihomo абонамент с ротация. | Python | ⭐ 358 |
-| 10 | [matedor159/almacen-mvp](https://github.com/matedor159/almacen-mvp) | Инструменти | Локален складов мениджър за Windows: инвентар, движения, ваучери и Excel. | C# | ⭐ 344 |
-| 11 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) | Друго | Без описание — неясно за какво е. | Objective-C | ⭐ 335 |
-| 12 | [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything) | Данни | Превръща всякакви данни в верифицирана онтология с проследяване на източника. | Rust | ⭐ 334 |
-| 13 | [openface-ai/openface](https://github.com/openface-ai/openface) | Друго | Без описание — неясно за какво е. | Go | ⭐ 328 |
-| 14 | [ThinkOffApp/tensorfold-iphone](https://github.com/ThinkOffApp/tensorfold-iphone) | AI | Офлайн чат с Qwen4-35B-A3B на 8 GB iPhone чрез Metal. | Swift | ⭐ 326 |
-| 15 | [Jonnyhlkw/muse-xkit](https://github.com/Jonnyhlkw/muse-xkit) | Агенти | Безплатен X инструментариум за AI агенти: четене, търсене, трендове. | Python | ⭐ 321 |
-| 16 | [AdityaKodez/winkfold](https://github.com/AdityaKodez/winkfold) | Уеб | Аватар студио и SVG библиотека за уеб приложения. | TypeScript | ⭐ 312 |
-| 17 | [kaomei/explainer-video](https://github.com/kaomei/explainer-video) | Инструменти | Генерира 1080p 3D видео и YouTube обяснения от един промпт без API такси. | HTML | ⭐ 301 |
-| 18 | [LAP87/OpenDJI](https://github.com/LAP87/OpenDJI) | Инструменти | Отворени изследвания и моддинг фреймворк за DJI Goggles N3/3. | C | ⭐ 299 |
-| 19 | [HRuiCcc/RuiC-MusicDock](https://github.com/HRuiCcc/RuiC-MusicDock) | Инструменти | Локално първо мултиизточник музикален работен плот с беззагубни изтегляния. | Python | ⭐ 297 |
-| 20 | [AabyssZG/NemesIIS-CVE-2026-142748](https://github.com/AabyssZG/NemesIIS-CVE-2026-142748) | Сигурност | Експлоит за CVE-2026-142748 в IIS уязвимост. | Python | ⭐ 293 |
-| 21 | [lmdk321321/AI-API-Gateway-Rankings](https://github.com/lmdk321321/AI-API-Gateway-Rankings) | Данни | Сравнява AI API шлюзове по цени и обща стойност. | HTML | ⭐ 284 |
-| 22 | [ka1qux/clancy-larp](https://github.com/ka1qux/clancy-larp) | Игри | Съвместимостен слой за стартиране на Xbox Series игри на Windows (D3D12). | HLSL | ⭐ 280 |
-| 23 | [richardsondx/lean-canadian-law](https://github.com/richardsondx/lean-canadian-law) | Образование | Канадско федерално право в Lean 4: структурирани данни с проверени референции. | Lean | ⭐ 277 |
-| 24 | [iw4p/ketab-ocr](https://github.com/iw4p/ketab-ocr) | Данни | Бърз и точен OCR запечатани персийски текстове чрез ONNX. | Python | ⭐ 271 |
-| 25 | [lxe/inference-optimization](https://github.com/lxe/inference-optimization) | AI | Библиотека за оптимизация на инференс с ранкинг и read-only API. | JavaScript | ⭐ 270 |
+| 1 | [ShintoKosei/Opusetta](https://github.com/ShintoKosei/Opusetta) | Сигурност | Модул за защита на региона и средата на Android чрез LSPosed. | Kotlin | ⭐ 767 |
+| 2 | [huami1314/Facet](https://github.com/huami1314/Facet) | Инструменти | Утилита за персонализация на Wallet, статус бар и система на iOS. | Swift | ⭐ 660 |
+| 3 | [mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept) | AI | Инструмент за прогнозиране на приемане на статии в топ AI конференции. | Python | ⭐ 595 |
+| 4 | [lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab) | Уеб | Реално-времево рендериране на объемни облаци в WebGL 2. | JavaScript | ⭐ 452 |
+| 5 | [anomalyco/baku](https://github.com/anomalyco/baku) | Инструменти | Headless Blender демон с CLI и JavaScript API за агенти. | Rust | ⭐ 422 |
+| 6 | [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) | AI | Колекция от 662 AI умения за генериране на видео от код. | Python | ⭐ 421 |
+| 7 | [O2eg/prompt-and-agent-engineering](https://github.com/O2eg/prompt-and-agent-engineering) | Образование | Ръководство за промпт инженеринг и разработка с AI агенти. | Python | ⭐ 419 |
+| 8 | [leejy2006/plumb](https://github.com/leejy2006/plumb) | Инструменти | 15 проверки без зависимости за валидация на роботски данни. | Python | ⭐ 373 |
+| 9 | [Dgkncn/antigravity-breakarmor](https://github.com/Dgkncn/antigravity-breakarmor) | Инструменти | Набор за бързо разгръщане на Google Antigravity с автоматични актуализации. | Python | ⭐ 362 |
+| 10 | [SamG-Coder/ProcThreeTree](https://github.com/SamG-Coder/ProcThreeTree) | Друго | Без описание — неясно за какво е. | JavaScript | ⭐ 335 |
+| 11 | [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) | Сигурност | Автономна система с агенти за изследване на 0-day уязвимости. | Python | ⭐ 324 |
+| 12 | [xsser/agx](https://github.com/xsser/agx) | Агенти | Мост между Gemini Web Agent и Antigravity под-агенти за по-голяма квота. | Python | ⭐ 283 |
+| 13 | [juzinailao/XMGO](https://github.com/juzinailao/XMGO) | Инструменти | iOS приложение за безплатно слушане на аудиокниги от Хималая без реклами. | Dart | ⭐ 272 |
+| 14 | [FONSmartChain/fsc-signet](https://github.com/FONSmartChain/fsc-signet) | Инструменти | Лек мениджър за Ethereum ключове и RPC клиент на Elixir. | Elixir | ⭐ 269 |
+| 15 | [DeepNeuron/open-recursion](https://github.com/DeepNeuron/open-recursion) | AI | Фреймворк за рекурсивно самоусъвършенстване и автономно науково откриване. | Python | ⭐ 267 |
+| 16 | [egoist/motionscript](https://github.com/egoist/motionscript) | Инструменти | CLI за рендериране на програмни видеа от JS/TS/JSX/TSX. | Go | ⭐ 259 |
+| 17 | [bubugx/lumo](https://github.com/bubugx/lumo) | Агенти | Локален AI работен плот с поддръжка за агенти и плъгини. | TypeScript | ⭐ 256 |
+| 18 | [machina-exm/machinas-ugc-studio](https://github.com/machina-exm/machinas-ugc-studio) | Агенти | Локално AI студио за UGC с четири агентски умения. | TypeScript | ⭐ 254 |
+| 19 | [Ni-zav/nedo-blender](https://github.com/Ni-zav/nedo-blender) | Инструменти | Невронен симулатор за кърпа и меки тела в Blender. | Python | ⭐ 253 |
+| 20 | [sahib453/WinMac](https://github.com/sahib453/WinMac) | Игри | Стартиране на Xbox игри на Apple Silicon Mac чрез Metal и Wine. | HLSL | ⭐ 252 |
+| 21 | [51bodila/jailbreak-ai](https://github.com/51bodila/jailbreak-ai) | AI | Инструмент за премахване на откази и странични ефекти от големи езикови модели. | Python | ⭐ 251 |
+| 22 | [i-han9/PureTune](https://github.com/i-han9/PureTune) | Инструменти | Лек Windows музикален плеър на .NET 10 WPF с BASS. | C# | ⭐ 250 |
+| 23 | [FaceOnLive/Face-Liveness-Detection-SDK-Windows](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Windows) | Сигурност | SDK за откриване на живи лица и анти-спуфинг на Windows. | Python | ⭐ 241 |
+| 24 | [OrangeOrcaDraws/gemini-chan-antigravity-pet](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet) | Инструменти | Плъгин за десктоп питомец Gemini-chan в Antigravity с анимации. | JavaScript | ⭐ 240 |
+| 25 | [FaceOnLive/Face-Recognition-SDK-ReactNative](https://github.com/FaceOnLive/Face-Recognition-SDK-ReactNative) | Сигурност | React Native SDK за офлайн разпознаване на лица и живост. | TypeScript | ⭐ 240 |
 
-_Нови публични проекти, създадени след 2026-12-05, подредени по звезди; всеки проект влиза само веднъж._
+_Нови публични проекти, създадени след 2026-12-06, подредени по звезди; всеки проект влиза само веднъж._
 
 ---
 
 ## Архив
 
+- [2026-12-13](digest/2026/12-13.md)
 - [2026-12-12](digest/2026/12-12.md)
 - [2026-12-11](digest/2026/12-11.md)
 - [2026-12-10](digest/2026/12-10.md)
