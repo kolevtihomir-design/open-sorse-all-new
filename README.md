@@ -4,44 +4,45 @@
 
 ---
 
-## Днес (2026-12-14)
+## Днес (2026-12-16)
 
-Тази седмица най-бързо набират звезди проекти за автономни AI агенти и техните фреймуърци, както и инструменти за игрова разработка и графика. Наблюжава се нарастване на локално изпълнявани AI модели, криптографски портфейли и уеб технологии като Portable Markdown. Тенденцията е към интеграция на AI в реално време, сигурност и създаване на съдържание без нужда от сложен софтуер.
+Тази седмица се наблюдава силно нарастване на open-source AI агенти за управление на десктоп чрез глас и екран, като алтернативи на OpenAI Skydive. Появяват се инструменти за поверителност, финансов анализ, крипто терминали, AR приложения и локални модели за кодване и реч. Тенденцията е към локално изпълнение, крос-платформеност и липса на API ключове.
 
 | # | Проект | Тема | Какво е | Език | Звезди |
 |---|---|---|---|---|---|
-| 1 | [philschmidd/veyra-wallet](https://github.com/philschmidd/veyra-wallet) | Сигурност | Криптовалютен портфейл с пост-квантови подписи и AES-256 криптиране. | TypeScript | ⭐ 1217 |
-| 2 | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | Игри | Агентска умение за пикселни 2D спрайтове за игри. | Python | ⭐ 613 |
-| 3 | [Intelfy-Co/virality-skills](https://github.com/Intelfy-Co/virality-skills) | Агенти | Агентски умения за вирални игри, започващи с Roblox икони. | Python | ⭐ 437 |
-| 4 | [Lunarion31/Sweep](https://github.com/Lunarion31/Sweep) | Инструменти | Безплатен чистител и монитор за съхранение на Mac. | Swift | ⭐ 379 |
-| 5 | [portable-markdown/pmd-rs](https://github.com/portable-markdown/pmd-rs) | Инструменти | Референция на Portable Markdown (PMD) на Rust. | Rust | ⭐ 351 |
-| 6 | [future-agi/omega](https://github.com/future-agi/omega) | Агенти | Фреймуърк за дългоработещи самоусъвършенстващи се автономни AI агенти. | TypeScript | ⭐ 347 |
-| 7 | [VGLALALA/vodka-rdna](https://github.com/VGLALALA/vodka-rdna) | Игри | Съвместимостен слой за Xbox Series на AMD Radeon карти. | Rust | ⭐ 304 |
-| 8 | [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | AI | Колекция от 2908 творби с GPT-6.3 Astra и ресурси. | JavaScript | ⭐ 292 |
-| 9 | [z1k1z/school-widget](https://github.com/z1k1z/school-widget) | Образование | Виджет за учебно разписание на iPhone чрез Scriptable. | JavaScript | ⭐ 290 |
-| 10 | [chasmlol/reflex2-framewarp-reshade](https://github.com/chasmlol/reflex2-framewarp-reshade) | Игри | ReShade добавка за NVIDIA Reflex 2 Frame Warp в Cyberpunk 2077. | C++ | ⭐ 270 |
-| 11 | [locraftapp/locavatar](https://github.com/locraftapp/locavatar) | AI | Локални AI аватари в реално време на устройството. | C++ | ⭐ 264 |
-| 12 | [thita-ai/take-home-assignments](https://github.com/thita-ai/take-home-assignments) | Образование | Реални тестови задачи от топ технологични компании за подготовка. | Python | ⭐ 252 |
-| 13 | [AFangTeam/TriBody-Agents](https://github.com/AFangTeam/TriBody-Agents) | Агенти | Мулти-агентско табло и 3D орбита с автоматично проследяване. | Python | ⭐ 251 |
-| 14 | [HyunSeob/droidpod](https://github.com/HyunSeob/droidpod) | Агенти | Превръща запасен Android в отдалечен MCP сървър за AI агенти. | Java | ⭐ 248 |
-| 15 | [portable-markdown/spec](https://github.com/portable-markdown/spec) | Инструменти | Спецификация на Portable Markdown (PMD) като един текстов файл. | — | ⭐ 247 |
-| 16 | [sahenjp/RustXNG](https://github.com/sahenjp/RustXNG) | AI | Самохостнат мета-търсач и grounding движък за AI агенти. | Rust | ⭐ 245 |
-| 17 | [lurkar/just-add-z](https://github.com/lurkar/just-add-z) | AI | 3D работно пространство, управлявано от Claude: модели от снимки и анимации. | JavaScript | ⭐ 244 |
-| 18 | [Edigax/PS5-LiteJB](https://github.com/Edigax/PS5-LiteJB) | Сигурност | Офлайн WebKit автозареждач за PS5 (3.00–13.60) с payload мениджър. | JavaScript | ⭐ 244 |
-| 19 | [egeozin/open-scenes](https://github.com/egeozin/open-scenes) | Уеб | Превръща единична снимка в физически симулиран 60fps WebGPU свят. | Python | ⭐ 240 |
-| 20 | [Infatoshi/cs2.c](https://github.com/Infatoshi/cs2.c) | Игри | Чист C/C++/CUDA двигател и ray-traced рендерер за Counter-Strike 2. | Cuda | ⭐ 239 |
-| 21 | [Leonxlnx/watershed](https://github.com/Leonxlnx/watershed) | Друго | 40-секунден 4K60 аерен филм от процедурални 3D пейзажи. | Python | ⭐ 238 |
-| 22 | [Kuberwastaken/leanvidhan](https://github.com/Kuberwastaken/leanvidhan) | Образование | Формална верификация на Индийската конституция в Lean. | Lean | ⭐ 237 |
-| 23 | [MassLab-SII/WorldAAKit](https://github.com/MassLab-SII/WorldAAKit) | AI | Единен инструментариум за оценка на световни модели: зрение, видео, роботи. | Python | ⭐ 235 |
-| 24 | [qiayuanl/roto](https://github.com/qiayuanl/roto) | AI | Цялостно SQP претаргетиране на човешко движение към хуманоидни роботи. | Python | ⭐ 234 |
-| 25 | [soflomart/proof-of-humanity](https://github.com/soflomart/proof-of-humanity) | Сигурност | Web4: човешки слой с доказателство за личност и защита от AI краулери. | TypeScript | ⭐ 233 |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Агенти | Гласов и екранен агент за macOS, алтернатива на OpenAI Skydive. | Python | ⭐ 6737 |
+| 2 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | Агенти | Експериментален гласов/текстов контрол на десктоп за macOS, Windows, Linux. | JavaScript | ⭐ 874 |
+| 3 | [ds-kimi/keytremor](https://github.com/ds-kimi/keytremor) | Сигурност | Чете натискане на клавиши чрез сензори на MacBook за игра и защита. | Python | ⭐ 508 |
+| 4 | [bharinosha/portfolio-analysis](https://github.com/bharinosha/portfolio-analysis) | Данни | CLI инструмент за анализ на портфейл от американски акции с метрики и симулации. | Python | ⭐ 483 |
+| 5 | [vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa) | Друго | Без описание — неясно за какво е. | Python | ⭐ 471 |
+| 6 | [IdentityCop/car-negotiation-skill](https://github.com/IdentityCop/car-negotiation-skill) | Друго | Без описание — неясно за какво е. | — | ⭐ 464 |
+| 7 | [RitOnchain/awesome-free-fable](https://github.com/RitOnchain/awesome-free-fable) | AI | Локален AI за кодване, базиран на Fable 5, без API ключ. | Python | ⭐ 417 |
+| 8 | [11charts/11charts-app](https://github.com/11charts/11charts-app) | Инструменти | Безплатен терминал за order flow на криптовалути с графики и replay. | — | ⭐ 334 |
+| 9 | [icodehq/icode-dive](https://github.com/icodehq/icode-dive) | Агенти | Локален крос-платформен runtime за компютърно управление, алтернатива на Skydive. | Go | ⭐ 330 |
+| 10 | [joranemla/hotd0g-files](https://github.com/joranemla/hotd0g-files) | Инструменти | Файлов браузър за iOS 15-27. | Objective-C | ⭐ 313 |
+| 11 | [priyankavergadia/fde-cookbook](https://github.com/priyankavergadia/fde-cookbook) | Образование | Книга с 30 рецепти за AI системен дизайн и кариера. | Python | ⭐ 296 |
+| 12 | [iliaoke/AntiGravity-Unlocked](https://github.com/iliaoke/AntiGravity-Unlocked) | Инструменти | Инструмент за отключване на регионални ограничения на Google Antigravity за Windows, macOS, Linux. | JavaScript | ⭐ 294 |
+| 13 | [budongdaimadejilao/BandPilot](https://github.com/budongdaimadejilao/BandPilot) | Инструменти | Android/iOS приложение за заключване на оптимални честотни ленти за мобилни мрежи. | Kotlin | ⭐ 284 |
+| 14 | [BraDeep-AI/AI-HotStuff](https://github.com/BraDeep-AI/AI-HotStuff) | AI | AI генератор за нецензурирани снимки и видеа. | — | ⭐ 282 |
+| 15 | [ardov/lumos-ar](https://github.com/ardov/lumos-ar) | Игри | AR приложение за управление на светлини с ръце на Meta Quest 3. | C++ | ⭐ 273 |
+| 16 | [yrlmz14/MacOS-on-Raspberry-Pi](https://github.com/yrlmz14/MacOS-on-Raspberry-Pi) | Друго | Без описание — неясно за какво е. | C | ⭐ 272 |
+| 17 | [dimzfrantic/Tele2Drive](https://github.com/dimzfrantic/Tele2Drive) | Инструменти | Използва Telegram като неограничен облачен диск за Windows. | JavaScript | ⭐ 270 |
+| 18 | [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts) | AI | Колекция от промпти за Muse AI изображение и видео с превю и JSON. | — | ⭐ 263 |
+| 19 | [cr545l/offidia](https://github.com/cr545l/offidia) | Инструменти | Еднофайлово HTML приложение за бележки без сървър и акаунт. | JavaScript | ⭐ 260 |
+| 20 | [ampm801031-ux/ninebot-tft-miui-firmware](https://github.com/ampm801031-ux/ninebot-tft-miui-firmware) | Друго | Архив на фърмуер за Ninebot TFT табло с Xiaomi тема. | — | ⭐ 259 |
+| 21 | [nogueiraaaabb/aura](https://github.com/nogueiraaaabb/aura) | Игри | Форк на larp за NVIDIA GTX 16 с поддръжка на DXR 1.0. | HLSL | ⭐ 258 |
+| 22 | [nyosegawa/irodori-cpu](https://github.com/nyosegawa/irodori-cpu) | AI | Бърз CPU-only runtime за Irodori-TTS и Muse. | C++ | ⭐ 255 |
+| 23 | [geohot0199/JEPA](https://github.com/geohot0199/JEPA) | Друго | Без описание — неясно за какво е. | Python | ⭐ 254 |
+| 24 | [Steelman-Labs/dexter](https://github.com/Steelman-Labs/dexter) | Агенти | Визуално-езиков-акционен модел за компютърно управление. | Python | ⭐ 250 |
+| 25 | [ProtonLumo/lumo-code](https://github.com/ProtonLumo/lumo-code) | Инструменти | Часна среда за кодване с фокус върху поверителност. | Rust | ⭐ 248 |
 
-_Нови публични проекти, създадени след 2026-12-07, подредени по звезди; всеки проект влиза само веднъж._
+_Нови публични проекти, създадени след 2026-12-09, подредени по звезди; всеки проект влиза само веднъж._
 
 ---
 
 ## Архив
 
+- [2026-12-16](digest/2026/12-16.md)
 - [2026-12-14](digest/2026/12-14.md)
 - [2026-12-13](digest/2026/12-13.md)
 - [2026-12-12](digest/2026/12-12.md)
