@@ -4,44 +4,45 @@
 
 ---
 
-## Днес (2026-12-19)
+## Днес (2026-12-20)
 
-Тази седмица доминират проекти за AI агенти и инструменти — от гласови асистенти за мобилни устройства до отворени магазини за Rust приложения с MCP сървъри. Вижда се нарастване на роботизирането чрез Real-to-Sim-to-Real системи и безцензурни генератори на изображения. Също така излизат безплатни каталози за AI услуги и експериментални нискониво изследвания.
+През последната седмица се представят новите open‑source проекти от GitHub, които се разпределят по теми като AI‑агенти, инструменти за 3D моделиране, аудио библиотеци, уеб и графични уеб приложения, както и решения за безплатни лицензи и торгови платформи. Тенденцията е към по‑леки, бездепентни и специализирани уеб‑и‑мобилни уеб приложения, подкрепени с ниска зависимост и високо‑производителност.
 
 | # | Проект | Тема | Какво е | Език | Звезди |
 |---|---|---|---|---|---|
-| 1 | [anthropics/rattle](https://github.com/anthropics/rattle) | AI | Без описание — неясно за какво е. | Rust | ⭐ 14621 |
-| 2 | [stefaniaeth2/uncensored-ai-photo-video-generator](https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator) | AI | Безцензурен AI генератор на изображения и видео за възрастни. | — | ⭐ 1097 |
-| 3 | [MURAD135/AgeBloom](https://github.com/MURAD135/AgeBloom) | Инструменти | Многоезичен калкулатор за възраст с обратен брояч и календари. | HTML | ⭐ 956 |
-| 4 | [facebookincubator/origami-oss](https://github.com/facebookincubator/origami-oss) | Инструменти | Meta's инструмент за дизайн и прототипиране на интерфейси. | Objective-C++ | ⭐ 575 |
-| 5 | [fundotinc/joyride](https://github.com/fundotinc/joyride) | Инструменти | Прототип за скайдайвинг на Android за фонов режим. | Kotlin | ⭐ 514 |
-| 6 | [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) | Агенти | Отворен магазин и пакетен мениджър за Rust приложения с MCP сървър. | Rust | ⭐ 485 |
-| 7 | [DanielOu1208/stardive](https://github.com/DanielOu1208/stardive) | Агенти | Гласов агент, управляващ iPhone в реално време на устройството. | Swift | ⭐ 471 |
-| 8 | [Prithvi-Web/cinematic-city-blender](https://github.com/Prithvi-Web/cinematic-city-blender) | Игри | 8K филм на Манхатън, създаден изцяло с код в Blender. | Python | ⭐ 385 |
-| 9 | [pridesupplieradjust/Lossless-Scaling-2026](https://github.com/pridesupplieradjust/Lossless-Scaling-2026) | Инструменти | Приложение за мащабиране на изображения и видео без загуба на качество. | HTML | ⭐ 383 |
-| 10 | [Linus-Ma/CryptoPerpML](https://github.com/Linus-Ma/CryptoPerpML) | Данни | Система за дълбоко обучение за тръгване на крипто перпетюал фючърси. | Python | ⭐ 355 |
-| 11 | [GTA-6-PC-Version-Port/.github](https://github.com/GTA-6-PC-Version-Port/.github) | Игри | Неофициален порт на GTA VI за PC — вероятно неавтентичен. | — | ⭐ 354 |
-| 12 | [alesha-pro/weird-silicon](https://github.com/alesha-pro/weird-silicon) | AI | Експерименти с невронни мрежи в H.264 декодери и GPU SASS нетове. | Python | ⭐ 354 |
-| 13 | [KhairallahA/awesome-free-ai](https://github.com/KhairallahA/awesome-free-ai) | AI | Куриран списък от 142 безплатни AI услуги и 94 LLM API. | Python | ⭐ 353 |
-| 14 | [inspatio/InSpatio-R2S2R](https://github.com/inspatio/InSpatio-R2S2R) | Агенти | Real-to-Sim-to-Real система за роботна манипулация и обучение. | Python | ⭐ 343 |
-| 15 | [sdk-snow/spitfire-audio-bbc-symphony-orchestra-pro](https://github.com/sdk-snow/spitfire-audio-bbc-symphony-orchestra-pro) | Друго | Оркестров примерен библиотека за музикална продукция на Windows. | Rust | ⭐ 336 |
-| 16 | [Web-lake/clo-enterprise-2026](https://github.com/Web-lake/clo-enterprise-2026) | Инструменти | Enterprise система за управление на документи за Windows. | Rust | ⭐ 333 |
-| 17 | [Okihu71/tracktion-waveform-13-free](https://github.com/Okihu71/tracktion-waveform-13-free) | Друго | Свободен DAW за многопосочно аудио запис, MIDI и микширане. | Rust | ⭐ 333 |
-| 18 | [vargasbhavesh838/eastwest-fab-four](https://github.com/vargasbhavesh838/eastwest-fab-four) | Друго | Виртуален инструмент в стил Beatles за Windows desktop. | Rust | ⭐ 332 |
-| 19 | [georgeruiz9434/eastwest-stormdrum-3](https://github.com/georgeruiz9434/eastwest-stormdrum-3) | Друго | Виртуален перкусионен инструмент за кинова музика и игри. | Rust | ⭐ 332 |
-| 20 | [Butlergerald04/eastwest-ministry-of-rock-2](https://github.com/Butlergerald04/eastwest-ministry-of-rock-2) | Друго | Виртуална библиотека с рок гитари, бас и барабани за скоринг. | Rust | ⭐ 332 |
-| 21 | [zainabnguyen/e-on-vue-xstream](https://github.com/zainabnguyen/e-on-vue-xstream) | Друго | Пакет за генериране на ландшафти с процедурно моделиране на терен. | Rust | ⭐ 332 |
-| 22 | [adriana-rivera/orchestral-tools-sineplayer](https://github.com/adriana-rivera/orchestral-tools-sineplayer) | Друго | Windows семплер за стрийминг на библиотеки с контрол за артикулации. | Rust | ⭐ 332 |
-| 23 | [blackdesign58/presonus-studio-one-7-artist](https://github.com/blackdesign58/presonus-studio-one-7-artist) | Друго | DAW за домашни студия — запис, аранжиране и микширане. | Rust | ⭐ 332 |
-| 24 | [New-tree07/arturia-efx-refract](https://github.com/New-tree07/arturia-efx-refract) | Друго | Плагин за разделяне, пичване и рекомбиниране на аудио в ефекти. | Rust | ⭐ 331 |
-| 25 | [arjunpillai22/spitfire-audio-symphonic-woodwinds](https://github.com/arjunpillai22/spitfire-audio-symphonic-woodwinds) | Друго | Примерен библиотека за оркестров дъвови инструменти с записани артикулации. | Rust | ⭐ 331 |
+| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | Друго | Лиценз, разрешава използването, освен от Anthropic. | — | ⭐ 6090 |
+| 2 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Инструменти | 3D моделиране, осветление и трасиране за AI агенти, без зависимости. | Python | ⭐ 1851 |
+| 3 | [emberian/swarmholler](https://github.com/emberian/swarmholler) | Данни | Офлайн търсене на книги и статии, изтегляне чрез BitTorrent или DOI. | Python | ⭐ 1596 |
+| 4 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Инструменти | Инсталира FairPlay креди за 3uTools, позволява пермасигнация на приложения. | Python | ⭐ 916 |
+| 5 | [TestingSpecialist999/Global-AI-API-Gateway-Rankings](https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings) | AI | Ранг листе за AI API‑прокси и средища. | — | ⭐ 662 |
+| 6 | [RitOnchain/opentick](https://github.com/RitOnchain/opentick) | Инструменти | Торгова платформа без регистрация, аналог на TradingView. | HTML | ⭐ 574 |
+| 7 | [Dreamulworship/Lossless-Scaling-2026](https://github.com/Dreamulworship/Lossless-Scaling-2026) | Инструменти | Уеб приложение за беззапазно увележдане на изображения и видеа. | HTML | ⭐ 489 |
+| 8 | [izulin/thinmatmul](https://github.com/izulin/thinmatmul) | Данни | Репозитория за изследване на тънко матрично умножение. | Lean | ⭐ 449 |
+| 9 | [sarika-app/audio-imperia-nucleus-lite](https://github.com/sarika-app/audio-imperia-nucleus-lite) | Инструменти | Компактна оркестрова библиотека за звукозаписи, предназначена за композитори. | Rust | ⭐ 400 |
+| 10 | [tc3lik/tracktion-biotek-3](https://github.com/tc3lik/tracktion-biotek-3) | Инструменти | Синтезатор, комбиниращ сэмплиране, субтрактивно и FM синтез. | Rust | ⭐ 399 |
+| 11 | [bobbybell93/cyberlink-director-suite-365](https://github.com/bobbybell93/cyberlink-director-suite-365) | Инструменти | Всекидневие видео и фото редактиране за Windows. | Rust | ⭐ 399 |
+| 12 | [arkadyteam/tracktion-hyperion](https://github.com/arkadyteam/tracktion-hyperion) | Инструменти | Полспектрална синтезаторна плагина за DAW‑ове. | Rust | ⭐ 399 |
+| 13 | [Deepcorehawk/bitwig-studio-5-3](https://github.com/Deepcorehawk/bitwig-studio-5-3) | Инструменти | Модулна DAW за производство и перформанс на музика. | Rust | ⭐ 398 |
+| 14 | [ksenia1993/beatsource-dj](https://github.com/ksenia1993/beatsource-dj) | Инструменти | Приложение за дидже, предлагаща стриминг библиотека и преглед на каталога. | Rust | ⭐ 398 |
+| 15 | [sameerpowell/ecamm-live-windows](https://github.com/sameerpowell/ecamm-live-windows) | Инструменти | Програма за живи трансляция с вебкамери, скрин и аудио. | Rust | ⭐ 398 |
+| 16 | [sdkbranchteam/algoriddim-djay-pro-ai-windows](https://github.com/sdkbranchteam/algoriddim-djay-pro-ai-windows) | Инструменти | DJ‑микшър с нейронно разделяне и многослойно миксинг. | Rust | ⭐ 398 |
+| 17 | [zhbozkurt/toon-boom-harmony-24-advanced](https://github.com/zhbozkurt/toon-boom-harmony-24-advanced) | Инструменти | 2D рагуинг и кадър‑по‑кадър анимация за студиа. | Rust | ⭐ 398 |
+| 18 | [High-old-link/clip-studio-tabmate](https://github.com/High-old-link/clip-studio-tabmate) | Инструменти | Шоркат за пене, мапваща мишар, зум и отменяй към хардуерни бутона. | Rust | ⭐ 398 |
+| 19 | [Leafbranchcore1991/native-instruments-supercharger-gt](https://github.com/Leafbranchcore1991/native-instruments-supercharger-gt) | Инструменти | Плагин за галата и сатурация на гитаре и бас. | Rust | ⭐ 398 |
+| 20 | [Corisl32/avid-pro-tools-sibelius-ultimate](https://github.com/Corisl32/avid-pro-tools-sibelius-ultimate) | Инструменти | Програма за нотация и гравюри на Парти за музична композиция. | Rust | ⭐ 398 |
+| 21 | [Laur403/ujam-virtual-bassist-rowdy-2](https://github.com/Laur403/ujam-virtual-bassist-rowdy-2) | Инструменти | Плагин, който изпълнява fingerstyle и pick bass по MIDI. | Rust | ⭐ 398 |
+| 22 | [mishrarashid2000/sgo-mistika-boutique](https://github.com/mishrarashid2000/sgo-mistika-boutique) | Инструменти | Сюита за цветоправяне и завършване в пост‑продукция. | Rust | ⭐ 398 |
+| 23 | [kenneth-bhatt/audio-imperia-chorus](https://github.com/kenneth-bhatt/audio-imperia-chorus) | Инструменти | Вокална оркестрова библиотека с многослойени части. | Rust | ⭐ 398 |
+| 24 | [Peoliveira5720/arturia-v-collection-11](https://github.com/Peoliveira5720/arturia-v-collection-11) | Инструменти | Сюита за виртуални аналогови синтезатори и клавиша. | Rust | ⭐ 398 |
+| 25 | [best-deep-sand-402/topaz-gigapixel-ai-7](https://github.com/best-deep-sand-402/topaz-gigapixel-ai-7) | Инструменти | Програма за увележдане на изображения с AI, без загуба детайла. | Rust | ⭐ 398 |
 
-_Нови публични проекти, създадени след 2026-12-12, подредени по звезди; всеки проект влиза само веднъж._
+_Нови публични проекти, създадени след 2026-12-13, подредени по звезди; всеки проект влиза само веднъж._
 
 ---
 
 ## Архив
 
+- [2026-12-20](digest/2026/12-20.md)
 - [2026-12-19](digest/2026/12-19.md)
 - [2026-12-18](digest/2026/12-18.md)
 - [2026-12-17](digest/2026/12-17.md)
