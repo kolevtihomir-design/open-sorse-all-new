@@ -4,44 +4,45 @@
 
 ---
 
-## Днес (2026-12-22)
+## Днес (2026-12-23)
 
-Тази седмица преобладават проекти за AI агенти и гласов контрол, инструменти за аудио/видео продукция, както и сигурностни утилити за сървъри и мобилни устройства. Много от новите репозитарии са написани на Rust и Swift, целящи десктоп и вградени системи.
+Тази седмица най-активните проекти са AI агенти за локална автоматизация на работния плот, гласово управление и мобилно управление на кодови асистенти. Повечето нови репозитарии са Windows инструменти за модове на популярни игри и профили. Също се виждат проекти за обратно инженерство, проникновено тестване и леки уеб браузъри.
 
 | # | Проект | Тема | Какво е | Език | Звезди |
 |---|---|---|---|---|---|
-| 1 | [21ar/open-ui](https://github.com/21ar/open-ui) | Друго | Без описание — неясно за какво е. | Swift | ⭐ 1203 |
-| 2 | [whstudio123/ChipCell](https://github.com/whstudio123/ChipCell) | Инструменти | Едночипова LTE базова станция на ESP32-S3 за тестове. | C | ⭐ 845 |
-| 3 | [openai/jillclimb](https://github.com/openai/jillclimb) | Инструменти | Експериментален JavaScript движък на Rust без външни зависимости. | Rust | ⭐ 694 |
-| 4 | [qybaihe/skyphone](https://github.com/qybaihe/skyphone) | Агенти | Стриймва Android екран към ChatGPT Skydive за гласови команди. | Rust | ⭐ 671 |
-| 5 | [shellus/phonelink](https://github.com/shellus/phonelink) | Инструменти | Самохостван Android повиквания и SMS през WebRTC в браузър. | Java | ⭐ 647 |
-| 6 | [JoasASantos/artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit) | Сигурност | Набор за разширение на ARTEX с умения, инструменти и профили. | Python | ⭐ 526 |
-| 7 | [stuible/disbar](https://github.com/stuible/disbar) | Инструменти | Скрива macOS System & App Protection Override Live Activity. | Swift | ⭐ 488 |
-| 8 | [cicinauramaya/NemesIIS-Mitigation](https://github.com/cicinauramaya/NemesIIS-Mitigation) | Сигурност | Автоматизирана митигация на уязвимост NemesIIS в IIS сървъри. | — | ⭐ 459 |
-| 9 | [Piwqust/BoltTorrent](https://github.com/Piwqust/BoltTorrent) | Инструменти | Бърз BitTorrent клиент за Windows и macOS с VPN kill switch. | Rust | ⭐ 456 |
-| 10 | [Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B) | AI | Мултимодален фундаментален модел за разбиране на физическия свят. | Python | ⭐ 446 |
-| 11 | [AlibabaResearch/SparkDiffusion](https://github.com/AlibabaResearch/SparkDiffusion) | AI | Унифицирано ускорение за видео и аудио генерация с FP8. | Python | ⭐ 436 |
-| 12 | [AryaBandhu/jiwa](https://github.com/AryaBandhu/jiwa) | Агенти | Отворен ChatGPT Skydive алтернативен агент за гласов контрол на Windows/Mac. | JavaScript | ⭐ 422 |
-| 13 | [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio) | AI | Комплект от 38 AI инструмента за моушън графика и 3D. | Shell | ⭐ 420 |
-| 14 | [loperdev/wingsuit](https://github.com/loperdev/wingsuit) | Агенти | Гласов AI агент за Mac, алтернатива на OpenAI Skydive. | Swift | ⭐ 407 |
-| 15 | [SyncDeploySea/toontrack-rock-foundry-sdx](https://github.com/SyncDeploySea/toontrack-rock-foundry-sdx) | Друго | Барабанен sample пакет за рок и метал продукция. | Rust | ⭐ 397 |
-| 16 | [qford1991/reason-studios-friktion](https://github.com/qford1991/reason-studios-friktion) | Друго | Физически модел на стрингове за реалистични еquimбент тонове. | Rust | ⭐ 397 |
-| 17 | [WindLabs66/vienna-symphonic-library-vienna-instruments-pro](https://github.com/WindLabs66/vienna-symphonic-library-vienna-instruments-pro) | Друго | Sample player и виртуален инструмент за оркестрална музика. | Rust | ⭐ 397 |
-| 18 | [Codjua59/vmix-hd](https://github.com/Codjua59/vmix-hd) | Инструменти | Набор за живо стрийминг и видео миксинг на Windows. | Rust | ⭐ 397 |
-| 19 | [cloudleafscript04/output-rev-x-loops](https://github.com/cloudleafscript04/output-rev-x-loops) | Друго | Библиотека с лъпове и сэмпли за хип-хоп продукция. | Rust | ⭐ 397 |
-| 20 | [Christinegunes/magix-spectralayers-pro-11](https://github.com/Christinegunes/magix-spectralayers-pro-11) | Друго | Аудио редактор за спектрален ремонт и unmixing. | Rust | ⭐ 397 |
-| 21 | [CarlRoberts19/soundiron-venus-symphonic-women-s-choir](https://github.com/CarlRoberts19/soundiron-venus-symphonic-women-s-choir) | Друго | Виртуален хор от сопрани и алти за филмова музика. | Rust | ⭐ 397 |
-| 22 | [Dutta-yogesh/movavi-video-converter-2025-premium](https://github.com/Dutta-yogesh/movavi-video-converter-2025-premium) | Инструменти | Видео конвертор с поддръжка на 180+ формата и batch. | Rust | ⭐ 396 |
-| 23 | [Danielapatel57/phase-one-capture-one-pro-25](https://github.com/Danielapatel57/phase-one-capture-one-pro-25) | Инструменти | RAW фото редактор с tethered shooting и цветова корекция. | Rust | ⭐ 396 |
-| 24 | [Saurabhdesign6/ardour-8](https://github.com/Saurabhdesign6/ardour-8) | Инструменти | Професионален DAW за мултитрек аудио редактиране и микс. | Rust | ⭐ 396 |
-| 25 | [shan-sanchez/eastwest-voices-of-soul](https://github.com/shan-sanchez/eastwest-voices-of-soul) | Друго | Вокална sample библиотека за soul и gospel музика. | Rust | ⭐ 396 |
+| 1 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | Агенти | Локален macOS агент за управление на компютъра без облак. | Swift | ⭐ 731 |
+| 2 | [RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow](https://github.com/RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow) | Игри | Windows редактор на запазени игри за Cyberpunk 2077. | — | ⭐ 514 |
+| 3 | [forwardartisantell/Polling-Pulse](https://github.com/forwardartisantell/Polling-Pulse) | Инструменти | Windows лаборатория за измерване на закъснение на геймпад. | — | ⭐ 513 |
+| 4 | [RamCarrierHelix/Lumafly-Lantern](https://github.com/RamCarrierHelix/Lumafly-Lantern) | Игри | Windows спътник за модпакети на Hollow Knight с офлайн проверки. | — | ⭐ 513 |
+| 5 | [Radianceunderspade/Converseen-Prism](https://github.com/Radianceunderspade/Converseen-Prism) | Инструменти | Windows пакетен образов процес с експорт на множество размери. | — | ⭐ 513 |
+| 6 | [Rayuifortress/Stardrop-Enhanced](https://github.com/Rayuifortress/Stardrop-Enhanced) | Игри | Windows планировчик на профили за Stardew Valley с модови бележки. | — | ⭐ 513 |
+| 7 | [RealmObelisk/AQUA-Studio](https://github.com/RealmObelisk/AQUA-Studio) | Инструменти | Windows работно пространство за параметричен EQ на Equalizer APO. | — | ⭐ 513 |
+| 8 | [RapidLordVestibule/SatisfactoryModManager-Foundry](https://github.com/RapidLordVestibule/SatisfactoryModManager-Foundry) | Игри | Windows планировчик на модове за Satisfactory с карти на зависимости. | — | ⭐ 513 |
+| 9 | [GiverDiscriminate/BG3ModManager-Chronicle](https://github.com/GiverDiscriminate/BG3ModManager-Chronicle) | Игри | Windows планировчик на ред на зареждане за Baldur’s Gate 3. | — | ⭐ 513 |
+| 10 | [khang99kl/orca](https://github.com/khang99kl/orca) | Агенти | Флот от ботове с паралелни сесии за Claude, Codex, Grok. | Python | ⭐ 512 |
+| 11 | [vunokfertoas/artex](https://github.com/vunokfertoas/artex) | Сигурност | Автономна AI система за проникновено тестване, самохоствана и Docker. | Python | ⭐ 512 |
+| 12 | [binkljinokef/rea](https://github.com/binkljinokef/rea) | Сигурност | Обратен инженер на приложения и бинарни файлове с CLI интеграция. | Python | ⭐ 502 |
+| 13 | [zeeekh35k/skills](https://github.com/zeeekh35k/skills) | Инструменти | Колекция от инженерни умения за AI агенти, готови за копиране. | Python | ⭐ 492 |
+| 14 | [starixs/StarDive](https://github.com/starixs/StarDive) | Агенти | Гласов контрол на Mac и Windows на китайски с AI агенти. | Python | ⭐ 475 |
+| 15 | [taehnkim/webxtract](https://github.com/taehnkim/webxtract) | Друго | Без описание — неясно за какво е. | JavaScript | ⭐ 475 |
+| 16 | [madriztra/Madify](https://github.com/madriztra/Madify) | Уеб | Лек уеб браузър за Windows на Rust с блокиране на реклами. | — | ⭐ 467 |
+| 17 | [yyexee/dsh-go](https://github.com/yyexee/dsh-go) | Агенти | Мобилно приложение за управление на DeepSeek Harness сесии. | Python | ⭐ 467 |
+| 18 | [bharinosha/t3code](https://github.com/bharinosha/t3code) | Агенти | Удалено управление на Claude Code и Codex от телефона. | Python | ⭐ 460 |
+| 19 | [kdrcoding/bmw-headunit-carplay](https://github.com/kdrcoding/bmw-headunit-carplay) | Инструменти | Windows приложение за инсталиране на CarPlay и Android Auto на BMW. | Rust | ⭐ 420 |
+| 20 | [tu95/Skypro](https://github.com/tu95/Skypro) | Сигурност | macOS инструмент за скриване на AI кликове от откриване от приложения. | Swift | ⭐ 418 |
+| 21 | [math-fournity/jailbreaks](https://github.com/math-fournity/jailbreaks) | Сигурност | Колекция от ресурси за джейлбрейк и сигурност. | — | ⭐ 415 |
+| 22 | [ktiays/UiUi](https://github.com/ktiays/UiUi) | Инструменти | Крос-платформен C++20 UI фреймворк за iOS, macOS, Android и Web. | C++ | ⭐ 414 |
+| 23 | [kevintngo/handcraft](https://github.com/kevintngo/handcraft) | Игри | 64 анимации на ръце за игри и 3D, 60 fps. | JavaScript | ⭐ 414 |
+| 24 | [voice-cursor/open-voice-cursor](https://github.com/voice-cursor/open-voice-cursor) | Агенти | Гласов контрол на Mac с отворен код и висока скорост. | Swift | ⭐ 403 |
+| 25 | [biomklfasery/decepticon](https://github.com/biomklfasery/decepticon) | Сигурност | Автономен AI червен екип агент за пълно проникновено тестване. | Python | ⭐ 398 |
 
-_Нови публични проекти, създадени след 2026-12-15, подредени по звезди; всеки проект влиза само веднъж._
+_Нови публични проекти, създадени след 2026-12-16, подредени по звезди; всеки проект влиза само веднъж._
 
 ---
 
 ## Архив
 
+- [2026-12-23](digest/2026/12-23.md)
 - [2026-12-22](digest/2026/12-22.md)
 - [2026-12-21](digest/2026/12-21.md)
 - [2026-12-20](digest/2026/12-20.md)
