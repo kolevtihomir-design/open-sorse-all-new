@@ -4,44 +4,45 @@
 
 ---
 
-## Днес (2026-12-26)
+## Днес (2026-12-27)
 
-През последната седмица се представят новите open‑source проекти от GitHub, включващи иновативни инструменти за AI, браузъри, OS за агенти, 3D упражнения и игри. Тенденцията се насочва към по‑автоматизирани и децентрализирани решения, включително Lossless Scaling, AI‑image/video сравнения и специализирани уеб‑скрейпъри. Техните звездички показват растеща популярност в нишате технологични общности.
+Днес се вижда голямо интереса към AI инструменти и агенти за кодиране, както и към аудио плъгини за Windows. Има нови проекти за сигурност на сървъри и компилатори. Тенденцията е към отворени инструменти за разработка и мултимедийна обработка.
 
 | # | Проект | Тема | Какво е | Език | Звезди |
 |---|---|---|---|---|---|
-| 1 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | Инструменти | Кодовят филмови съвставник, написания на Blood. | C | ⭐ 1383 |
-| 2 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | Уеб | Кръвения браузър без глава, поддържа автоматизация и Playwright. | JavaScript | ⭐ 1074 |
-| 3 | [pingdotgg/t3os](https://github.com/pingdotgg/t3os) | Агенти | Операционна система за AI агенти, проста и в ранния етап. | Python | ⭐ 1051 |
-| 4 | [Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2) | Инструменти | Надпътната кэш за бърз префикс в кода и езици. | Python | ⭐ 991 |
-| 5 | [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) | AI | Сравнява AI инструменти за генериране на изображения и видеа без филтри. | — | ⭐ 899 |
-| 6 | [cihataykas/talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) | Образование | 680 тренировъчни 3D упражнения с визуализация в уеб и мобилни приложения. | Python | ⭐ 858 |
-| 7 | [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) | Инструменти | Приложение за беззапазливое преразмеряване на изображения и видеа. | HTML | ⭐ 626 |
-| 8 | [gwevans/skills](https://github.com/gwevans/skills) | Агенти | Списък с умения за кодинг агенти. | — | ⭐ 607 |
-| 9 | [Abomination81/magic-scraper](https://github.com/Abomination81/magic-scraper) | Инструменти | Локален скрейпер за терминал, извлича JSON и CSV. | Python | ⭐ 571 |
-| 10 | [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) | Инструменти | Аниматирана макава указател, заменявайки стандартния курсор. | Swift | ⭐ 535 |
-| 11 | [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) | Инструменти | Непразен терминален проект на Objective-C. | Objective-C | ⭐ 501 |
-| 12 | [truezardfadilah/gta6-vodka-port](https://github.com/truezardfadilah/gta6-vodka-port) | Игри | Кроссплатформен модовач за GTA VI с управление на инсталацията. | — | ⭐ 492 |
-| 13 | [perfree/deskglaze](https://github.com/perfree/deskglaze) | Инструменти | Rust приложение без описание. | Rust | ⭐ 482 |
-| 14 | [jualatikah/rob](https://github.com/jualatikah/rob) | Игри | CSS проект за cheat overlay в играх. | CSS | ⭐ 469 |
-| 15 | [danielwh2/dormer](https://github.com/danielwh2/dormer) | Инструменти | Rust движък за рендеринг с WebKit и хардуерен медия за macOS. | Rust | ⭐ 422 |
-| 16 | [OnlyTerp/TerpPilot](https://github.com/OnlyTerp/TerpPilot) | Агенти | Голосов асистент за управление на ПК с локални LLM. | Python | ⭐ 414 |
-| 17 | [Fenix46/kstuff-ng-14.xx](https://github.com/Fenix46/kstuff-ng-14.xx) | Инструменти | PS5 kstuff-ng версия 14.xx, исторически проект. | C | ⭐ 413 |
-| 18 | [nyosegawa/muse-talk](https://github.com/nyosegawa/muse-talk) | Агенти | Приложение за разговор с AI характер, използвайки вашата реч. | TypeScript | ⭐ 395 |
-| 19 | [missuo/MitmCat](https://github.com/missuo/MitmCat) | Сигурност | Минимален iOS Network Extension с вграден Go MITM прокси. | Swift | ⭐ 389 |
-| 20 | [nishant-Tiwari24/notype](https://github.com/nishant-Tiwari24/notype) | Инструменти | Бесплатна приватна дикцияция за Mac, без клавиатура. | Swift | ⭐ 380 |
-| 21 | [cyriltovena/leech](https://github.com/cyriltovena/leech) | Инструменти | macOS диска експлорер, написана с Blood и Metal. | Objective-C | ⭐ 378 |
-| 22 | [taisuii/cve-2026-114015-capture](https://github.com/taisuii/cve-2026-114015-capture) | Сигурност | GUI инструмент за репродукция на CVE-2026-114015 MITM захват. | Go | ⭐ 375 |
-| 23 | [ZackO2o/WenFeng](https://github.com/ZackO2o/WenFeng) | AI | Rust LLM inference engine с CUDA за Blackwell и GB10. | Rust | ⭐ 369 |
-| 24 | [garycaogan/gary-hometown-3d](https://github.com/garycaogan/gary-hometown-3d) | Образование | Blender 3D сцена с AI видео преобразуване в тримерен модел. | Python | ⭐ 368 |
-| 25 | [bharinosha/deepseek-harness-pojia](https://github.com/bharinosha/deepseek-harness-pojia) | AI | Python плагин за DeepSeek Harness, управление на промпти и jailbreak. | Python | ⭐ 352 |
+| 1 | [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | AI | Сравнява AI платформи за генериране на NSFW картинки и видео, с акцент върху функции и цени. | — | ⭐ 2056 |
+| 2 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | Инструменти | Компилатор за езиците C и C++. | C++ | ⭐ 1279 |
+| 3 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | Инструменти | Позволява Windows на ARM64 приложения да работят на Android без виртуални машини. | C++ | ⭐ 927 |
+| 4 | [IroncladSec/NemesIIS-Mitigation](https://github.com/IroncladSec/NemesIIS-Mitigation) | Сигурност | Автоматизирано закриляване и защита на Microsoft IIS сървъри от уязвимост NemesIIS RCE. | — | ⭐ 655 |
+| 5 | [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | Друго | Без описание — неясно за какво е. | JavaScript | ⭐ 555 |
+| 6 | [ashhart/HKV](https://github.com/ashhart/HKV) | Друго | Без описание — неясно за какво е. | Python | ⭐ 536 |
+| 7 | [Het-Bhavsar/loop0](https://github.com/Het-Bhavsar/loop0) | Инструменти | Отворено ръчност без екран за измерване на пулс, ЕКГ и температура с данни и SDK. | Dart | ⭐ 513 |
+| 8 | [cscsearching/ai-api-price-calculator](https://github.com/cscsearching/ai-api-price-calculator) | Инструменти | Калкулатор и сравнение на цени за AI API превози и моделни достъпи. | JavaScript | ⭐ 473 |
+| 9 | [andrewtdiz/anime-pilot](https://github.com/andrewtdiz/anime-pilot) | Игри | Аниме персонаж, създаден с код в двигателя Clay Engine. | TypeScript | ⭐ 453 |
+| 10 | [jian-site/reveal-sound-spire](https://github.com/jian-site/reveal-sound-spire) | Инструменти | Синтезатор плъгин за Windows DAWs с двойни осцилатори и модулатори. | Rust | ⭐ 444 |
+| 11 | [putramartins6/opencode-ai](https://github.com/putramartins6/opencode-ai) | Агенти | Терминален AI агент за кодиране с маршрутизация на модели и автоматизация на задачи. | Rust | ⭐ 443 |
+| 12 | [jia-jeffrey-1997/relab-vsr-s24](https://github.com/jia-jeffrey-1997/relab-vsr-s24) | Инструменти | Инструмент за подобряване и възстановяване на нискоразделителен вертикален видео на Windows. | Rust | ⭐ 443 |
+| 13 | [georgetech4764/dmg-audio-limitless](https://github.com/georgetech4764/dmg-audio-limitless) | Инструменти | Аудио плъгин за мултипосочно ограничаване, наситеност и ограничаване на пика. | Rust | ⭐ 443 |
+| 14 | [mun0zsean/u-he-presswerk](https://github.com/mun0zsean/u-he-presswerk) | Инструменти | Процесор на динамика с компресия и наситеност за миксиране и мастеринг на Windows. | Rust | ⭐ 442 |
+| 15 | [raniadang1995/arturia-rev-tape](https://github.com/raniadang1995/arturia-rev-tape) | Инструменти | Плъгин за лента ехо и наситеност с контрол на скоростта и предусилител за Windows. | Rust | ⭐ 442 |
+| 16 | [Loopabe/fabfilter-pro-mb](https://github.com/Loopabe/fabfilter-pro-mb) | Инструменти | Мултипосочен динамичен плъгин за миксиране и мастеринг с до шест ленти. | Rust | ⭐ 442 |
+| 17 | [radhahughes3097/exponential-audio-symphony-3d](https://github.com/radhahughes3097/exponential-audio-symphony-3d) | Инструменти | Плъгин за объемен реверб, който поставя и смества източници в 3D пространство. | Rust | ⭐ 442 |
+| 18 | [bennettankit10/modal-labs](https://github.com/bennettankit10/modal-labs) | Инструменти | Serverless платформа за изчисляване, която стартира Python функции и мащабира GPU по изискване. | Rust | ⭐ 441 |
+| 19 | [emiliokapoor115/u-he-uhbik-f](https://github.com/emiliokapoor115/u-he-uhbik-f) | Инструменти | Плъгин за филтър ефект, който формира тона с резонантни филтри и модулация. | Rust | ⭐ 441 |
+| 20 | [krishnaghosh502/refact-ai](https://github.com/krishnaghosh502/refact-ai) | Агенти | AI асистент за преглед и рефакторинг на код с подкрепа на pull request и редактори. | Rust | ⭐ 441 |
+| 21 | [carolynparker6312/fabfilter-pro-q-3](https://github.com/carolynparker6312/fabfilter-pro-q-3) | Инструменти | Плъгин еqualizer за корекция на честочен баланс на потоци и цели миксове. | Rust | ⭐ 441 |
+| 22 | [Katherine-sanchez/soundtoys-alterboy](https://github.com/Katherine-sanchez/soundtoys-alterboy) | Инструменти | Плъгин за промяна на височина и формант за вокали и звуков дизайн на Windows. | Rust | ⭐ 441 |
+| 23 | [corerockhawk48/arturia-chorus-jun-6](https://github.com/corerockhawk48/arturia-chorus-jun-6) | Инструменти | Плъгин хорус ефект, който дебележава и разширява аудио с винтажна модулация. | Rust | ⭐ 441 |
+| 24 | [logicclient9921/valhalla-ubermod](https://github.com/logicclient9921/valhalla-ubermod) | Инструменти | Мулти-ефектен плъгин с закъснение, хорус и реверб за аудио продуктовие на Windows. | Rust | ⭐ 441 |
+| 25 | [dev-wind49/izotope-neutron-5](https://github.com/dev-wind49/izotope-neutron-5) | Инструменти | AI-помощен плъгин за миксиране и мастеринг с еqualizer, компресия и размаскиране. | Rust | ⭐ 440 |
 
-_Нови публични проекти, създадени след 2026-12-19, подредени по звезди; всеки проект влиза само веднъж._
+_Нови публични проекти, създадени след 2026-12-20, подредени по звезди; всеки проект влиза само веднъж._
 
 ---
 
 ## Архив
 
+- [2026-12-27](digest/2026/12-27.md)
 - [2026-12-26](digest/2026/12-26.md)
 - [2026-12-25](digest/2026/12-25.md)
 - [2026-12-24](digest/2026/12-24.md)
