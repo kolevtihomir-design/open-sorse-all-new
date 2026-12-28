@@ -4,44 +4,45 @@
 
 ---
 
-## Днес (2026-12-27)
+## Днес (2026-12-28)
 
-Днес се вижда голямо интереса към AI инструменти и агенти за кодиране, както и към аудио плъгини за Windows. Има нови проекти за сигурност на сървъри и компилатори. Тенденцията е към отворени инструменти за разработка и мултимедийна обработка.
+През последната седмица се представят новите open‑source проекти от GitHub, които се фокусират върху AI, агенти, инструменти и сигурност. Тенденцията е по‑голямо интегриране на AI в потребителски инструменти и по‑проста достъпност на специализирани уеб и мобилни решения.
 
 | # | Проект | Тема | Какво е | Език | Звезди |
 |---|---|---|---|---|---|
-| 1 | [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | AI | Сравнява AI платформи за генериране на NSFW картинки и видео, с акцент върху функции и цени. | — | ⭐ 2056 |
-| 2 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | Инструменти | Компилатор за езиците C и C++. | C++ | ⭐ 1279 |
-| 3 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | Инструменти | Позволява Windows на ARM64 приложения да работят на Android без виртуални машини. | C++ | ⭐ 927 |
-| 4 | [IroncladSec/NemesIIS-Mitigation](https://github.com/IroncladSec/NemesIIS-Mitigation) | Сигурност | Автоматизирано закриляване и защита на Microsoft IIS сървъри от уязвимост NemesIIS RCE. | — | ⭐ 655 |
-| 5 | [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | Друго | Без описание — неясно за какво е. | JavaScript | ⭐ 555 |
-| 6 | [ashhart/HKV](https://github.com/ashhart/HKV) | Друго | Без описание — неясно за какво е. | Python | ⭐ 536 |
-| 7 | [Het-Bhavsar/loop0](https://github.com/Het-Bhavsar/loop0) | Инструменти | Отворено ръчност без екран за измерване на пулс, ЕКГ и температура с данни и SDK. | Dart | ⭐ 513 |
-| 8 | [cscsearching/ai-api-price-calculator](https://github.com/cscsearching/ai-api-price-calculator) | Инструменти | Калкулатор и сравнение на цени за AI API превози и моделни достъпи. | JavaScript | ⭐ 473 |
-| 9 | [andrewtdiz/anime-pilot](https://github.com/andrewtdiz/anime-pilot) | Игри | Аниме персонаж, създаден с код в двигателя Clay Engine. | TypeScript | ⭐ 453 |
-| 10 | [jian-site/reveal-sound-spire](https://github.com/jian-site/reveal-sound-spire) | Инструменти | Синтезатор плъгин за Windows DAWs с двойни осцилатори и модулатори. | Rust | ⭐ 444 |
-| 11 | [putramartins6/opencode-ai](https://github.com/putramartins6/opencode-ai) | Агенти | Терминален AI агент за кодиране с маршрутизация на модели и автоматизация на задачи. | Rust | ⭐ 443 |
-| 12 | [jia-jeffrey-1997/relab-vsr-s24](https://github.com/jia-jeffrey-1997/relab-vsr-s24) | Инструменти | Инструмент за подобряване и възстановяване на нискоразделителен вертикален видео на Windows. | Rust | ⭐ 443 |
-| 13 | [georgetech4764/dmg-audio-limitless](https://github.com/georgetech4764/dmg-audio-limitless) | Инструменти | Аудио плъгин за мултипосочно ограничаване, наситеност и ограничаване на пика. | Rust | ⭐ 443 |
-| 14 | [mun0zsean/u-he-presswerk](https://github.com/mun0zsean/u-he-presswerk) | Инструменти | Процесор на динамика с компресия и наситеност за миксиране и мастеринг на Windows. | Rust | ⭐ 442 |
-| 15 | [raniadang1995/arturia-rev-tape](https://github.com/raniadang1995/arturia-rev-tape) | Инструменти | Плъгин за лента ехо и наситеност с контрол на скоростта и предусилител за Windows. | Rust | ⭐ 442 |
-| 16 | [Loopabe/fabfilter-pro-mb](https://github.com/Loopabe/fabfilter-pro-mb) | Инструменти | Мултипосочен динамичен плъгин за миксиране и мастеринг с до шест ленти. | Rust | ⭐ 442 |
-| 17 | [radhahughes3097/exponential-audio-symphony-3d](https://github.com/radhahughes3097/exponential-audio-symphony-3d) | Инструменти | Плъгин за объемен реверб, който поставя и смества източници в 3D пространство. | Rust | ⭐ 442 |
-| 18 | [bennettankit10/modal-labs](https://github.com/bennettankit10/modal-labs) | Инструменти | Serverless платформа за изчисляване, която стартира Python функции и мащабира GPU по изискване. | Rust | ⭐ 441 |
-| 19 | [emiliokapoor115/u-he-uhbik-f](https://github.com/emiliokapoor115/u-he-uhbik-f) | Инструменти | Плъгин за филтър ефект, който формира тона с резонантни филтри и модулация. | Rust | ⭐ 441 |
-| 20 | [krishnaghosh502/refact-ai](https://github.com/krishnaghosh502/refact-ai) | Агенти | AI асистент за преглед и рефакторинг на код с подкрепа на pull request и редактори. | Rust | ⭐ 441 |
-| 21 | [carolynparker6312/fabfilter-pro-q-3](https://github.com/carolynparker6312/fabfilter-pro-q-3) | Инструменти | Плъгин еqualizer за корекция на честочен баланс на потоци и цели миксове. | Rust | ⭐ 441 |
-| 22 | [Katherine-sanchez/soundtoys-alterboy](https://github.com/Katherine-sanchez/soundtoys-alterboy) | Инструменти | Плъгин за промяна на височина и формант за вокали и звуков дизайн на Windows. | Rust | ⭐ 441 |
-| 23 | [corerockhawk48/arturia-chorus-jun-6](https://github.com/corerockhawk48/arturia-chorus-jun-6) | Инструменти | Плъгин хорус ефект, който дебележава и разширява аудио с винтажна модулация. | Rust | ⭐ 441 |
-| 24 | [logicclient9921/valhalla-ubermod](https://github.com/logicclient9921/valhalla-ubermod) | Инструменти | Мулти-ефектен плъгин с закъснение, хорус и реверб за аудио продуктовие на Windows. | Rust | ⭐ 441 |
-| 25 | [dev-wind49/izotope-neutron-5](https://github.com/dev-wind49/izotope-neutron-5) | Инструменти | AI-помощен плъгин за миксиране и мастеринг с еqualizer, компресия и размаскиране. | Rust | ⭐ 440 |
+| 1 | [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | Инструменти | Канада‑One предлагае десет мини‑приложения с гайдове за транзит, времето и местни услуги в Канада. | JavaScript | ⭐ 1957 |
+| 2 | [geliatikah/robrun](https://github.com/geliatikah/robrun) | Игри | Robrun е безплатна утилита, която подобрява опита при популярни игри върху различни платформи. | CSS | ⭐ 988 |
+| 3 | [AgentlyLabs/OpenFactory](https://github.com/AgentlyLabs/OpenFactory) | AI | OpenFactory е отворен стандарт за AI фабрики, позволяваща свързване на различни AI инструменти в един терминал. | JavaScript | ⭐ 821 |
+| 4 | [devzeroo/PacketTriage](https://github.com/devzeroo/PacketTriage) | Сигурност | PacketTriage анализира PCAP файлове за идентифициране на мрежови проблеми. | JavaScript | ⭐ 777 |
+| 5 | [Ping-2o/lara-f2](https://github.com/Ping-2o/lara-f2) | Инструменти | Lara‑F2 е портирана към ANE ядрото toolbox за кастомизация. | Objective-C | ⭐ 628 |
+| 6 | [samyin999/busy-clawd](https://github.com/samyin999/busy-clawd) | Агенти | Busy‑Clawd е малък агент в Claude Code, който визуализира какво прави Claude. | TypeScript | ⭐ 615 |
+| 7 | [hawerjamon/gpt-pojia](https://github.com/hawerjamon/gpt-pojia) | AI | GPT‑Pojia предлага набори от break‑промпти за GPT, тестове и безплатна развёрка. | Python | ⭐ 583 |
+| 8 | [oy-ai/konyok](https://github.com/oy-ai/konyok) | AI | Konyok е Rust‑базирана LLM инференция за Mac с Apple silicon, 2× по‑бърза от llama.cpp. | Rust | ⭐ 563 |
+| 9 | [saieno/FF6-HD2D](https://github.com/saieno/FF6-HD2D) | Игри | FF6‑HD2D е неофициален HD‑2D плеєр за Final Fantasy VI на SNES. | — | ⭐ 551 |
+| 10 | [realMatthewhsu/folkbench-mcp](https://github.com/realMatthewhsu/folkbench-mcp) | Инструменти | Folkbench‑MCP е MCP сервер за тестване и сравнение на AI промпти в различни клиенти. | TypeScript | ⭐ 541 |
+| 11 | [eymenhuda/elnino-autoloader](https://github.com/eymenhuda/elnino-autoloader) | Инструменти | ElNino‑Autoloader е офлайн инсталатор за WebKit на PS5. | JavaScript | ⭐ 540 |
+| 12 | [sherwinvishesh/bungee](https://github.com/sherwinvishesh/bungee) | Агенти | Bungee е отворен десктоп агент, който позволява да прегледате и превърнете изпълнения. | TypeScript | ⭐ 535 |
+| 13 | [Angelydapeely56/Mystify](https://github.com/Angelydapeely56/Mystify) | Инструменти | Mystify е самостоятелен Spotify клиент за Windows, с кастомизиране и синхронизирани текстове. | Rust | ⭐ 495 |
+| 14 | [Keven-Crick/esp32-space-observatory](https://github.com/Keven-Crick/esp32-space-observatory) | Инструменти | Esp32‑Space‑Observatory е проєкт за прослушване на сателитите с ESP32‑C6 и антенна. | Python | ⭐ 480 |
+| 15 | [edwardevans59/audio-ease-speakerphone-2](https://github.com/edwardevans59/audio-ease-speakerphone-2) | Инструменти | Audio‑Ease Speakerphone 2 е плагин за Windows, имитиращ микрофон и динамик с импулсни кабинети. | Rust | ⭐ 470 |
+| 16 | [Arthuryadav/eventide-h3000-mkii](https://github.com/Arthuryadav/eventide-h3000-mkii) | Инструменти | Eventide‑H3000‑MkII е Windows плагин, който реконструира класичен хамонизатор с плавш и закъснение. | Rust | ⭐ 469 |
+| 17 | [px86-dev/Encore-Lite](https://github.com/px86-dev/Encore-Lite) | Инструменти | Encore‑Lite позволява изпълняване на нови приложения на iOS 16 и 17. | Swift | ⭐ 469 |
+| 18 | [linda-io-03/u-he-more-feedback-machine-2065](https://github.com/linda-io-03/u-he-more-feedback-machine-2065) | Инструменти | U‑He More Feedback Machine 2065 е Windows плагин за закъснение с двойни закъснения и модулна матрица. | Rust | ⭐ 469 |
+| 19 | [eastpatch1989/klanghelm-iv-giii](https://github.com/eastpatch1989/klanghelm-iv-giii) | Инструменти | Klanghelm‑IVGI 3 е Windows плагин за динамика и сатурация върху трекове. | Rust | ⭐ 467 |
+| 20 | [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) | Инструменти | Blood‑Native е фреймворк за нативни iOS/Android приложения с Expo, 13× по‑бърз от React Native. | TypeScript | ⭐ 467 |
+| 21 | [codefastbuild2000/plugin-alliance-ampeg-svt-3-pro](https://github.com/codefastbuild2000/plugin-alliance-ampeg-svt-3-pro) | Инструменти | Plugin Alliance Ampeg SVT 3 Pro е Windows плагин, имитиращ класичен уесен бас и EQ. | Rust | ⭐ 467 |
+| 22 | [jerryansari1992/bolt-diy](https://github.com/jerryansari1992/bolt-diy) | Инструменти | Bolt‑DIY е Windows приложение, което превръща стъпки за събиране в интерактивни инструкции. | Rust | ⭐ 467 |
+| 23 | [Ramonbrooks/xfer-cthulhu](https://github.com/Ramonbrooks/xfer-cthulhu) | Инструменти | Xfer‑Cthulhu е модулна плагин, който управлява параметрите на други инструменти чрез 128‑ стъпков последовател. | Rust | ⭐ 466 |
+| 24 | [lansaputra/soundtoys-little-microshift](https://github.com/lansaputra/soundtoys-little-microshift) | Инструменти | Little Microshift е плагин за Windows, който добавя плавш с трите голосове и контрол за широката стерео ширине. | Rust | ⭐ 466 |
+| 25 | [fatou-mitchell/refx-nexus-3](https://github.com/fatou-mitchell/refx-nexus-3) | Инструменти | Refx Nexus 3 е Windows приложение за маршрутизиране на индустриалния трафик с failover и диагностика. | Rust | ⭐ 466 |
 
-_Нови публични проекти, създадени след 2026-12-20, подредени по звезди; всеки проект влиза само веднъж._
+_Нови публични проекти, създадени след 2026-12-21, подредени по звезди; всеки проект влиза само веднъж._
 
 ---
 
 ## Архив
 
+- [2026-12-28](digest/2026/12-28.md)
 - [2026-12-27](digest/2026/12-27.md)
 - [2026-12-26](digest/2026/12-26.md)
 - [2026-12-25](digest/2026/12-25.md)
