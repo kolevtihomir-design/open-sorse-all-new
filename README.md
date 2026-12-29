@@ -4,44 +4,45 @@
 
 ---
 
-## Днес (2026-12-28)
+## Днес (2026-12-29)
 
-През последната седмица се представят новите open‑source проекти от GitHub, които се фокусират върху AI, агенти, инструменти и сигурност. Тенденцията е по‑голямо интегриране на AI в потребителски инструменти и по‑проста достъпност на специализирани уеб и мобилни решения.
+През последната седмица GitHub се прецърпи с новите отворени проекти, включително леки Android-емератори, AI‑агент стекове и широка гама от аудио‑плагъни. Тези разработки подчертават тенденциите за по‑ефективна инфраструктура, по‑прецизни модели за генериране на контент и по‑достъпни инструменти за разработчиците.
 
 | # | Проект | Тема | Какво е | Език | Звезди |
 |---|---|---|---|---|---|
-| 1 | [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | Инструменти | Канада‑One предлагае десет мини‑приложения с гайдове за транзит, времето и местни услуги в Канада. | JavaScript | ⭐ 1957 |
-| 2 | [geliatikah/robrun](https://github.com/geliatikah/robrun) | Игри | Robrun е безплатна утилита, която подобрява опита при популярни игри върху различни платформи. | CSS | ⭐ 988 |
-| 3 | [AgentlyLabs/OpenFactory](https://github.com/AgentlyLabs/OpenFactory) | AI | OpenFactory е отворен стандарт за AI фабрики, позволяваща свързване на различни AI инструменти в един терминал. | JavaScript | ⭐ 821 |
-| 4 | [devzeroo/PacketTriage](https://github.com/devzeroo/PacketTriage) | Сигурност | PacketTriage анализира PCAP файлове за идентифициране на мрежови проблеми. | JavaScript | ⭐ 777 |
-| 5 | [Ping-2o/lara-f2](https://github.com/Ping-2o/lara-f2) | Инструменти | Lara‑F2 е портирана към ANE ядрото toolbox за кастомизация. | Objective-C | ⭐ 628 |
-| 6 | [samyin999/busy-clawd](https://github.com/samyin999/busy-clawd) | Агенти | Busy‑Clawd е малък агент в Claude Code, който визуализира какво прави Claude. | TypeScript | ⭐ 615 |
-| 7 | [hawerjamon/gpt-pojia](https://github.com/hawerjamon/gpt-pojia) | AI | GPT‑Pojia предлага набори от break‑промпти за GPT, тестове и безплатна развёрка. | Python | ⭐ 583 |
-| 8 | [oy-ai/konyok](https://github.com/oy-ai/konyok) | AI | Konyok е Rust‑базирана LLM инференция за Mac с Apple silicon, 2× по‑бърза от llama.cpp. | Rust | ⭐ 563 |
-| 9 | [saieno/FF6-HD2D](https://github.com/saieno/FF6-HD2D) | Игри | FF6‑HD2D е неофициален HD‑2D плеєр за Final Fantasy VI на SNES. | — | ⭐ 551 |
-| 10 | [realMatthewhsu/folkbench-mcp](https://github.com/realMatthewhsu/folkbench-mcp) | Инструменти | Folkbench‑MCP е MCP сервер за тестване и сравнение на AI промпти в различни клиенти. | TypeScript | ⭐ 541 |
-| 11 | [eymenhuda/elnino-autoloader](https://github.com/eymenhuda/elnino-autoloader) | Инструменти | ElNino‑Autoloader е офлайн инсталатор за WebKit на PS5. | JavaScript | ⭐ 540 |
-| 12 | [sherwinvishesh/bungee](https://github.com/sherwinvishesh/bungee) | Агенти | Bungee е отворен десктоп агент, който позволява да прегледате и превърнете изпълнения. | TypeScript | ⭐ 535 |
-| 13 | [Angelydapeely56/Mystify](https://github.com/Angelydapeely56/Mystify) | Инструменти | Mystify е самостоятелен Spotify клиент за Windows, с кастомизиране и синхронизирани текстове. | Rust | ⭐ 495 |
-| 14 | [Keven-Crick/esp32-space-observatory](https://github.com/Keven-Crick/esp32-space-observatory) | Инструменти | Esp32‑Space‑Observatory е проєкт за прослушване на сателитите с ESP32‑C6 и антенна. | Python | ⭐ 480 |
-| 15 | [edwardevans59/audio-ease-speakerphone-2](https://github.com/edwardevans59/audio-ease-speakerphone-2) | Инструменти | Audio‑Ease Speakerphone 2 е плагин за Windows, имитиращ микрофон и динамик с импулсни кабинети. | Rust | ⭐ 470 |
-| 16 | [Arthuryadav/eventide-h3000-mkii](https://github.com/Arthuryadav/eventide-h3000-mkii) | Инструменти | Eventide‑H3000‑MkII е Windows плагин, който реконструира класичен хамонизатор с плавш и закъснение. | Rust | ⭐ 469 |
-| 17 | [px86-dev/Encore-Lite](https://github.com/px86-dev/Encore-Lite) | Инструменти | Encore‑Lite позволява изпълняване на нови приложения на iOS 16 и 17. | Swift | ⭐ 469 |
-| 18 | [linda-io-03/u-he-more-feedback-machine-2065](https://github.com/linda-io-03/u-he-more-feedback-machine-2065) | Инструменти | U‑He More Feedback Machine 2065 е Windows плагин за закъснение с двойни закъснения и модулна матрица. | Rust | ⭐ 469 |
-| 19 | [eastpatch1989/klanghelm-iv-giii](https://github.com/eastpatch1989/klanghelm-iv-giii) | Инструменти | Klanghelm‑IVGI 3 е Windows плагин за динамика и сатурация върху трекове. | Rust | ⭐ 467 |
-| 20 | [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) | Инструменти | Blood‑Native е фреймворк за нативни iOS/Android приложения с Expo, 13× по‑бърз от React Native. | TypeScript | ⭐ 467 |
-| 21 | [codefastbuild2000/plugin-alliance-ampeg-svt-3-pro](https://github.com/codefastbuild2000/plugin-alliance-ampeg-svt-3-pro) | Инструменти | Plugin Alliance Ampeg SVT 3 Pro е Windows плагин, имитиращ класичен уесен бас и EQ. | Rust | ⭐ 467 |
-| 22 | [jerryansari1992/bolt-diy](https://github.com/jerryansari1992/bolt-diy) | Инструменти | Bolt‑DIY е Windows приложение, което превръща стъпки за събиране в интерактивни инструкции. | Rust | ⭐ 467 |
-| 23 | [Ramonbrooks/xfer-cthulhu](https://github.com/Ramonbrooks/xfer-cthulhu) | Инструменти | Xfer‑Cthulhu е модулна плагин, който управлява параметрите на други инструменти чрез 128‑ стъпков последовател. | Rust | ⭐ 466 |
-| 24 | [lansaputra/soundtoys-little-microshift](https://github.com/lansaputra/soundtoys-little-microshift) | Инструменти | Little Microshift е плагин за Windows, който добавя плавш с трите голосове и контрол за широката стерео ширине. | Rust | ⭐ 466 |
-| 25 | [fatou-mitchell/refx-nexus-3](https://github.com/fatou-mitchell/refx-nexus-3) | Инструменти | Refx Nexus 3 е Windows приложение за маршрутизиране на индустриалния трафик с failover и диагностика. | Rust | ⭐ 466 |
+| 1 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | Инструменти | Лека Android-емератор, работаваща в 50 МБ RAM без VM. | C | ⭐ 1410 |
+| 2 | [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | Агенти | Свободен Windows стек за AI агенти, позволяващ създаване на изображения и видеа. | TypeScript | ⭐ 1404 |
+| 3 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | Друго | Приложение което прилага HarmonyOS без VM и root. | Kotlin | ⭐ 1005 |
+| 4 | [ApexAdmiralSwitch/Lossless-Scaling-Desktop](https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop) | Инструменти | Универсално приложение за беззагубно преразмеряване на изображения и видеа. | HTML | ⭐ 1000 |
+| 5 | [justinterviewed/interview-questions](https://github.com/justinterviewed/interview-questions) | Образование | Списък с реални въпроси за интервюта по компании, с отчети и дати. | Python | ⭐ 988 |
+| 6 | [AliSharjeell/BUADive](https://github.com/AliSharjeell/BUADive) | Агенти | Rust‑базиран AI‑агент за бързо използване на компютра, с глас и автоматизация. | Rust | ⭐ 822 |
+| 7 | [EddizEge/nobody](https://github.com/EddizEge/nobody) | — | A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans. | TypeScript | ⭐ 778 |
+| 8 | [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) | Агенти | Скил за анти‑slop и хора, който поддържа естествен глас в различни езици. | JavaScript | ⭐ 642 |
+| 9 | [SandAI-org/MAGI-2](https://github.com/SandAI-org/MAGI-2) | Инструменти | Код за инференция на отворения аудио‑видео модел MAGI‑2. | Python | ⭐ 584 |
+| 10 | [rain-commit-studio/fabfilter-total-bundle](https://github.com/rain-commit-studio/fabfilter-total-bundle) | — | FabFilter Total Bundle is a collection of audio plugins for mixing and mastering, bundling every FabFilter EQ, compressor, and reverb into one suite. | Rust | ⭐ 515 |
+| 11 | [crngo/mcp-cli](https://github.com/crngo/mcp-cli) | Инструменти | Комантен клиент за MCP сървъри, поддържащ инспектор и JSON конфигурация. | Rust | ⭐ 512 |
+| 12 | [hawkscripthub/waves-abbey-road-reverb-plates](https://github.com/hawkscripthub/waves-abbey-road-reverb-plates) | Инструменти | Виртуална плате реверб модела от Waves Abbey Road за аудио миксинг. | Rust | ⭐ 511 |
+| 13 | [orlovbeatriz211/arize-phoenix](https://github.com/orlovbeatriz211/arize-phoenix) | Агенти | Платформа за наблюдателност и оценка на LLM, събирай траси и отстранявай проблеми. | Rust | ⭐ 511 |
+| 14 | [martinvitaly/fabfilter-micro](https://github.com/martinvitaly/fabfilter-micro) | — | FabFilter Micro packages the company's compact filter plugin for Windows producers, built around a single resonant filter with an envelope follower and modulation options. | Rust | ⭐ 511 |
+| 15 | [alejandro-labs1989/universal-audio-plate-140](https://github.com/alejandro-labs1989/universal-audio-plate-140) | Инструменти | Плате реверб емулация плагън за Windows, подходящ за миксинг и мастеринг. | Rust | ⭐ 510 |
+| 16 | [Gnunes39/softube-tube-tech-cl-1b](https://github.com/Gnunes39/softube-tube-tech-cl-1b) | Инструменти | Оптичен компресор емулация за гладко намаляване на динамиката. | Rust | ⭐ 510 |
+| 17 | [OldDat4Bird05/langsmith](https://github.com/OldDat4Bird05/langsmith) | Агенти | Трасиране на LLM извиквания и оценка на агентите в Langsmith. | Rust | ⭐ 510 |
+| 18 | [moonio23/universal-audio-la-2a-classic](https://github.com/moonio23/universal-audio-la-2a-classic) | Инструменти | Оптичен компресор плагън за Windows с opto‑ячейка и модел на усилителя. | Rust | ⭐ 509 |
+| 19 | [l0ud-fox03/mastra-ai](https://github.com/l0ud-fox03/mastra-ai) | Агенти | TypeScript фреймворк за изграждане на AI агенти, workflow и RAG с трасировка. | Rust | ⭐ 509 |
+| 20 | [qiangc3lik16/waves-abbey-road-chambers](https://github.com/qiangc3lik16/waves-abbey-road-chambers) | Инструменти | Конволюционен реверб плагън от Waves Abbey Road Chambers за Windows. | Rust | ⭐ 508 |
+| 21 | [Dhruv-alvarez/tone2-electra-x3](https://github.com/Dhruv-alvarez/tone2-electra-x3) | Инструменти | Хибриден синтезатор с wavetable и FM за Windows, с многослойни осциллятори. | Rust | ⭐ 508 |
+| 22 | [pixelgood8656/devika](https://github.com/pixelgood8656/devika) | Агенти | Локален AI‑агент за разработчици, разбиващ задачи в стъпки и изпълняващ ги. | Rust | ⭐ 508 |
+| 23 | [noorpowell29/softube-chandler-germanium-compressor](https://github.com/noorpowell29/softube-chandler-germanium-compressor) | Инструменти | Аудио компресор плагън, репродуциращ Chandler Germanium хардуер. | Rust | ⭐ 508 |
+| 24 | [gracegomes252/arturia-stage-73-v](https://github.com/gracegomes252/arturia-stage-73-v) | Инструменти | Виртуален електрически пейн, моделиращ Rhodes Suitcase 73 с физическо моделиране. | Rust | ⭐ 508 |
+| 25 | [epopov07/refx-nexus-4](https://github.com/epopov07/refx-nexus-4) | Инструменти | Програмен синтезатор за генериране и слоеене на звуци в музикално производство. | Rust | ⭐ 507 |
 
-_Нови публични проекти, създадени след 2026-12-21, подредени по звезди; всеки проект влиза само веднъж._
+_Нови публични проекти, създадени след 2026-12-22, подредени по звезди; всеки проект влиза само веднъж._
 
 ---
 
 ## Архив
 
+- [2026-12-29](digest/2026/12-29.md)
 - [2026-12-28](digest/2026/12-28.md)
 - [2026-12-27](digest/2026/12-27.md)
 - [2026-12-26](digest/2026/12-26.md)
