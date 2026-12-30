@@ -4,44 +4,45 @@
 
 ---
 
-## Днес (2026-12-29)
+## Днес (2026-12-30)
 
-През последната седмица GitHub се прецърпи с новите отворени проекти, включително леки Android-емератори, AI‑агент стекове и широка гама от аудио‑плагъни. Тези разработки подчертават тенденциите за по‑ефективна инфраструктура, по‑прецизни модели за генериране на контент и по‑достъпни инструменти за разработчиците.
+През последната седмица се наблюдава силно нарастване на AI-ориентирани инструменти — от модели за аудио разделяне и генерация на промпти до jailbreak прокси и умения за AI агенти. Също така се появяват нискониво компилатори и мобилни емулатори, както и инструменти за сигурност на клипборда и локално повышаване на привилегии в Windows. Данните за H-1B визи и родословни изследвания допълват образа с отворени набори от данни. Общо взето трендът е към автоматизация, сигурност и отворени AI утилити.
 
 | # | Проект | Тема | Какво е | Език | Звезди |
 |---|---|---|---|---|---|
-| 1 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | Инструменти | Лека Android-емератор, работаваща в 50 МБ RAM без VM. | C | ⭐ 1410 |
-| 2 | [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | Агенти | Свободен Windows стек за AI агенти, позволяващ създаване на изображения и видеа. | TypeScript | ⭐ 1404 |
-| 3 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | Друго | Приложение което прилага HarmonyOS без VM и root. | Kotlin | ⭐ 1005 |
-| 4 | [ApexAdmiralSwitch/Lossless-Scaling-Desktop](https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop) | Инструменти | Универсално приложение за беззагубно преразмеряване на изображения и видеа. | HTML | ⭐ 1000 |
-| 5 | [justinterviewed/interview-questions](https://github.com/justinterviewed/interview-questions) | Образование | Списък с реални въпроси за интервюта по компании, с отчети и дати. | Python | ⭐ 988 |
-| 6 | [AliSharjeell/BUADive](https://github.com/AliSharjeell/BUADive) | Агенти | Rust‑базиран AI‑агент за бързо използване на компютра, с глас и автоматизация. | Rust | ⭐ 822 |
-| 7 | [EddizEge/nobody](https://github.com/EddizEge/nobody) | — | A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans. | TypeScript | ⭐ 778 |
-| 8 | [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) | Агенти | Скил за анти‑slop и хора, който поддържа естествен глас в различни езици. | JavaScript | ⭐ 642 |
-| 9 | [SandAI-org/MAGI-2](https://github.com/SandAI-org/MAGI-2) | Инструменти | Код за инференция на отворения аудио‑видео модел MAGI‑2. | Python | ⭐ 584 |
-| 10 | [rain-commit-studio/fabfilter-total-bundle](https://github.com/rain-commit-studio/fabfilter-total-bundle) | — | FabFilter Total Bundle is a collection of audio plugins for mixing and mastering, bundling every FabFilter EQ, compressor, and reverb into one suite. | Rust | ⭐ 515 |
-| 11 | [crngo/mcp-cli](https://github.com/crngo/mcp-cli) | Инструменти | Комантен клиент за MCP сървъри, поддържащ инспектор и JSON конфигурация. | Rust | ⭐ 512 |
-| 12 | [hawkscripthub/waves-abbey-road-reverb-plates](https://github.com/hawkscripthub/waves-abbey-road-reverb-plates) | Инструменти | Виртуална плате реверб модела от Waves Abbey Road за аудио миксинг. | Rust | ⭐ 511 |
-| 13 | [orlovbeatriz211/arize-phoenix](https://github.com/orlovbeatriz211/arize-phoenix) | Агенти | Платформа за наблюдателност и оценка на LLM, събирай траси и отстранявай проблеми. | Rust | ⭐ 511 |
-| 14 | [martinvitaly/fabfilter-micro](https://github.com/martinvitaly/fabfilter-micro) | — | FabFilter Micro packages the company's compact filter plugin for Windows producers, built around a single resonant filter with an envelope follower and modulation options. | Rust | ⭐ 511 |
-| 15 | [alejandro-labs1989/universal-audio-plate-140](https://github.com/alejandro-labs1989/universal-audio-plate-140) | Инструменти | Плате реверб емулация плагън за Windows, подходящ за миксинг и мастеринг. | Rust | ⭐ 510 |
-| 16 | [Gnunes39/softube-tube-tech-cl-1b](https://github.com/Gnunes39/softube-tube-tech-cl-1b) | Инструменти | Оптичен компресор емулация за гладко намаляване на динамиката. | Rust | ⭐ 510 |
-| 17 | [OldDat4Bird05/langsmith](https://github.com/OldDat4Bird05/langsmith) | Агенти | Трасиране на LLM извиквания и оценка на агентите в Langsmith. | Rust | ⭐ 510 |
-| 18 | [moonio23/universal-audio-la-2a-classic](https://github.com/moonio23/universal-audio-la-2a-classic) | Инструменти | Оптичен компресор плагън за Windows с opto‑ячейка и модел на усилителя. | Rust | ⭐ 509 |
-| 19 | [l0ud-fox03/mastra-ai](https://github.com/l0ud-fox03/mastra-ai) | Агенти | TypeScript фреймворк за изграждане на AI агенти, workflow и RAG с трасировка. | Rust | ⭐ 509 |
-| 20 | [qiangc3lik16/waves-abbey-road-chambers](https://github.com/qiangc3lik16/waves-abbey-road-chambers) | Инструменти | Конволюционен реверб плагън от Waves Abbey Road Chambers за Windows. | Rust | ⭐ 508 |
-| 21 | [Dhruv-alvarez/tone2-electra-x3](https://github.com/Dhruv-alvarez/tone2-electra-x3) | Инструменти | Хибриден синтезатор с wavetable и FM за Windows, с многослойни осциллятори. | Rust | ⭐ 508 |
-| 22 | [pixelgood8656/devika](https://github.com/pixelgood8656/devika) | Агенти | Локален AI‑агент за разработчици, разбиващ задачи в стъпки и изпълняващ ги. | Rust | ⭐ 508 |
-| 23 | [noorpowell29/softube-chandler-germanium-compressor](https://github.com/noorpowell29/softube-chandler-germanium-compressor) | Инструменти | Аудио компресор плагън, репродуциращ Chandler Germanium хардуер. | Rust | ⭐ 508 |
-| 24 | [gracegomes252/arturia-stage-73-v](https://github.com/gracegomes252/arturia-stage-73-v) | Инструменти | Виртуален електрически пейн, моделиращ Rhodes Suitcase 73 с физическо моделиране. | Rust | ⭐ 508 |
-| 25 | [epopov07/refx-nexus-4](https://github.com/epopov07/refx-nexus-4) | Инструменти | Програмен синтезатор за генериране и слоеене на звуци в музикално производство. | Rust | ⭐ 507 |
+| 1 | [constantterm/gln](https://github.com/constantterm/gln) | Друго | Без описание — неясно за какво е. | Lean | ⭐ 2008 |
+| 2 | [kklemon/gpucc](https://github.com/kklemon/gpucc) | Инструменти | Експериментален C компилатор, работещ изцяло на GPU. | Cuda | ⭐ 855 |
+| 3 | [WindySha/WinDroid](https://github.com/WindySha/WinDroid) | Инструменти | Стартиране на Windows 10 Mobile ARM64 на Android без root и VM. | C++ | ⭐ 853 |
+| 4 | [Hyori14/Test](https://github.com/Hyori14/Test) | Друго | Без описание — неясно за какво е. | — | ⭐ 727 |
+| 5 | [anomalyco/switchblade](https://github.com/anomalyco/switchblade) | Инструменти | Нативен клавиатурен стартов екран за macOS, Windows и Linux. | C | ⭐ 725 |
+| 6 | [facebookresearch/stem-fission](https://github.com/facebookresearch/stem-fission) | AI | Модел за разделяне на аудио източници: вокали, бас, барабани и др. | Python | ⭐ 641 |
+| 7 | [every-app/openhawk](https://github.com/every-app/openhawk) | Инструменти | Алтернатива на PostHog за продуктова аналитика, 10x по-едновременна и самонасочена. | TypeScript | ⭐ 558 |
+| 8 | [Motionsites-AI/cinematic-scroll](https://github.com/Motionsites-AI/cinematic-scroll) | Агенти | Умения за AI агенти за създаване на кинематографски уебсайтове при скролване. | JavaScript | ⭐ 550 |
+| 9 | [SenmuuuuW/dsh-Grind](https://github.com/SenmuuuuW/dsh-Grind) | Образование | Интерактивен бял таблан за обучение с DeepSeek Harness. | TypeScript | ⭐ 538 |
+| 10 | [SawellApp/Daily-H1B-Sponsorship-Positions-2027](https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027) | Данни | Списък с H-1B работни позиции за 2027 г. с данни за спонсори. | — | ⭐ 529 |
+| 11 | [lukaizj/prompt-gallery](https://github.com/lukaizj/prompt-gallery) | AI | Галерия с 27 000 AI промпти за изображения с преглед и търсене. | JavaScript | ⭐ 521 |
+| 12 | [paipiange2/easygame](https://github.com/paipiange2/easygame) | Инструменти | Инструмент за едноклик публикация на AI мини-игри в 17 платформи. | JavaScript | ⭐ 513 |
+| 13 | [stlin256/paper-broadside](https://github.com/stlin256/paper-broadside) | Данни | Отворен регистър за доказателства от научни публикации за военноморски теми. | Python | ⭐ 512 |
+| 14 | [jotage0410/genealogia-brasil](https://github.com/jotage0410/genealogia-brasil) | Образование | Инструменти и данни за родословно изследване на бразилски фамилии. | Python | ⭐ 502 |
+| 15 | [elsyegvirre/Clipboard-crypto-guard](https://github.com/elsyegvirre/Clipboard-crypto-guard) | Сигурност | Монитор за защита на клипборда в Windows от крипто-малдуер. | — | ⭐ 499 |
+| 16 | [LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check) | Сигурност | Проверка дали скритият устройствен чек на Claude Desktop е стартиран. | Python | ⭐ 498 |
+| 17 | [kolbicz/Cyanide-terminus](https://github.com/kolbicz/Cyanide-terminus) | Друго | Частен проект за разработка на Cyanide 2.0 / Terminus за iOS 27. | Objective-C | ⭐ 496 |
+| 18 | [elsyegvirre/Priv-esc-auditor](https://github.com/elsyegvirre/Priv-esc-auditor) | Сигурност | Автоматизиран аудит и корекция на локално повышаване на привилегии в Windows. | — | ⭐ 490 |
+| 19 | [parthkhxndelwal/whats-rs](https://github.com/parthkhxndelwal/whats-rs) | Инструменти | Неофициален десктоп клиент за WhatsApp, написан на Rust. | Rust | ⭐ 485 |
+| 20 | [joranemla/dsh-pojia](https://github.com/joranemla/dsh-pojia) | AI | Управление на промпти за DSH jailbreak с диагностика и откат. | Python | ⭐ 465 |
+| 21 | [ashhart/Orbit](https://github.com/ashhart/Orbit) | Инструменти | iOS приложение за управление на флота. | Swift | ⭐ 461 |
+| 22 | [kevinzhow/mili-tts](https://github.com/kevinzhow/mili-tts) | AI | Малък китайски невронен речев синтезатор на Rust и GGUF. | Rust | ⭐ 461 |
+| 23 | [Albert-Weasker/awesome-geo-benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks) | Данни | Отворен набор от данни за бенчмарк на AI видимост на брандове. | — | ⭐ 454 |
+| 24 | [wellmade-play/deepseek-jailbreak-proxy](https://github.com/wellmade-play/deepseek-jailbreak-proxy) | AI | Прокси за jailbreak на DeepSeek с откриване на отказ и retry. | Python | ⭐ 452 |
+| 25 | [aimrdy/dotta-experiments](https://github.com/aimrdy/dotta-experiments) | Агенти | Умение за Claude Code за създаване на 3D пиксел арт в hi-bit стил. | JavaScript | ⭐ 441 |
 
-_Нови публични проекти, създадени след 2026-12-22, подредени по звезди; всеки проект влиза само веднъж._
+_Нови публични проекти, създадени след 2026-12-23, подредени по звезди; всеки проект влиза само веднъж._
 
 ---
 
 ## Архив
 
+- [2026-12-30](digest/2026/12-30.md)
 - [2026-12-29](digest/2026/12-29.md)
 - [2026-12-28](digest/2026/12-28.md)
 - [2026-12-27](digest/2026/12-27.md)
