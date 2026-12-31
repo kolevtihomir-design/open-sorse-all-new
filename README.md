@@ -4,44 +4,45 @@
 
 ---
 
-## Днес (2026-12-30)
+## Днес (2026-12-31)
 
-През последната седмица се наблюдава силно нарастване на AI-ориентирани инструменти — от модели за аудио разделяне и генерация на промпти до jailbreak прокси и умения за AI агенти. Също така се появяват нискониво компилатори и мобилни емулатори, както и инструменти за сигурност на клипборда и локално повышаване на привилегии в Windows. Данните за H-1B визи и родословни изследвания допълват образа с отворени набори от данни. Общо взето трендът е към автоматизация, сигурност и отворени AI утилити.
+Това седмицата е доминирана от инструменти за AI агенти — умения за игри, анимация и код — и от експерименти с нови системни езици като Blood и Rust. Вижда се нарастване на сигурностните проекти (honeypots, root tools) и на браузъри с фокус на приватност и изолация. Също така излизат креативни инструменти за дизайн, видео и 3D моделиране, както и образователни ресурси за LLM обучение.
 
 | # | Проект | Тема | Какво е | Език | Звезди |
 |---|---|---|---|---|---|
-| 1 | [constantterm/gln](https://github.com/constantterm/gln) | Друго | Без описание — неясно за какво е. | Lean | ⭐ 2008 |
-| 2 | [kklemon/gpucc](https://github.com/kklemon/gpucc) | Инструменти | Експериментален C компилатор, работещ изцяло на GPU. | Cuda | ⭐ 855 |
-| 3 | [WindySha/WinDroid](https://github.com/WindySha/WinDroid) | Инструменти | Стартиране на Windows 10 Mobile ARM64 на Android без root и VM. | C++ | ⭐ 853 |
-| 4 | [Hyori14/Test](https://github.com/Hyori14/Test) | Друго | Без описание — неясно за какво е. | — | ⭐ 727 |
-| 5 | [anomalyco/switchblade](https://github.com/anomalyco/switchblade) | Инструменти | Нативен клавиатурен стартов екран за macOS, Windows и Linux. | C | ⭐ 725 |
-| 6 | [facebookresearch/stem-fission](https://github.com/facebookresearch/stem-fission) | AI | Модел за разделяне на аудио източници: вокали, бас, барабани и др. | Python | ⭐ 641 |
-| 7 | [every-app/openhawk](https://github.com/every-app/openhawk) | Инструменти | Алтернатива на PostHog за продуктова аналитика, 10x по-едновременна и самонасочена. | TypeScript | ⭐ 558 |
-| 8 | [Motionsites-AI/cinematic-scroll](https://github.com/Motionsites-AI/cinematic-scroll) | Агенти | Умения за AI агенти за създаване на кинематографски уебсайтове при скролване. | JavaScript | ⭐ 550 |
-| 9 | [SenmuuuuW/dsh-Grind](https://github.com/SenmuuuuW/dsh-Grind) | Образование | Интерактивен бял таблан за обучение с DeepSeek Harness. | TypeScript | ⭐ 538 |
-| 10 | [SawellApp/Daily-H1B-Sponsorship-Positions-2027](https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027) | Данни | Списък с H-1B работни позиции за 2027 г. с данни за спонсори. | — | ⭐ 529 |
-| 11 | [lukaizj/prompt-gallery](https://github.com/lukaizj/prompt-gallery) | AI | Галерия с 27 000 AI промпти за изображения с преглед и търсене. | JavaScript | ⭐ 521 |
-| 12 | [paipiange2/easygame](https://github.com/paipiange2/easygame) | Инструменти | Инструмент за едноклик публикация на AI мини-игри в 17 платформи. | JavaScript | ⭐ 513 |
-| 13 | [stlin256/paper-broadside](https://github.com/stlin256/paper-broadside) | Данни | Отворен регистър за доказателства от научни публикации за военноморски теми. | Python | ⭐ 512 |
-| 14 | [jotage0410/genealogia-brasil](https://github.com/jotage0410/genealogia-brasil) | Образование | Инструменти и данни за родословно изследване на бразилски фамилии. | Python | ⭐ 502 |
-| 15 | [elsyegvirre/Clipboard-crypto-guard](https://github.com/elsyegvirre/Clipboard-crypto-guard) | Сигурност | Монитор за защита на клипборда в Windows от крипто-малдуер. | — | ⭐ 499 |
-| 16 | [LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check) | Сигурност | Проверка дали скритият устройствен чек на Claude Desktop е стартиран. | Python | ⭐ 498 |
-| 17 | [kolbicz/Cyanide-terminus](https://github.com/kolbicz/Cyanide-terminus) | Друго | Частен проект за разработка на Cyanide 2.0 / Terminus за iOS 27. | Objective-C | ⭐ 496 |
-| 18 | [elsyegvirre/Priv-esc-auditor](https://github.com/elsyegvirre/Priv-esc-auditor) | Сигурност | Автоматизиран аудит и корекция на локално повышаване на привилегии в Windows. | — | ⭐ 490 |
-| 19 | [parthkhxndelwal/whats-rs](https://github.com/parthkhxndelwal/whats-rs) | Инструменти | Неофициален десктоп клиент за WhatsApp, написан на Rust. | Rust | ⭐ 485 |
-| 20 | [joranemla/dsh-pojia](https://github.com/joranemla/dsh-pojia) | AI | Управление на промпти за DSH jailbreak с диагностика и откат. | Python | ⭐ 465 |
-| 21 | [ashhart/Orbit](https://github.com/ashhart/Orbit) | Инструменти | iOS приложение за управление на флота. | Swift | ⭐ 461 |
-| 22 | [kevinzhow/mili-tts](https://github.com/kevinzhow/mili-tts) | AI | Малък китайски невронен речев синтезатор на Rust и GGUF. | Rust | ⭐ 461 |
-| 23 | [Albert-Weasker/awesome-geo-benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks) | Данни | Отворен набор от данни за бенчмарк на AI видимост на брандове. | — | ⭐ 454 |
-| 24 | [wellmade-play/deepseek-jailbreak-proxy](https://github.com/wellmade-play/deepseek-jailbreak-proxy) | AI | Прокси за jailbreak на DeepSeek с откриване на отказ и retry. | Python | ⭐ 452 |
-| 25 | [aimrdy/dotta-experiments](https://github.com/aimrdy/dotta-experiments) | Агенти | Умение за Claude Code за създаване на 3D пиксел арт в hi-bit стил. | JavaScript | ⭐ 441 |
+| 1 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Агенти | AI агент за пиксел арт с динамично осветление в Godot. | Python | ⭐ 3292 |
+| 2 | [Spynovastaple/Lossless-Scaling-Desktop](https://github.com/Spynovastaple/Lossless-Scaling-Desktop) | Инструменти | Приложение за мащабиране на изображения и видео без загуба на качество. | HTML | ⭐ 1155 |
+| 3 | [colombo-77/Trapman](https://github.com/colombo-77/Trapman) | Сигурност | Безкраен honeypot лабиринт за защита от AI атакуващи агенти. | JavaScript | ⭐ 1124 |
+| 4 | [AffPapa/Kaban](https://github.com/AffPapa/Kaban) | Уеб | Mac браузър на WebKit с изолирани профили, прокси и вградени офис инструменти. | Swift | ⭐ 985 |
+| 5 | [xraymemory/shrooms.md](https://github.com/xraymemory/shrooms.md) | Агенти | Колекция от промптове и умения за AI агенти (Claude Code). | — | ⭐ 881 |
+| 6 | [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) | Друго | Физика на естествено движение на гърди, реализирана на Python. | Python | ⭐ 855 |
+| 7 | [34306/jinsb](https://github.com/34306/jinsb) | Инструменти | Инструмент за инжектиране в sb и приложения, написан на Assembly. | Assembly | ⭐ 709 |
+| 8 | [Dafenxz0/blooddesk](https://github.com/Dafenxz0/blooddesk) | Инструменти | Ултра-бърз remote desktop на Blood език, 1.2 MB бинарен файл. | C | ⭐ 690 |
+| 9 | [s-kris/transfuse](https://github.com/s-kris/transfuse) | Инструменти | Лек API клиент (1.9 MB) за импорт на Postman/Bruno колекции. | Python | ⭐ 649 |
+| 10 | [thumanggors/cancut](https://github.com/thumanggors/cancut) | Инструменти | Отворен видео редактор за Windows и Android на Rust, без воден знак. | Rust | ⭐ 566 |
+| 11 | [luisMDev/game-mechanics-skill](https://github.com/luisMDev/game-mechanics-skill) | Агенти | Claude Code умение с 20 игрови механики за забавни игри. | — | ⭐ 556 |
+| 12 | [shibten/SOLBE](https://github.com/shibten/SOLBE) | Инструменти | Филмова симулация и bokeh ефект за iPhone снимки. | Swift | ⭐ 541 |
+| 13 | [hmason/pretraining-handbook](https://github.com/hmason/pretraining-handbook) | Образование | Ръководство за предобучение на LLM от нула с практически примери. | Python | ⭐ 514 |
+| 14 | [anomalyco/bleed](https://github.com/anomalyco/bleed) | Инструменти | Браузърен дизайн инструмент с WebAssembly/WebGPU за хора и агенти. | — | ⭐ 509 |
+| 15 | [traefik49/rustcht](https://github.com/traefik49/rustcht) | Игри | Чит за Rust игра: ESP, aimbot, radar, no recoil. | CSS | ⭐ 488 |
+| 16 | [Kaiser-DMr/Tesla-USB-Root](https://github.com/Kaiser-DMr/Tesla-USB-Root) | Сигурност | Крос-платформен инструмент за USB root на Tesla с локален Web UI. | Python | ⭐ 463 |
+| 17 | [abedelez/assemblium](https://github.com/abedelez/assemblium) | Уеб | Пълен браузър и AI агент на чист x86-64 NASM assembly (<1 MB). | Assembly | ⭐ 462 |
+| 18 | [lmdk1/AI-Ranklist](https://github.com/lmdk1/AI-Ranklist) | Данни | Класация на AI прокси и API предоставячи с реални данни. | HTML | ⭐ 462 |
+| 19 | [alesha-pro/Tundra](https://github.com/alesha-pro/Tundra) | AI | LLM inference engine оптимизиран за Ampere процесори, поддържа GGUF/MoE. | C++ | ⭐ 460 |
+| 20 | [jeff-strutb/chronotrigger](https://github.com/jeff-strutb/chronotrigger) | Игри | Bit-exact декомпилация на класическата игра Chrono Trigger. | C | ⭐ 458 |
+| 21 | [toyxyz/Anime-Character-AI-Guide](https://github.com/toyxyz/Anime-Character-AI-Guide) | Образование | Ръководство и toolkit за 3D аниме модели и Face Lab за AI агенти. | HTML | ⭐ 456 |
+| 22 | [Lenfaa/SayHand](https://github.com/Lenfaa/SayHand) | Инструменти | Гласов контрол на Windows десктоп с визионна модель на Rust. | Rust | ⭐ 456 |
+| 23 | [Zefan-Cai/LastKV](https://github.com/Zefan-Cai/LastKV) | Друго | Без описание — неясно за какво е. | Python | ⭐ 455 |
+| 24 | [fuzionix/muse-os](https://github.com/fuzionix/muse-os) | Агенти | Десктоп среда за AI агенти с файлове, терминал, редактор и превю. | — | ⭐ 448 |
+| 25 | [Ajian-Motion/ajian-motion](https://github.com/Ajian-Motion/ajian-motion) | Инструменти | Процедурна човешка анимация с редактируеми жестове и Codex skill. | HTML | ⭐ 448 |
 
-_Нови публични проекти, създадени след 2026-12-23, подредени по звезди; всеки проект влиза само веднъж._
+_Нови публични проекти, създадени след 2026-12-24, подредени по звезди; всеки проект влиза само веднъж._
 
 ---
 
 ## Архив
 
+- [2026-12-31](digest/2026/12-31.md)
 - [2026-12-30](digest/2026/12-30.md)
 - [2026-12-29](digest/2026/12-29.md)
 - [2026-12-28](digest/2026/12-28.md)
