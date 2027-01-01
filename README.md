@@ -4,44 +4,45 @@
 
 ---
 
-## Днес (2026-12-31)
+## Днес (2027-01-01)
 
-Това седмицата е доминирана от инструменти за AI агенти — умения за игри, анимация и код — и от експерименти с нови системни езици като Blood и Rust. Вижда се нарастване на сигурностните проекти (honeypots, root tools) и на браузъри с фокус на приватност и изолация. Също така излизат креативни инструменти за дизайн, видео и 3D моделиране, както и образователни ресурси за LLM обучение.
+Тази седмица доминират проекти около новия език/фреймворк „Blood“ (уеб, видео, CLI, плеъри), реално-времеви AI-агенти за управление на десктоп/мобилни устройства, и генеративно видео/3D. Силен е фокусът върху локалност, Rust и минимални зависимости.
 
 | # | Проект | Тема | Какво е | Език | Звезди |
 |---|---|---|---|---|---|
-| 1 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Агенти | AI агент за пиксел арт с динамично осветление в Godot. | Python | ⭐ 3292 |
-| 2 | [Spynovastaple/Lossless-Scaling-Desktop](https://github.com/Spynovastaple/Lossless-Scaling-Desktop) | Инструменти | Приложение за мащабиране на изображения и видео без загуба на качество. | HTML | ⭐ 1155 |
-| 3 | [colombo-77/Trapman](https://github.com/colombo-77/Trapman) | Сигурност | Безкраен honeypot лабиринт за защита от AI атакуващи агенти. | JavaScript | ⭐ 1124 |
-| 4 | [AffPapa/Kaban](https://github.com/AffPapa/Kaban) | Уеб | Mac браузър на WebKit с изолирани профили, прокси и вградени офис инструменти. | Swift | ⭐ 985 |
-| 5 | [xraymemory/shrooms.md](https://github.com/xraymemory/shrooms.md) | Агенти | Колекция от промптове и умения за AI агенти (Claude Code). | — | ⭐ 881 |
-| 6 | [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) | Друго | Физика на естествено движение на гърди, реализирана на Python. | Python | ⭐ 855 |
-| 7 | [34306/jinsb](https://github.com/34306/jinsb) | Инструменти | Инструмент за инжектиране в sb и приложения, написан на Assembly. | Assembly | ⭐ 709 |
-| 8 | [Dafenxz0/blooddesk](https://github.com/Dafenxz0/blooddesk) | Инструменти | Ултра-бърз remote desktop на Blood език, 1.2 MB бинарен файл. | C | ⭐ 690 |
-| 9 | [s-kris/transfuse](https://github.com/s-kris/transfuse) | Инструменти | Лек API клиент (1.9 MB) за импорт на Postman/Bruno колекции. | Python | ⭐ 649 |
-| 10 | [thumanggors/cancut](https://github.com/thumanggors/cancut) | Инструменти | Отворен видео редактор за Windows и Android на Rust, без воден знак. | Rust | ⭐ 566 |
-| 11 | [luisMDev/game-mechanics-skill](https://github.com/luisMDev/game-mechanics-skill) | Агенти | Claude Code умение с 20 игрови механики за забавни игри. | — | ⭐ 556 |
-| 12 | [shibten/SOLBE](https://github.com/shibten/SOLBE) | Инструменти | Филмова симулация и bokeh ефект за iPhone снимки. | Swift | ⭐ 541 |
-| 13 | [hmason/pretraining-handbook](https://github.com/hmason/pretraining-handbook) | Образование | Ръководство за предобучение на LLM от нула с практически примери. | Python | ⭐ 514 |
-| 14 | [anomalyco/bleed](https://github.com/anomalyco/bleed) | Инструменти | Браузърен дизайн инструмент с WebAssembly/WebGPU за хора и агенти. | — | ⭐ 509 |
-| 15 | [traefik49/rustcht](https://github.com/traefik49/rustcht) | Игри | Чит за Rust игра: ESP, aimbot, radar, no recoil. | CSS | ⭐ 488 |
-| 16 | [Kaiser-DMr/Tesla-USB-Root](https://github.com/Kaiser-DMr/Tesla-USB-Root) | Сигурност | Крос-платформен инструмент за USB root на Tesla с локален Web UI. | Python | ⭐ 463 |
-| 17 | [abedelez/assemblium](https://github.com/abedelez/assemblium) | Уеб | Пълен браузър и AI агент на чист x86-64 NASM assembly (<1 MB). | Assembly | ⭐ 462 |
-| 18 | [lmdk1/AI-Ranklist](https://github.com/lmdk1/AI-Ranklist) | Данни | Класация на AI прокси и API предоставячи с реални данни. | HTML | ⭐ 462 |
-| 19 | [alesha-pro/Tundra](https://github.com/alesha-pro/Tundra) | AI | LLM inference engine оптимизиран за Ampere процесори, поддържа GGUF/MoE. | C++ | ⭐ 460 |
-| 20 | [jeff-strutb/chronotrigger](https://github.com/jeff-strutb/chronotrigger) | Игри | Bit-exact декомпилация на класическата игра Chrono Trigger. | C | ⭐ 458 |
-| 21 | [toyxyz/Anime-Character-AI-Guide](https://github.com/toyxyz/Anime-Character-AI-Guide) | Образование | Ръководство и toolkit за 3D аниме модели и Face Lab за AI агенти. | HTML | ⭐ 456 |
-| 22 | [Lenfaa/SayHand](https://github.com/Lenfaa/SayHand) | Инструменти | Гласов контрол на Windows десктоп с визионна модель на Rust. | Rust | ⭐ 456 |
-| 23 | [Zefan-Cai/LastKV](https://github.com/Zefan-Cai/LastKV) | Друго | Без описание — неясно за какво е. | Python | ⭐ 455 |
-| 24 | [fuzionix/muse-os](https://github.com/fuzionix/muse-os) | Агенти | Десктоп среда за AI агенти с файлове, терминал, редактор и превю. | — | ⭐ 448 |
-| 25 | [Ajian-Motion/ajian-motion](https://github.com/Ajian-Motion/ajian-motion) | Инструменти | Процедурна човешка анимация с редактируеми жестове и Codex skill. | HTML | ⭐ 448 |
+| 1 | [destacalestari56/wan-motion-review](https://github.com/destacalestari56/wan-motion-review) | AI | Колекция от безплатни AI инструменти за генериране на реалистични видео и изображения (Wan 2.2). | — | ⭐ 996 |
+| 2 | [indahcajames65/wan-video-cost-comparison](https://github.com/indahcajames65/wan-video-cost-comparison) | AI | Сравнение на разходите за генерация на видео с Wan 2.2 (text-to-video, image-to-video). | HTML | ⭐ 863 |
+| 3 | [yasirnoori/unslop-dashboard](https://github.com/yasirnoori/unslop-dashboard) | Инструменти | Claude умение, превръщащо „vibecoded“ табло в изглеждащ професионално дизайн. | CSS | ⭐ 608 |
+| 4 | [lusor-ai/phone-cli](https://github.com/lusor-ai/phone-cli) | Инструменти | CLI и MCP сървър за управление на реални iPhone (iOS 27+, без Xcode) и Android устройства. | Rust | ⭐ 601 |
+| 5 | [DavidBellamy/claude-sift-beacon-evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) | Друго | Без описание — неясно за какво е. | — | ⭐ 570 |
+| 6 | [anomalyco/blood-web](https://github.com/anomalyco/blood-web) | Уеб | Унифициран уеб фреймворк за Blood (SSG, SSR, streaming, islands, live, SPA). | JavaScript | ⭐ 551 |
+| 7 | [iagoesteevezz/toysRust](https://github.com/iagoesteevezz/toysRust) | Инструменти | Лека замяна на Microsoft PowerToys на Rust — 42 Windows утилити в един процес. | Rust | ⭐ 549 |
+| 8 | [Accio-org/SkyCUA](https://github.com/Accio-org/SkyCUA) | Агенти | Реално-времев компютърен агент — бързо действие, мислене при нужда. | Python | ⭐ 530 |
+| 9 | [bikinmotion/bloodmotion](https://github.com/bikinmotion/bloodmotion) | AI | HTML-to-video движок на Blood (без браузър), алтернатива на Hyperframes. | HTML | ⭐ 527 |
+| 10 | [lusor-ai/blood-phone](https://github.com/lusor-ai/blood-phone) | Инструменти | Чист Blood CLI и stdio MCP сървър за мобилни телефони (1.5 MB, ~1 ms cold start). | Shell | ⭐ 470 |
+| 11 | [ai-forever/Kandinsky3D](https://github.com/ai-forever/Kandinsky3D) | AI | Генерация на 3D модели с PBR материали от изображения. | Python | ⭐ 463 |
+| 12 | [tuzuminami/symplect3d](https://github.com/tuzuminami/symplect3d) | Данни | CUDA-независим процедурален 3D физичен и фотореален рендеринг движок на Rust. | Rust | ⭐ 455 |
+| 13 | [awesamarth/bloodify](https://github.com/awesamarth/bloodify) | Уеб | Spotify клиент, преписан от нула на Blood — 7 MB плеър за macOS. | Objective-C | ⭐ 451 |
+| 14 | [canraenn9/solis](https://github.com/canraenn9/solis) | Инструменти | Персонализируема таскбара за Windows 11: 100+ виджета, 32 теми, без акаунт/събиране на данни. | Rust | ⭐ 448 |
+| 15 | [Itskorrah/system-lens](https://github.com/Itskorrah/system-lens) | Инструменти | Локално-десктоп приложение за разбиране, контрол и оптимизация на Windows PC. | C# | ⭐ 441 |
+| 16 | [SSS-Sunshine/QwenDive](https://github.com/SSS-Sunshine/QwenDive) | Агенти | Пълнодуплексен десктоп съпътник с реч/визия/UIA, задвижван от Qwen4-35B-A3B-FP8. | Python | ⭐ 438 |
+| 17 | [xskysharma/1-wave](https://github.com/xskysharma/1-wave) | Инструменти | Крос-платформен музикален плеър (Android/TV/Windows/Linux) без реклами/акаунт, с lossless и USB DAC. | Kotlin | ⭐ 436 |
+| 18 | [kantiai/kanti-tts](https://github.com/kantiai/kanti-tts) | AI | Английски TTS в 254 KB (двигател включен), чист C99 за embedded/WebAssembly. | C | ⭐ 433 |
+| 19 | [aigamedev916/anime-body](https://github.com/aigamedev916/anime-body) | Друго | Без описание — неясно за какво е. | Rust | ⭐ 424 |
+| 20 | [MengTo/fil](https://github.com/MengTo/fil) | AI | Канвас за създаване на изображения, видео, 3D, код и аудио с AI модели локално и свои API ключове. | JavaScript | ⭐ 418 |
+| 21 | [deaconblue5/GunRun](https://github.com/deaconblue5/GunRun) | Игри | Фен проект: прекомпилация на Metal Slug игри като нативни PC програми (widescreen, 60fps, HDR). | C++ | ⭐ 408 |
+| 22 | [alecharmon/smear](https://github.com/alecharmon/smear) | Инструменти | Аудио/видео инструменти на Blood с FFmpeg-компатибилен CLI за macOS и Linux. | Python | ⭐ 405 |
+| 23 | [firecrawl/firecrawl-blood](https://github.com/firecrawl/firecrawl-blood) | Инструменти | Firecrawl Local, преписан на Blood — експеримент със scrape, crawl, map и serve. | Python | ⭐ 401 |
+| 24 | [gokayfem/conceptual-smooth-rigging](https://github.com/gokayfem/conceptual-smooth-rigging) | Образование | Blender ригъринг работен процес, проверки на деформация и изработен орк паркур сцена. | Python | ⭐ 400 |
+| 25 | [marcohildebrandmh-ops/booca-all-sports](https://github.com/marcohildebrandmh-ops/booca-all-sports) | Данни | Свободен 3D компендиум на човешко движение: 414 спортa, 1928 моции, живо в браузъра с AI raffinement. | JavaScript | ⭐ 392 |
 
-_Нови публични проекти, създадени след 2026-12-24, подредени по звезди; всеки проект влиза само веднъж._
+_Нови публични проекти, създадени след 2026-12-25, подредени по звезди; всеки проект влиза само веднъж._
 
 ---
 
 ## Архив
 
+- [2027-01-01](digest/2027/01-01.md)
 - [2026-12-31](digest/2026/12-31.md)
 - [2026-12-30](digest/2026/12-30.md)
 - [2026-12-29](digest/2026/12-29.md)
